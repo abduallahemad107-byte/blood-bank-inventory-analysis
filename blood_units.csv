@@ -1,0 +1,3001 @@
+unit_id,blood_group,component,collection_date,expiry_date,status
+U00001,A+,Packed RBCs,2025-08-15,2025-09-26,Transfused
+U00002,AB+,Plasma,2025-03-15,2026-03-15,In stock
+U00003,B+,Packed RBCs,2025-04-24,2025-06-05,Transfused
+U00004,O+,Plasma,2025-10-25,2026-10-25,Transfused
+U00005,O+,Plasma,2025-02-15,2026-02-15,Transfused
+U00006,AB+,Plasma,2025-09-20,2026-09-20,Transfused
+U00007,O+,Packed RBCs,2025-05-29,2025-07-10,Transfused
+U00008,B+,Packed RBCs,2025-11-25,2026-01-06,In stock
+U00009,B+,Packed RBCs,2025-05-30,2025-07-11,Transfused
+U00010,A+,Plasma,2025-12-04,2026-12-04,In stock
+U00011,O+,Plasma,2025-03-02,2026-03-02,Transfused
+U00012,O+,Plasma,2025-03-28,2026-03-28,Transfused
+U00013,O+,Packed RBCs,2025-06-10,2025-07-22,Transfused
+U00014,A+,Packed RBCs,2025-12-03,2026-01-14,Transfused
+U00015,A+,Plasma,2025-11-19,2026-11-19,Transfused
+U00016,A+,Packed RBCs,2025-05-28,2025-07-09,Transfused
+U00017,AB-,Plasma,2025-11-09,2026-11-09,Transfused
+U00018,B+,Packed RBCs,2025-09-05,2025-10-17,Transfused
+U00019,A+,Packed RBCs,2025-12-25,2026-02-05,Transfused
+U00020,B-,Packed RBCs,2025-12-14,2026-01-25,Transfused
+U00021,O+,Plasma,2025-10-27,2026-10-27,In stock
+U00022,O+,Packed RBCs,2025-08-06,2025-09-17,Transfused
+U00023,A+,Packed RBCs,2025-05-17,2025-06-28,Transfused
+U00024,O+,Packed RBCs,2025-08-01,2025-09-12,Transfused
+U00025,O+,Packed RBCs,2025-10-28,2025-12-09,Transfused
+U00026,A+,Plasma,2025-01-26,2026-01-26,Discarded
+U00027,A+,Packed RBCs,2025-05-16,2025-06-27,Transfused
+U00028,O-,Packed RBCs,2025-08-06,2025-09-17,Transfused
+U00029,A+,Packed RBCs,2025-10-04,2025-11-15,Transfused
+U00030,A+,Plasma,2025-03-30,2026-03-30,In stock
+U00031,A+,Plasma,2025-04-14,2026-04-14,Transfused
+U00032,O+,Packed RBCs,2025-05-22,2025-07-03,Transfused
+U00033,O+,Plasma,2025-10-04,2026-10-04,In stock
+U00034,O+,Plasma,2025-05-18,2026-05-18,Transfused
+U00035,B+,Plasma,2025-02-04,2026-02-04,Transfused
+U00036,O+,Plasma,2025-12-22,2026-12-22,In stock
+U00037,A+,Packed RBCs,2025-05-17,2025-06-28,Transfused
+U00038,O+,Packed RBCs,2025-08-21,2025-10-02,Transfused
+U00039,B+,Packed RBCs,2025-05-23,2025-07-04,Transfused
+U00040,O+,Plasma,2025-09-22,2026-09-22,In stock
+U00041,O+,Packed RBCs,2025-10-04,2025-11-15,Transfused
+U00042,AB+,Packed RBCs,2025-03-05,2025-04-16,Transfused
+U00043,A+,Packed RBCs,2025-02-17,2025-03-31,Transfused
+U00044,AB+,Packed RBCs,2025-04-22,2025-06-03,Transfused
+U00045,A+,Plasma,2025-02-01,2026-02-01,In stock
+U00046,B+,Plasma,2025-11-17,2026-11-17,Discarded
+U00047,O+,Plasma,2025-12-15,2026-12-15,Transfused
+U00048,A+,Packed RBCs,2025-02-13,2025-03-27,Transfused
+U00049,A+,Plasma,2025-04-17,2026-04-17,Transfused
+U00050,AB+,Plasma,2025-12-14,2026-12-14,Transfused
+U00051,A+,Packed RBCs,2025-08-07,2025-09-18,Transfused
+U00052,A+,Packed RBCs,2025-06-06,2025-07-18,Transfused
+U00053,O+,Packed RBCs,2025-02-28,2025-04-11,Transfused
+U00054,A+,Packed RBCs,2025-05-23,2025-07-04,Transfused
+U00055,O+,Plasma,2025-05-06,2026-05-06,Transfused
+U00056,O+,Plasma,2025-07-07,2026-07-07,Discarded
+U00057,B+,Plasma,2025-08-26,2026-08-26,Transfused
+U00058,A+,Plasma,2025-06-11,2026-06-11,Transfused
+U00059,B-,Packed RBCs,2025-03-19,2025-04-30,Transfused
+U00060,A+,Plasma,2025-06-21,2026-06-21,Transfused
+U00061,A+,Plasma,2025-08-07,2026-08-07,Transfused
+U00062,A+,Packed RBCs,2025-06-04,2025-07-16,Transfused
+U00063,B+,Packed RBCs,2025-11-11,2025-12-23,Transfused
+U00064,O+,Plasma,2025-09-14,2026-09-14,In stock
+U00065,A+,Packed RBCs,2025-11-23,2026-01-04,In stock
+U00066,O+,Packed RBCs,2025-04-11,2025-05-23,Transfused
+U00067,A+,Plasma,2025-06-24,2026-06-24,Transfused
+U00068,O+,Plasma,2025-03-02,2026-03-02,Transfused
+U00069,A-,Plasma,2025-12-07,2026-12-07,Transfused
+U00070,O+,Packed RBCs,2025-06-08,2025-07-20,Transfused
+U00071,B+,Packed RBCs,2025-10-28,2025-12-09,Transfused
+U00072,O+,Plasma,2025-02-02,2026-02-02,Transfused
+U00073,AB+,Plasma,2025-09-18,2026-09-18,Transfused
+U00074,B+,Plasma,2025-06-13,2026-06-13,In stock
+U00075,O+,Packed RBCs,2025-11-21,2026-01-02,Discarded
+U00076,AB+,Packed RBCs,2025-06-30,2025-08-11,Discarded
+U00077,O-,Packed RBCs,2025-02-17,2025-03-31,Transfused
+U00078,AB+,Packed RBCs,2025-10-14,2025-11-25,Transfused
+U00079,A+,Packed RBCs,2025-09-15,2025-10-27,Transfused
+U00080,O+,Packed RBCs,2025-02-09,2025-03-23,Transfused
+U00081,O+,Plasma,2025-02-21,2026-02-21,Transfused
+U00082,O-,Plasma,2025-05-25,2026-05-25,Transfused
+U00083,A+,Plasma,2025-09-15,2026-09-15,Transfused
+U00084,O+,Packed RBCs,2025-10-12,2025-11-23,Transfused
+U00085,AB+,Plasma,2025-01-12,2026-01-12,Transfused
+U00086,B+,Plasma,2025-05-04,2026-05-04,Transfused
+U00087,A+,Plasma,2025-12-07,2026-12-07,Transfused
+U00088,A+,Plasma,2025-11-02,2026-11-02,Transfused
+U00089,A+,Plasma,2025-01-20,2026-01-20,Transfused
+U00090,O+,Packed RBCs,2025-09-20,2025-11-01,Transfused
+U00091,O+,Packed RBCs,2025-11-01,2025-12-13,Transfused
+U00092,AB+,Plasma,2025-01-16,2026-01-16,Transfused
+U00093,A+,Plasma,2025-05-20,2026-05-20,Transfused
+U00094,A+,Packed RBCs,2025-05-21,2025-07-02,Transfused
+U00095,O+,Packed RBCs,2025-10-13,2025-11-24,Transfused
+U00096,B+,Packed RBCs,2025-10-07,2025-11-18,Transfused
+U00097,O+,Plasma,2025-07-26,2026-07-26,Transfused
+U00098,A+,Packed RBCs,2025-07-12,2025-08-23,Transfused
+U00099,O+,Plasma,2025-02-13,2026-02-13,Transfused
+U00100,O+,Plasma,2025-09-03,2026-09-03,Transfused
+U00101,A-,Packed RBCs,2025-06-25,2025-08-06,Transfused
+U00102,B+,Packed RBCs,2025-12-28,2026-02-08,Transfused
+U00103,A+,Plasma,2025-01-27,2026-01-27,Transfused
+U00104,A+,Plasma,2025-09-04,2026-09-04,Transfused
+U00105,AB+,Plasma,2025-07-08,2026-07-08,In stock
+U00106,O+,Plasma,2025-07-19,2026-07-19,Transfused
+U00107,A+,Plasma,2025-12-29,2026-12-29,In stock
+U00108,B+,Plasma,2025-11-05,2026-11-05,Transfused
+U00109,O+,Plasma,2025-05-25,2026-05-25,Transfused
+U00110,A+,Packed RBCs,2025-06-07,2025-07-19,Expired
+U00111,B+,Plasma,2025-05-06,2026-05-06,Transfused
+U00112,AB+,Plasma,2025-01-04,2026-01-04,In stock
+U00113,O+,Packed RBCs,2025-04-19,2025-05-31,Transfused
+U00114,O-,Plasma,2025-04-10,2026-04-10,In stock
+U00115,O+,Packed RBCs,2025-07-13,2025-08-24,Transfused
+U00116,B+,Packed RBCs,2025-08-06,2025-09-17,Transfused
+U00117,B+,Packed RBCs,2025-12-25,2026-02-05,Transfused
+U00118,O+,Packed RBCs,2025-12-13,2026-01-24,Transfused
+U00119,A+,Plasma,2025-09-15,2026-09-15,Transfused
+U00120,B+,Plasma,2025-08-10,2026-08-10,In stock
+U00121,O+,Packed RBCs,2025-04-18,2025-05-30,Transfused
+U00122,A+,Plasma,2025-04-14,2026-04-14,In stock
+U00123,B+,Packed RBCs,2025-07-01,2025-08-12,Transfused
+U00124,A+,Packed RBCs,2025-12-29,2026-02-09,Transfused
+U00125,B+,Plasma,2025-10-02,2026-10-02,Transfused
+U00126,O+,Packed RBCs,2025-05-27,2025-07-08,Transfused
+U00127,O+,Plasma,2025-07-30,2026-07-30,In stock
+U00128,A+,Plasma,2025-03-25,2026-03-25,In stock
+U00129,O+,Packed RBCs,2025-02-04,2025-03-18,Transfused
+U00130,O+,Packed RBCs,2025-07-21,2025-09-01,Transfused
+U00131,O-,Packed RBCs,2025-04-22,2025-06-03,Expired
+U00132,A+,Plasma,2025-05-06,2026-05-06,In stock
+U00133,O+,Plasma,2025-11-04,2026-11-04,Transfused
+U00134,O+,Plasma,2025-02-10,2026-02-10,Transfused
+U00135,A-,Plasma,2025-08-13,2026-08-13,Transfused
+U00136,A+,Packed RBCs,2025-09-18,2025-10-30,Transfused
+U00137,B-,Packed RBCs,2025-06-12,2025-07-24,Transfused
+U00138,A+,Plasma,2025-09-10,2026-09-10,Transfused
+U00139,A+,Packed RBCs,2025-02-05,2025-03-19,Transfused
+U00140,AB+,Plasma,2025-12-21,2026-12-21,Transfused
+U00141,B+,Plasma,2025-12-01,2026-12-01,Transfused
+U00142,A+,Plasma,2025-02-19,2026-02-19,In stock
+U00143,A+,Packed RBCs,2025-08-01,2025-09-12,Transfused
+U00144,AB+,Plasma,2025-11-29,2026-11-29,Transfused
+U00145,A+,Packed RBCs,2025-02-12,2025-03-26,Transfused
+U00146,O-,Plasma,2025-10-18,2026-10-18,Transfused
+U00147,O+,Plasma,2025-06-17,2026-06-17,In stock
+U00148,A+,Plasma,2025-04-03,2026-04-03,Transfused
+U00149,A+,Plasma,2025-12-26,2026-12-26,Transfused
+U00150,A-,Packed RBCs,2025-06-24,2025-08-05,Transfused
+U00151,O+,Packed RBCs,2025-03-19,2025-04-30,Expired
+U00152,B+,Packed RBCs,2025-08-19,2025-09-30,Transfused
+U00153,B+,Packed RBCs,2025-08-03,2025-09-14,Transfused
+U00154,B+,Plasma,2025-04-25,2026-04-25,Transfused
+U00155,A+,Plasma,2025-09-24,2026-09-24,In stock
+U00156,A-,Packed RBCs,2025-02-09,2025-03-23,Transfused
+U00157,O+,Packed RBCs,2025-08-10,2025-09-21,Transfused
+U00158,A+,Plasma,2025-11-02,2026-11-02,In stock
+U00159,O+,Packed RBCs,2025-10-05,2025-11-16,Expired
+U00160,O+,Plasma,2025-03-02,2026-03-02,Transfused
+U00161,O+,Plasma,2025-10-18,2026-10-18,Transfused
+U00162,O-,Plasma,2025-06-29,2026-06-29,Discarded
+U00163,AB+,Plasma,2025-02-05,2026-02-05,Transfused
+U00164,O+,Plasma,2025-06-09,2026-06-09,Transfused
+U00165,A+,Plasma,2025-04-12,2026-04-12,Transfused
+U00166,A+,Plasma,2025-11-26,2026-11-26,Transfused
+U00167,A+,Packed RBCs,2025-05-14,2025-06-25,Transfused
+U00168,B+,Plasma,2025-07-24,2026-07-24,Transfused
+U00169,O+,Packed RBCs,2025-08-21,2025-10-02,Transfused
+U00170,A-,Plasma,2025-06-04,2026-06-04,Transfused
+U00171,A+,Plasma,2025-02-16,2026-02-16,In stock
+U00172,A+,Plasma,2025-12-23,2026-12-23,Transfused
+U00173,A+,Plasma,2025-04-04,2026-04-04,Transfused
+U00174,O+,Packed RBCs,2025-05-09,2025-06-20,Transfused
+U00175,O+,Plasma,2025-05-07,2026-05-07,Transfused
+U00176,A+,Packed RBCs,2025-09-23,2025-11-04,Expired
+U00177,B+,Plasma,2025-01-28,2026-01-28,Transfused
+U00178,B+,Plasma,2025-03-27,2026-03-27,In stock
+U00179,B+,Plasma,2025-11-28,2026-11-28,Transfused
+U00180,O+,Packed RBCs,2025-10-04,2025-11-15,Transfused
+U00181,O-,Packed RBCs,2025-07-29,2025-09-09,Transfused
+U00182,B+,Plasma,2025-10-02,2026-10-02,Transfused
+U00183,AB+,Packed RBCs,2025-05-05,2025-06-16,Transfused
+U00184,A+,Packed RBCs,2025-10-30,2025-12-11,Transfused
+U00185,O-,Plasma,2025-10-21,2026-10-21,In stock
+U00186,O+,Plasma,2025-06-26,2026-06-26,Transfused
+U00187,O+,Packed RBCs,2025-09-17,2025-10-29,Transfused
+U00188,O+,Packed RBCs,2025-03-23,2025-05-04,Transfused
+U00189,O+,Plasma,2025-04-10,2026-04-10,In stock
+U00190,O+,Plasma,2025-08-19,2026-08-19,Transfused
+U00191,O+,Plasma,2025-01-16,2026-01-16,Transfused
+U00192,A+,Plasma,2025-11-29,2026-11-29,In stock
+U00193,O+,Packed RBCs,2025-10-06,2025-11-17,Transfused
+U00194,A+,Plasma,2025-04-24,2026-04-24,In stock
+U00195,O+,Plasma,2025-04-08,2026-04-08,Transfused
+U00196,B+,Packed RBCs,2025-01-08,2025-02-19,Transfused
+U00197,O+,Packed RBCs,2025-05-09,2025-06-20,Transfused
+U00198,O+,Packed RBCs,2025-03-09,2025-04-20,Transfused
+U00199,O-,Packed RBCs,2025-11-20,2026-01-01,In stock
+U00200,A+,Plasma,2025-12-07,2026-12-07,Transfused
+U00201,B+,Packed RBCs,2025-03-18,2025-04-29,Transfused
+U00202,B+,Packed RBCs,2025-01-03,2025-02-14,Transfused
+U00203,A+,Plasma,2025-03-24,2026-03-24,Transfused
+U00204,O+,Packed RBCs,2025-01-20,2025-03-03,Transfused
+U00205,A+,Packed RBCs,2025-09-16,2025-10-28,Transfused
+U00206,O+,Plasma,2025-02-05,2026-02-05,In stock
+U00207,B+,Packed RBCs,2025-03-18,2025-04-29,Transfused
+U00208,A-,Plasma,2025-11-22,2026-11-22,In stock
+U00209,AB+,Plasma,2025-09-28,2026-09-28,In stock
+U00210,O+,Packed RBCs,2025-05-20,2025-07-01,Transfused
+U00211,O+,Plasma,2025-02-20,2026-02-20,Transfused
+U00212,O+,Plasma,2025-09-10,2026-09-10,In stock
+U00213,O+,Packed RBCs,2025-04-21,2025-06-02,Transfused
+U00214,A+,Plasma,2025-09-15,2026-09-15,Transfused
+U00215,B+,Packed RBCs,2025-10-28,2025-12-09,Discarded
+U00216,O+,Packed RBCs,2025-06-08,2025-07-20,Discarded
+U00217,AB+,Packed RBCs,2025-02-20,2025-04-03,Expired
+U00218,B+,Plasma,2025-09-25,2026-09-25,Transfused
+U00219,O+,Packed RBCs,2025-11-11,2025-12-23,Transfused
+U00220,B+,Plasma,2025-06-18,2026-06-18,Transfused
+U00221,AB+,Plasma,2025-05-30,2026-05-30,Transfused
+U00222,O+,Plasma,2025-07-17,2026-07-17,Transfused
+U00223,A+,Plasma,2025-11-18,2026-11-18,Transfused
+U00224,A+,Packed RBCs,2025-04-22,2025-06-03,Transfused
+U00225,A+,Packed RBCs,2025-04-27,2025-06-08,Transfused
+U00226,O+,Plasma,2025-01-01,2026-01-01,Transfused
+U00227,B+,Packed RBCs,2025-01-11,2025-02-22,Transfused
+U00228,A+,Plasma,2025-08-05,2026-08-05,Transfused
+U00229,B+,Packed RBCs,2025-12-19,2026-01-30,In stock
+U00230,B+,Packed RBCs,2025-04-07,2025-05-19,Transfused
+U00231,O+,Packed RBCs,2025-04-09,2025-05-21,Transfused
+U00232,B+,Plasma,2025-04-11,2026-04-11,In stock
+U00233,AB+,Packed RBCs,2025-04-23,2025-06-04,Transfused
+U00234,AB+,Packed RBCs,2025-11-17,2025-12-29,Transfused
+U00235,O+,Plasma,2025-12-06,2026-12-06,In stock
+U00236,O+,Plasma,2025-05-13,2026-05-13,In stock
+U00237,B+,Packed RBCs,2025-06-20,2025-08-01,Transfused
+U00238,O+,Plasma,2025-02-07,2026-02-07,Transfused
+U00239,A+,Packed RBCs,2025-03-17,2025-04-28,Transfused
+U00240,O-,Plasma,2025-08-19,2026-08-19,Transfused
+U00241,A+,Packed RBCs,2025-01-14,2025-02-25,Transfused
+U00242,O+,Plasma,2025-07-16,2026-07-16,Transfused
+U00243,A+,Plasma,2025-07-12,2026-07-12,Transfused
+U00244,B+,Packed RBCs,2025-01-22,2025-03-05,Expired
+U00245,O+,Packed RBCs,2025-06-25,2025-08-06,Transfused
+U00246,A+,Packed RBCs,2025-05-08,2025-06-19,Transfused
+U00247,O+,Plasma,2025-02-17,2026-02-17,Transfused
+U00248,B+,Plasma,2025-08-12,2026-08-12,Transfused
+U00249,B+,Packed RBCs,2025-11-11,2025-12-23,Transfused
+U00250,A+,Packed RBCs,2025-04-13,2025-05-25,Transfused
+U00251,A+,Packed RBCs,2025-07-24,2025-09-04,Transfused
+U00252,A+,Packed RBCs,2025-12-26,2026-02-06,Transfused
+U00253,O+,Plasma,2025-11-09,2026-11-09,Transfused
+U00254,O+,Packed RBCs,2025-10-19,2025-11-30,Transfused
+U00255,O+,Plasma,2025-05-16,2026-05-16,Transfused
+U00256,A+,Plasma,2025-07-04,2026-07-04,In stock
+U00257,O+,Plasma,2025-01-20,2026-01-20,Transfused
+U00258,B+,Packed RBCs,2025-12-01,2026-01-12,Transfused
+U00259,A+,Packed RBCs,2025-01-07,2025-02-18,Transfused
+U00260,O+,Plasma,2025-01-13,2026-01-13,Transfused
+U00261,O+,Plasma,2025-01-17,2026-01-17,In stock
+U00262,B+,Plasma,2025-03-23,2026-03-23,Transfused
+U00263,O+,Packed RBCs,2025-11-24,2026-01-05,Transfused
+U00264,O+,Plasma,2025-11-30,2026-11-30,Transfused
+U00265,O+,Packed RBCs,2025-07-18,2025-08-29,Transfused
+U00266,O+,Plasma,2025-07-05,2026-07-05,In stock
+U00267,AB+,Packed RBCs,2025-05-02,2025-06-13,Transfused
+U00268,O+,Plasma,2025-03-04,2026-03-04,Transfused
+U00269,O+,Packed RBCs,2025-08-25,2025-10-06,Transfused
+U00270,B+,Packed RBCs,2025-07-28,2025-09-08,Transfused
+U00271,A+,Plasma,2025-07-01,2026-07-01,Transfused
+U00272,O+,Packed RBCs,2025-09-24,2025-11-05,Transfused
+U00273,A+,Packed RBCs,2025-04-08,2025-05-20,Transfused
+U00274,AB+,Plasma,2025-08-09,2026-08-09,In stock
+U00275,A+,Packed RBCs,2025-10-28,2025-12-09,Transfused
+U00276,B+,Plasma,2025-01-17,2026-01-17,In stock
+U00277,O+,Plasma,2025-06-01,2026-06-01,In stock
+U00278,B+,Plasma,2025-01-14,2026-01-14,In stock
+U00279,B+,Plasma,2025-02-21,2026-02-21,In stock
+U00280,B+,Plasma,2025-05-29,2026-05-29,Transfused
+U00281,B+,Packed RBCs,2025-06-12,2025-07-24,Transfused
+U00282,A+,Packed RBCs,2025-01-06,2025-02-17,Transfused
+U00283,O+,Plasma,2025-01-30,2026-01-30,Transfused
+U00284,A+,Packed RBCs,2025-01-31,2025-03-14,Transfused
+U00285,B+,Plasma,2025-12-01,2026-12-01,Transfused
+U00286,O+,Plasma,2025-08-23,2026-08-23,In stock
+U00287,O+,Plasma,2025-04-29,2026-04-29,In stock
+U00288,A+,Plasma,2025-06-10,2026-06-10,In stock
+U00289,B+,Plasma,2025-06-19,2026-06-19,Discarded
+U00290,AB+,Packed RBCs,2025-02-01,2025-03-15,Transfused
+U00291,O+,Plasma,2025-04-03,2026-04-03,Transfused
+U00292,O+,Packed RBCs,2025-11-16,2025-12-28,Transfused
+U00293,B+,Packed RBCs,2025-03-07,2025-04-18,Transfused
+U00294,B+,Packed RBCs,2025-05-15,2025-06-26,Transfused
+U00295,B+,Packed RBCs,2025-06-19,2025-07-31,Transfused
+U00296,AB-,Packed RBCs,2025-11-19,2025-12-31,Transfused
+U00297,O-,Plasma,2025-12-12,2026-12-12,Transfused
+U00298,AB+,Packed RBCs,2025-08-11,2025-09-22,Transfused
+U00299,B+,Plasma,2025-09-15,2026-09-15,In stock
+U00300,A+,Packed RBCs,2025-08-15,2025-09-26,Transfused
+U00301,B+,Packed RBCs,2025-07-08,2025-08-19,Transfused
+U00302,O+,Packed RBCs,2025-06-04,2025-07-16,Transfused
+U00303,B+,Plasma,2025-05-10,2026-05-10,Transfused
+U00304,B+,Packed RBCs,2025-09-03,2025-10-15,Transfused
+U00305,B+,Plasma,2025-03-27,2026-03-27,Transfused
+U00306,A+,Packed RBCs,2025-03-30,2025-05-11,Transfused
+U00307,A+,Packed RBCs,2025-08-18,2025-09-29,Expired
+U00308,A+,Packed RBCs,2025-04-04,2025-05-16,Transfused
+U00309,O+,Plasma,2025-06-18,2026-06-18,In stock
+U00310,AB+,Packed RBCs,2025-11-16,2025-12-28,Transfused
+U00311,A+,Packed RBCs,2025-02-23,2025-04-06,Expired
+U00312,A+,Packed RBCs,2025-03-16,2025-04-27,Transfused
+U00313,A+,Packed RBCs,2025-12-21,2026-02-01,Transfused
+U00314,B+,Plasma,2025-05-21,2026-05-21,In stock
+U00315,A+,Plasma,2025-06-24,2026-06-24,Transfused
+U00316,B+,Plasma,2025-09-29,2026-09-29,Transfused
+U00317,O-,Packed RBCs,2025-12-26,2026-02-06,Transfused
+U00318,A+,Packed RBCs,2025-05-01,2025-06-12,Transfused
+U00319,O+,Packed RBCs,2025-07-01,2025-08-12,Transfused
+U00320,B+,Packed RBCs,2025-05-14,2025-06-25,Transfused
+U00321,B-,Packed RBCs,2025-11-15,2025-12-27,Transfused
+U00322,O+,Packed RBCs,2025-11-28,2026-01-09,Transfused
+U00323,B+,Plasma,2025-01-24,2026-01-24,Transfused
+U00324,B+,Plasma,2025-03-17,2026-03-17,Transfused
+U00325,O-,Plasma,2025-08-18,2026-08-18,In stock
+U00326,O+,Packed RBCs,2025-03-30,2025-05-11,Transfused
+U00327,O+,Packed RBCs,2025-02-24,2025-04-07,Transfused
+U00328,B-,Plasma,2025-11-20,2026-11-20,Transfused
+U00329,O+,Plasma,2025-12-03,2026-12-03,In stock
+U00330,O+,Plasma,2025-04-11,2026-04-11,Transfused
+U00331,A+,Plasma,2025-08-13,2026-08-13,Transfused
+U00332,A+,Plasma,2025-05-01,2026-05-01,Transfused
+U00333,B+,Plasma,2025-02-26,2026-02-26,In stock
+U00334,O+,Plasma,2025-11-18,2026-11-18,Transfused
+U00335,O-,Packed RBCs,2025-01-02,2025-02-13,Transfused
+U00336,O+,Packed RBCs,2025-04-28,2025-06-09,Transfused
+U00337,B+,Packed RBCs,2025-01-19,2025-03-02,Transfused
+U00338,O+,Packed RBCs,2025-12-30,2026-02-10,Transfused
+U00339,A+,Plasma,2025-07-13,2026-07-13,Transfused
+U00340,O+,Packed RBCs,2025-10-27,2025-12-08,Transfused
+U00341,O+,Plasma,2025-05-31,2026-05-31,Transfused
+U00342,O+,Plasma,2025-11-06,2026-11-06,In stock
+U00343,B+,Packed RBCs,2025-07-29,2025-09-09,Transfused
+U00344,A+,Plasma,2025-03-24,2026-03-24,Transfused
+U00345,O+,Packed RBCs,2025-01-05,2025-02-16,Transfused
+U00346,AB-,Packed RBCs,2025-03-21,2025-05-02,Transfused
+U00347,AB+,Packed RBCs,2025-12-28,2026-02-08,Transfused
+U00348,O-,Packed RBCs,2025-10-02,2025-11-13,Transfused
+U00349,O+,Plasma,2025-11-20,2026-11-20,Transfused
+U00350,A+,Packed RBCs,2025-10-29,2025-12-10,Transfused
+U00351,O+,Plasma,2025-08-15,2026-08-15,Transfused
+U00352,O+,Packed RBCs,2025-03-23,2025-05-04,Transfused
+U00353,O+,Plasma,2025-05-27,2026-05-27,Transfused
+U00354,A+,Packed RBCs,2025-03-17,2025-04-28,Transfused
+U00355,O+,Plasma,2025-11-23,2026-11-23,Transfused
+U00356,O+,Packed RBCs,2025-03-30,2025-05-11,Transfused
+U00357,AB+,Packed RBCs,2025-10-20,2025-12-01,Transfused
+U00358,A+,Plasma,2025-02-20,2026-02-20,In stock
+U00359,O+,Packed RBCs,2025-05-24,2025-07-05,Transfused
+U00360,B+,Packed RBCs,2025-06-03,2025-07-15,Transfused
+U00361,O+,Packed RBCs,2025-09-24,2025-11-05,Transfused
+U00362,A+,Plasma,2025-07-03,2026-07-03,Transfused
+U00363,O+,Plasma,2025-10-31,2026-10-31,Transfused
+U00364,A+,Packed RBCs,2025-08-18,2025-09-29,Transfused
+U00365,A+,Packed RBCs,2025-01-01,2025-02-12,Transfused
+U00366,A+,Packed RBCs,2025-01-21,2025-03-04,Transfused
+U00367,A+,Plasma,2025-06-03,2026-06-03,Transfused
+U00368,B+,Packed RBCs,2025-03-12,2025-04-23,Transfused
+U00369,AB+,Packed RBCs,2025-03-25,2025-05-06,Transfused
+U00370,O+,Packed RBCs,2025-02-12,2025-03-26,Transfused
+U00371,O+,Plasma,2025-12-21,2026-12-21,Transfused
+U00372,O+,Plasma,2025-04-09,2026-04-09,In stock
+U00373,B-,Packed RBCs,2025-09-06,2025-10-18,Transfused
+U00374,O-,Packed RBCs,2025-03-09,2025-04-20,Transfused
+U00375,O+,Plasma,2025-02-17,2026-02-17,Transfused
+U00376,A-,Packed RBCs,2025-12-08,2026-01-19,Transfused
+U00377,O+,Packed RBCs,2025-06-26,2025-08-07,Transfused
+U00378,A+,Plasma,2025-05-17,2026-05-17,Transfused
+U00379,A+,Packed RBCs,2025-03-13,2025-04-24,Transfused
+U00380,O-,Plasma,2025-02-20,2026-02-20,Transfused
+U00381,O+,Packed RBCs,2025-01-20,2025-03-03,Transfused
+U00382,O+,Packed RBCs,2025-09-01,2025-10-13,Expired
+U00383,A+,Packed RBCs,2025-02-06,2025-03-20,Transfused
+U00384,O+,Packed RBCs,2025-12-22,2026-02-02,In stock
+U00385,O+,Plasma,2025-04-16,2026-04-16,Transfused
+U00386,A+,Plasma,2025-10-17,2026-10-17,In stock
+U00387,AB+,Plasma,2025-04-24,2026-04-24,In stock
+U00388,B+,Packed RBCs,2025-08-25,2025-10-06,Transfused
+U00389,B+,Plasma,2025-08-18,2026-08-18,In stock
+U00390,B+,Packed RBCs,2025-05-19,2025-06-30,Transfused
+U00391,B+,Plasma,2025-03-16,2026-03-16,Transfused
+U00392,AB+,Packed RBCs,2025-05-28,2025-07-09,Transfused
+U00393,B+,Plasma,2025-05-01,2026-05-01,Transfused
+U00394,B+,Plasma,2025-04-21,2026-04-21,Transfused
+U00395,O+,Packed RBCs,2025-03-25,2025-05-06,Expired
+U00396,O+,Packed RBCs,2025-10-22,2025-12-03,Transfused
+U00397,B+,Plasma,2025-05-10,2026-05-10,In stock
+U00398,O+,Plasma,2025-10-21,2026-10-21,Transfused
+U00399,O-,Packed RBCs,2025-08-21,2025-10-02,Transfused
+U00400,A+,Packed RBCs,2025-06-28,2025-08-09,Transfused
+U00401,O+,Plasma,2025-09-21,2026-09-21,Transfused
+U00402,O-,Packed RBCs,2025-11-11,2025-12-23,Transfused
+U00403,O+,Packed RBCs,2025-02-23,2025-04-06,Transfused
+U00404,A+,Packed RBCs,2025-08-27,2025-10-08,Transfused
+U00405,O+,Packed RBCs,2025-04-08,2025-05-20,Transfused
+U00406,A-,Plasma,2025-09-08,2026-09-08,Transfused
+U00407,A+,Packed RBCs,2025-07-02,2025-08-13,Transfused
+U00408,B+,Plasma,2025-04-09,2026-04-09,In stock
+U00409,O+,Plasma,2025-05-14,2026-05-14,Transfused
+U00410,B+,Packed RBCs,2025-03-30,2025-05-11,Transfused
+U00411,B+,Plasma,2025-09-07,2026-09-07,In stock
+U00412,B+,Plasma,2025-03-25,2026-03-25,Transfused
+U00413,A-,Packed RBCs,2025-11-16,2025-12-28,Transfused
+U00414,A+,Packed RBCs,2025-11-30,2026-01-11,In stock
+U00415,A+,Packed RBCs,2025-03-17,2025-04-28,Transfused
+U00416,B+,Plasma,2025-10-20,2026-10-20,Transfused
+U00417,B+,Plasma,2025-06-27,2026-06-27,In stock
+U00418,O+,Packed RBCs,2025-11-25,2026-01-06,Transfused
+U00419,B+,Packed RBCs,2025-07-21,2025-09-01,Transfused
+U00420,O+,Plasma,2025-10-28,2026-10-28,Transfused
+U00421,A+,Packed RBCs,2025-11-27,2026-01-08,In stock
+U00422,B+,Packed RBCs,2025-10-21,2025-12-02,Transfused
+U00423,O+,Packed RBCs,2025-05-27,2025-07-08,Transfused
+U00424,B+,Plasma,2025-06-09,2026-06-09,Transfused
+U00425,O+,Plasma,2025-04-22,2026-04-22,Transfused
+U00426,A-,Packed RBCs,2025-10-07,2025-11-18,Transfused
+U00427,A+,Packed RBCs,2025-01-28,2025-03-11,Transfused
+U00428,A+,Plasma,2025-03-02,2026-03-02,In stock
+U00429,B+,Packed RBCs,2025-03-02,2025-04-13,Transfused
+U00430,A+,Packed RBCs,2025-08-28,2025-10-09,Transfused
+U00431,B+,Packed RBCs,2025-06-15,2025-07-27,Transfused
+U00432,O+,Plasma,2025-01-16,2026-01-16,Transfused
+U00433,A+,Plasma,2025-05-28,2026-05-28,Transfused
+U00434,A+,Plasma,2025-12-19,2026-12-19,Transfused
+U00435,O-,Plasma,2025-05-03,2026-05-03,In stock
+U00436,O+,Plasma,2025-11-17,2026-11-17,Transfused
+U00437,A+,Plasma,2025-05-13,2026-05-13,In stock
+U00438,A+,Packed RBCs,2025-03-02,2025-04-13,Transfused
+U00439,A+,Plasma,2025-01-18,2026-01-18,In stock
+U00440,O+,Packed RBCs,2025-10-08,2025-11-19,Expired
+U00441,A+,Plasma,2025-06-25,2026-06-25,Discarded
+U00442,O+,Plasma,2025-10-28,2026-10-28,Transfused
+U00443,O+,Plasma,2025-09-01,2026-09-01,In stock
+U00444,AB+,Packed RBCs,2025-01-16,2025-02-27,Transfused
+U00445,O+,Packed RBCs,2025-08-03,2025-09-14,Transfused
+U00446,A+,Packed RBCs,2025-07-26,2025-09-06,Transfused
+U00447,B+,Packed RBCs,2025-02-22,2025-04-05,Transfused
+U00448,B+,Packed RBCs,2025-06-03,2025-07-15,Transfused
+U00449,A+,Packed RBCs,2025-05-20,2025-07-01,Transfused
+U00450,B+,Plasma,2025-08-14,2026-08-14,Transfused
+U00451,A+,Packed RBCs,2025-08-31,2025-10-12,Transfused
+U00452,A+,Plasma,2025-11-20,2026-11-20,In stock
+U00453,B+,Plasma,2025-01-22,2026-01-22,In stock
+U00454,B+,Packed RBCs,2025-09-21,2025-11-02,Transfused
+U00455,B+,Plasma,2025-03-26,2026-03-26,Transfused
+U00456,A+,Packed RBCs,2025-03-19,2025-04-30,Transfused
+U00457,A+,Plasma,2025-05-08,2026-05-08,Transfused
+U00458,A+,Packed RBCs,2025-07-22,2025-09-02,Transfused
+U00459,B+,Plasma,2025-01-07,2026-01-07,Transfused
+U00460,A+,Packed RBCs,2025-07-25,2025-09-05,Transfused
+U00461,A+,Packed RBCs,2025-10-26,2025-12-07,Transfused
+U00462,B+,Packed RBCs,2025-01-05,2025-02-16,Transfused
+U00463,A+,Packed RBCs,2025-11-16,2025-12-28,Transfused
+U00464,O+,Packed RBCs,2025-02-18,2025-04-01,Transfused
+U00465,B+,Plasma,2025-10-31,2026-10-31,Transfused
+U00466,A+,Packed RBCs,2025-05-12,2025-06-23,Transfused
+U00467,AB+,Packed RBCs,2025-05-13,2025-06-24,Transfused
+U00468,B+,Plasma,2025-03-06,2026-03-06,Transfused
+U00469,A+,Plasma,2025-07-24,2026-07-24,In stock
+U00470,B+,Packed RBCs,2025-03-28,2025-05-09,Transfused
+U00471,O+,Packed RBCs,2025-03-14,2025-04-25,Transfused
+U00472,A+,Plasma,2025-09-04,2026-09-04,Transfused
+U00473,AB+,Packed RBCs,2025-09-23,2025-11-04,Discarded
+U00474,A+,Packed RBCs,2025-12-17,2026-01-28,Transfused
+U00475,A+,Plasma,2025-07-18,2026-07-18,Transfused
+U00476,B+,Packed RBCs,2025-06-17,2025-07-29,Transfused
+U00477,B+,Plasma,2025-09-13,2026-09-13,Transfused
+U00478,A+,Plasma,2025-08-24,2026-08-24,Transfused
+U00479,A+,Packed RBCs,2025-12-02,2026-01-13,Transfused
+U00480,O+,Packed RBCs,2025-10-05,2025-11-16,Transfused
+U00481,O+,Packed RBCs,2025-11-22,2026-01-03,Transfused
+U00482,O+,Packed RBCs,2025-09-03,2025-10-15,Transfused
+U00483,A+,Packed RBCs,2025-12-05,2026-01-16,Transfused
+U00484,AB-,Plasma,2025-08-28,2026-08-28,Transfused
+U00485,O+,Plasma,2025-07-18,2026-07-18,Transfused
+U00486,A+,Packed RBCs,2025-01-01,2025-02-12,Transfused
+U00487,A+,Plasma,2025-04-15,2026-04-15,Transfused
+U00488,A+,Packed RBCs,2025-11-14,2025-12-26,Transfused
+U00489,O-,Plasma,2025-08-31,2026-08-31,Transfused
+U00490,AB+,Plasma,2025-02-28,2026-02-28,In stock
+U00491,A+,Packed RBCs,2025-01-19,2025-03-02,Transfused
+U00492,O+,Packed RBCs,2025-03-07,2025-04-18,Transfused
+U00493,AB+,Plasma,2025-03-13,2026-03-13,Transfused
+U00494,A+,Plasma,2025-07-06,2026-07-06,Transfused
+U00495,B+,Packed RBCs,2025-04-07,2025-05-19,Transfused
+U00496,O+,Packed RBCs,2025-08-03,2025-09-14,Transfused
+U00497,AB+,Plasma,2025-09-25,2026-09-25,Transfused
+U00498,O+,Plasma,2025-10-03,2026-10-03,Transfused
+U00499,A+,Plasma,2025-10-11,2026-10-11,Transfused
+U00500,O+,Packed RBCs,2025-04-17,2025-05-29,Transfused
+U00501,A+,Plasma,2025-12-08,2026-12-08,In stock
+U00502,B+,Packed RBCs,2025-12-11,2026-01-22,Transfused
+U00503,B+,Packed RBCs,2025-01-30,2025-03-13,Transfused
+U00504,A+,Plasma,2025-08-18,2026-08-18,Transfused
+U00505,B+,Packed RBCs,2025-06-02,2025-07-14,Transfused
+U00506,A+,Plasma,2025-11-05,2026-11-05,Transfused
+U00507,A+,Packed RBCs,2025-09-04,2025-10-16,Transfused
+U00508,A+,Packed RBCs,2025-06-24,2025-08-05,Transfused
+U00509,O+,Plasma,2025-05-10,2026-05-10,In stock
+U00510,O+,Plasma,2025-01-26,2026-01-26,In stock
+U00511,B+,Packed RBCs,2025-05-09,2025-06-20,Transfused
+U00512,B+,Packed RBCs,2025-01-05,2025-02-16,Transfused
+U00513,O+,Packed RBCs,2025-12-17,2026-01-28,Discarded
+U00514,B+,Packed RBCs,2025-08-22,2025-10-03,Transfused
+U00515,B+,Packed RBCs,2025-07-17,2025-08-28,Transfused
+U00516,A+,Packed RBCs,2025-06-05,2025-07-17,Transfused
+U00517,O+,Packed RBCs,2025-08-25,2025-10-06,Transfused
+U00518,B+,Plasma,2025-06-10,2026-06-10,Transfused
+U00519,O+,Packed RBCs,2025-11-29,2026-01-10,Transfused
+U00520,B+,Plasma,2025-04-29,2026-04-29,In stock
+U00521,A+,Plasma,2025-06-11,2026-06-11,Transfused
+U00522,A+,Plasma,2025-03-07,2026-03-07,Transfused
+U00523,O+,Packed RBCs,2025-09-18,2025-10-30,Transfused
+U00524,A+,Plasma,2025-06-22,2026-06-22,Transfused
+U00525,A+,Plasma,2025-04-13,2026-04-13,Transfused
+U00526,A+,Packed RBCs,2025-04-04,2025-05-16,Transfused
+U00527,O+,Plasma,2025-11-08,2026-11-08,Transfused
+U00528,A-,Packed RBCs,2025-11-22,2026-01-03,Transfused
+U00529,O+,Plasma,2025-03-17,2026-03-17,Transfused
+U00530,O+,Packed RBCs,2025-03-07,2025-04-18,Transfused
+U00531,O+,Plasma,2025-08-01,2026-08-01,Transfused
+U00532,O+,Packed RBCs,2025-12-20,2026-01-31,Transfused
+U00533,A+,Packed RBCs,2025-08-06,2025-09-17,Transfused
+U00534,B+,Plasma,2025-11-11,2026-11-11,Transfused
+U00535,B+,Plasma,2025-10-07,2026-10-07,Transfused
+U00536,O+,Packed RBCs,2025-05-21,2025-07-02,Transfused
+U00537,O+,Packed RBCs,2025-04-14,2025-05-26,Transfused
+U00538,O+,Plasma,2025-10-10,2026-10-10,Transfused
+U00539,B+,Plasma,2025-07-28,2026-07-28,Transfused
+U00540,A+,Plasma,2025-07-31,2026-07-31,Transfused
+U00541,O-,Packed RBCs,2025-01-18,2025-03-01,Transfused
+U00542,B+,Plasma,2025-06-20,2026-06-20,In stock
+U00543,A+,Packed RBCs,2025-10-10,2025-11-21,Transfused
+U00544,B+,Plasma,2025-10-24,2026-10-24,Transfused
+U00545,B+,Packed RBCs,2025-07-17,2025-08-28,Transfused
+U00546,O+,Plasma,2025-10-31,2026-10-31,In stock
+U00547,O+,Plasma,2025-10-21,2026-10-21,Transfused
+U00548,A+,Packed RBCs,2025-03-15,2025-04-26,Transfused
+U00549,A+,Plasma,2025-09-19,2026-09-19,Transfused
+U00550,O+,Plasma,2025-11-27,2026-11-27,Discarded
+U00551,A+,Packed RBCs,2025-06-24,2025-08-05,Transfused
+U00552,A+,Packed RBCs,2025-01-12,2025-02-23,Transfused
+U00553,O+,Packed RBCs,2025-12-24,2026-02-04,Transfused
+U00554,O+,Plasma,2025-01-03,2026-01-03,Transfused
+U00555,O+,Plasma,2025-02-01,2026-02-01,Transfused
+U00556,O+,Packed RBCs,2025-06-26,2025-08-07,Transfused
+U00557,A-,Plasma,2025-04-30,2026-04-30,In stock
+U00558,O+,Plasma,2025-04-20,2026-04-20,In stock
+U00559,O+,Packed RBCs,2025-12-08,2026-01-19,Transfused
+U00560,O+,Packed RBCs,2025-06-04,2025-07-16,Transfused
+U00561,A+,Plasma,2025-01-29,2026-01-29,Transfused
+U00562,O+,Plasma,2025-06-24,2026-06-24,In stock
+U00563,A+,Packed RBCs,2025-04-09,2025-05-21,Expired
+U00564,O+,Plasma,2025-06-20,2026-06-20,Transfused
+U00565,O+,Plasma,2025-11-01,2026-11-01,Transfused
+U00566,B+,Packed RBCs,2025-11-28,2026-01-09,Transfused
+U00567,O+,Plasma,2025-09-17,2026-09-17,Transfused
+U00568,A+,Plasma,2025-12-02,2026-12-02,Transfused
+U00569,A+,Plasma,2025-03-23,2026-03-23,Transfused
+U00570,A+,Plasma,2025-05-07,2026-05-07,In stock
+U00571,B+,Packed RBCs,2025-10-16,2025-11-27,Expired
+U00572,O+,Plasma,2025-04-15,2026-04-15,Transfused
+U00573,O-,Plasma,2025-07-29,2026-07-29,Transfused
+U00574,AB+,Packed RBCs,2025-08-27,2025-10-08,Transfused
+U00575,B+,Plasma,2025-04-24,2026-04-24,In stock
+U00576,O+,Packed RBCs,2025-03-14,2025-04-25,Transfused
+U00577,B+,Plasma,2025-01-01,2026-01-01,Transfused
+U00578,A+,Packed RBCs,2025-05-27,2025-07-08,Transfused
+U00579,B+,Packed RBCs,2025-05-30,2025-07-11,Transfused
+U00580,O+,Packed RBCs,2025-09-20,2025-11-01,Transfused
+U00581,A-,Plasma,2025-09-23,2026-09-23,Transfused
+U00582,AB+,Plasma,2025-01-03,2026-01-03,In stock
+U00583,O+,Plasma,2025-06-25,2026-06-25,Transfused
+U00584,O+,Plasma,2025-10-09,2026-10-09,Transfused
+U00585,O+,Packed RBCs,2025-12-20,2026-01-31,Transfused
+U00586,B+,Plasma,2025-09-25,2026-09-25,In stock
+U00587,O-,Packed RBCs,2025-04-17,2025-05-29,Transfused
+U00588,B-,Packed RBCs,2025-05-22,2025-07-03,Transfused
+U00589,A+,Packed RBCs,2025-05-16,2025-06-27,Transfused
+U00590,B+,Packed RBCs,2025-04-01,2025-05-13,Transfused
+U00591,B+,Packed RBCs,2025-01-02,2025-02-13,Transfused
+U00592,A+,Plasma,2025-07-17,2026-07-17,In stock
+U00593,A-,Packed RBCs,2025-04-09,2025-05-21,Transfused
+U00594,A+,Plasma,2025-04-18,2026-04-18,Transfused
+U00595,O+,Packed RBCs,2025-05-15,2025-06-26,Transfused
+U00596,A+,Packed RBCs,2025-10-27,2025-12-08,Transfused
+U00597,O+,Plasma,2025-09-22,2026-09-22,Transfused
+U00598,B+,Packed RBCs,2025-08-04,2025-09-15,Transfused
+U00599,B+,Packed RBCs,2025-09-24,2025-11-05,Transfused
+U00600,A+,Packed RBCs,2025-04-22,2025-06-03,Transfused
+U00601,AB+,Plasma,2025-05-20,2026-05-20,Transfused
+U00602,B+,Plasma,2025-10-22,2026-10-22,Transfused
+U00603,O+,Plasma,2025-08-16,2026-08-16,Transfused
+U00604,O+,Packed RBCs,2025-08-10,2025-09-21,Transfused
+U00605,O+,Plasma,2025-03-15,2026-03-15,Transfused
+U00606,O+,Plasma,2025-02-18,2026-02-18,Transfused
+U00607,O+,Packed RBCs,2025-03-23,2025-05-04,Transfused
+U00608,A+,Plasma,2025-06-01,2026-06-01,Transfused
+U00609,O-,Packed RBCs,2025-04-08,2025-05-20,Transfused
+U00610,O+,Packed RBCs,2025-06-28,2025-08-09,Transfused
+U00611,AB+,Packed RBCs,2025-04-09,2025-05-21,Transfused
+U00612,B+,Plasma,2025-12-11,2026-12-11,Transfused
+U00613,AB+,Packed RBCs,2025-12-20,2026-01-31,In stock
+U00614,A+,Packed RBCs,2025-04-28,2025-06-09,Transfused
+U00615,O+,Packed RBCs,2025-09-29,2025-11-10,Transfused
+U00616,B+,Plasma,2025-06-13,2026-06-13,Transfused
+U00617,O+,Packed RBCs,2025-10-19,2025-11-30,Transfused
+U00618,O+,Packed RBCs,2025-12-23,2026-02-03,Transfused
+U00619,B+,Packed RBCs,2025-10-30,2025-12-11,Transfused
+U00620,B+,Plasma,2025-06-05,2026-06-05,Transfused
+U00621,O+,Packed RBCs,2025-06-30,2025-08-11,Transfused
+U00622,O+,Packed RBCs,2025-10-29,2025-12-10,Transfused
+U00623,O-,Plasma,2025-05-16,2026-05-16,Transfused
+U00624,O+,Plasma,2025-02-05,2026-02-05,In stock
+U00625,B+,Plasma,2025-05-19,2026-05-19,Transfused
+U00626,O+,Plasma,2025-05-24,2026-05-24,Transfused
+U00627,B+,Plasma,2025-01-31,2026-01-31,Transfused
+U00628,O+,Packed RBCs,2025-03-09,2025-04-20,Expired
+U00629,A+,Plasma,2025-05-25,2026-05-25,Transfused
+U00630,O+,Plasma,2025-11-19,2026-11-19,Transfused
+U00631,A+,Plasma,2025-05-29,2026-05-29,Transfused
+U00632,AB+,Packed RBCs,2025-07-21,2025-09-01,Transfused
+U00633,O+,Plasma,2025-04-20,2026-04-20,In stock
+U00634,O+,Plasma,2025-03-21,2026-03-21,Transfused
+U00635,B+,Plasma,2025-03-04,2026-03-04,Transfused
+U00636,A+,Plasma,2025-02-03,2026-02-03,Transfused
+U00637,O+,Packed RBCs,2025-01-26,2025-03-09,Expired
+U00638,A+,Plasma,2025-06-03,2026-06-03,In stock
+U00639,A+,Packed RBCs,2025-07-27,2025-09-07,Transfused
+U00640,AB+,Plasma,2025-02-05,2026-02-05,Transfused
+U00641,O+,Packed RBCs,2025-11-25,2026-01-06,In stock
+U00642,B+,Plasma,2025-06-27,2026-06-27,Transfused
+U00643,A+,Plasma,2025-11-16,2026-11-16,Transfused
+U00644,B+,Plasma,2025-09-24,2026-09-24,Transfused
+U00645,A+,Packed RBCs,2025-06-02,2025-07-14,Transfused
+U00646,B+,Packed RBCs,2025-04-24,2025-06-05,Transfused
+U00647,B+,Plasma,2025-04-10,2026-04-10,Transfused
+U00648,A+,Plasma,2025-03-03,2026-03-03,Transfused
+U00649,O+,Packed RBCs,2025-07-03,2025-08-14,Transfused
+U00650,A-,Plasma,2025-05-12,2026-05-12,Discarded
+U00651,B+,Packed RBCs,2025-06-30,2025-08-11,Transfused
+U00652,O+,Plasma,2025-03-02,2026-03-02,In stock
+U00653,B+,Plasma,2025-09-06,2026-09-06,Transfused
+U00654,O+,Packed RBCs,2025-11-05,2025-12-17,Transfused
+U00655,A+,Plasma,2025-07-23,2026-07-23,Transfused
+U00656,AB+,Plasma,2025-02-05,2026-02-05,In stock
+U00657,A+,Packed RBCs,2025-02-27,2025-04-10,Transfused
+U00658,O+,Packed RBCs,2025-09-28,2025-11-09,Transfused
+U00659,O+,Packed RBCs,2025-04-24,2025-06-05,Transfused
+U00660,O+,Packed RBCs,2025-05-02,2025-06-13,Transfused
+U00661,O+,Plasma,2025-12-18,2026-12-18,Transfused
+U00662,O+,Packed RBCs,2025-09-23,2025-11-04,Transfused
+U00663,O+,Packed RBCs,2025-06-09,2025-07-21,Discarded
+U00664,O+,Plasma,2025-10-09,2026-10-09,In stock
+U00665,A+,Plasma,2025-04-12,2026-04-12,Transfused
+U00666,O+,Packed RBCs,2025-02-19,2025-04-02,Transfused
+U00667,B+,Packed RBCs,2025-06-20,2025-08-01,Transfused
+U00668,O-,Plasma,2025-10-04,2026-10-04,Transfused
+U00669,O+,Packed RBCs,2025-04-13,2025-05-25,Transfused
+U00670,A+,Packed RBCs,2025-12-12,2026-01-23,Transfused
+U00671,A+,Plasma,2025-04-22,2026-04-22,Transfused
+U00672,O+,Packed RBCs,2025-07-26,2025-09-06,Transfused
+U00673,O+,Plasma,2025-03-09,2026-03-09,Transfused
+U00674,AB+,Plasma,2025-08-24,2026-08-24,Transfused
+U00675,A+,Plasma,2025-03-10,2026-03-10,In stock
+U00676,B+,Packed RBCs,2025-04-28,2025-06-09,Transfused
+U00677,O+,Plasma,2025-01-23,2026-01-23,In stock
+U00678,A+,Packed RBCs,2025-03-05,2025-04-16,Transfused
+U00679,AB+,Packed RBCs,2025-02-13,2025-03-27,Transfused
+U00680,AB+,Plasma,2025-09-29,2026-09-29,Transfused
+U00681,O+,Packed RBCs,2025-09-22,2025-11-03,Transfused
+U00682,A+,Packed RBCs,2025-10-27,2025-12-08,Transfused
+U00683,A+,Plasma,2025-04-24,2026-04-24,Transfused
+U00684,B+,Plasma,2025-03-17,2026-03-17,Transfused
+U00685,O+,Plasma,2025-03-14,2026-03-14,Transfused
+U00686,O+,Packed RBCs,2025-02-11,2025-03-25,Transfused
+U00687,B+,Plasma,2025-02-01,2026-02-01,In stock
+U00688,A+,Plasma,2025-05-09,2026-05-09,In stock
+U00689,A+,Plasma,2025-02-20,2026-02-20,Transfused
+U00690,A-,Packed RBCs,2025-08-17,2025-09-28,Transfused
+U00691,O+,Plasma,2025-08-02,2026-08-02,Transfused
+U00692,O+,Plasma,2025-05-14,2026-05-14,Transfused
+U00693,A+,Packed RBCs,2025-02-12,2025-03-26,Transfused
+U00694,O+,Packed RBCs,2025-12-18,2026-01-29,Transfused
+U00695,O+,Plasma,2025-03-22,2026-03-22,Transfused
+U00696,A+,Plasma,2025-10-16,2026-10-16,In stock
+U00697,A-,Packed RBCs,2025-11-27,2026-01-08,In stock
+U00698,A+,Packed RBCs,2025-12-01,2026-01-12,In stock
+U00699,B+,Plasma,2025-08-07,2026-08-07,Transfused
+U00700,O+,Packed RBCs,2025-08-07,2025-09-18,Transfused
+U00701,A+,Packed RBCs,2025-10-27,2025-12-08,Transfused
+U00702,B+,Plasma,2025-10-03,2026-10-03,Transfused
+U00703,A+,Packed RBCs,2025-09-01,2025-10-13,Transfused
+U00704,B+,Plasma,2025-12-14,2026-12-14,Transfused
+U00705,A+,Packed RBCs,2025-03-27,2025-05-08,Transfused
+U00706,O+,Plasma,2025-01-14,2026-01-14,Transfused
+U00707,A+,Packed RBCs,2025-07-22,2025-09-02,Transfused
+U00708,A+,Plasma,2025-07-29,2026-07-29,Discarded
+U00709,O+,Packed RBCs,2025-11-07,2025-12-19,Transfused
+U00710,A+,Packed RBCs,2025-03-10,2025-04-21,Transfused
+U00711,B+,Plasma,2025-02-04,2026-02-04,In stock
+U00712,O+,Packed RBCs,2025-10-18,2025-11-29,Transfused
+U00713,A+,Plasma,2025-12-09,2026-12-09,Transfused
+U00714,B+,Plasma,2025-03-26,2026-03-26,Transfused
+U00715,A+,Packed RBCs,2025-04-01,2025-05-13,Transfused
+U00716,O+,Plasma,2025-09-28,2026-09-28,Transfused
+U00717,A+,Packed RBCs,2025-08-17,2025-09-28,Transfused
+U00718,A+,Plasma,2025-05-02,2026-05-02,Transfused
+U00719,B+,Packed RBCs,2025-08-14,2025-09-25,Transfused
+U00720,A+,Packed RBCs,2025-08-26,2025-10-07,Transfused
+U00721,O+,Packed RBCs,2025-02-01,2025-03-15,Transfused
+U00722,B+,Plasma,2025-09-05,2026-09-05,In stock
+U00723,O-,Plasma,2025-08-16,2026-08-16,Transfused
+U00724,O+,Packed RBCs,2025-11-28,2026-01-09,Transfused
+U00725,O+,Plasma,2025-03-13,2026-03-13,Transfused
+U00726,O+,Plasma,2025-11-15,2026-11-15,Transfused
+U00727,AB+,Packed RBCs,2025-09-17,2025-10-29,Expired
+U00728,O-,Packed RBCs,2025-06-09,2025-07-21,Expired
+U00729,O+,Plasma,2025-01-05,2026-01-05,Transfused
+U00730,O+,Plasma,2025-09-09,2026-09-09,Transfused
+U00731,O+,Packed RBCs,2025-12-29,2026-02-09,Transfused
+U00732,A+,Plasma,2025-03-08,2026-03-08,Transfused
+U00733,O-,Plasma,2025-02-21,2026-02-21,In stock
+U00734,O+,Packed RBCs,2025-02-05,2025-03-19,Transfused
+U00735,O+,Packed RBCs,2025-03-22,2025-05-03,Transfused
+U00736,A+,Plasma,2025-09-18,2026-09-18,Transfused
+U00737,A+,Packed RBCs,2025-03-21,2025-05-02,Transfused
+U00738,B+,Packed RBCs,2025-11-27,2026-01-08,In stock
+U00739,A+,Plasma,2025-11-16,2026-11-16,Transfused
+U00740,O+,Packed RBCs,2025-09-30,2025-11-11,Transfused
+U00741,O+,Packed RBCs,2025-01-06,2025-02-17,Transfused
+U00742,B-,Packed RBCs,2025-07-08,2025-08-19,Transfused
+U00743,B+,Packed RBCs,2025-03-15,2025-04-26,Transfused
+U00744,O+,Plasma,2025-08-18,2026-08-18,In stock
+U00745,B+,Plasma,2025-08-31,2026-08-31,Transfused
+U00746,O+,Packed RBCs,2025-09-24,2025-11-05,Transfused
+U00747,B+,Packed RBCs,2025-09-05,2025-10-17,Discarded
+U00748,O+,Plasma,2025-07-27,2026-07-27,In stock
+U00749,AB+,Packed RBCs,2025-10-22,2025-12-03,Transfused
+U00750,O+,Packed RBCs,2025-05-13,2025-06-24,Transfused
+U00751,A+,Packed RBCs,2025-11-16,2025-12-28,Transfused
+U00752,B+,Packed RBCs,2025-11-07,2025-12-19,Transfused
+U00753,A+,Packed RBCs,2025-01-29,2025-03-12,Discarded
+U00754,O+,Packed RBCs,2025-05-15,2025-06-26,Transfused
+U00755,O+,Packed RBCs,2025-08-07,2025-09-18,Transfused
+U00756,O+,Packed RBCs,2025-11-26,2026-01-07,Transfused
+U00757,O+,Plasma,2025-12-25,2026-12-25,Transfused
+U00758,O+,Packed RBCs,2025-10-19,2025-11-30,Transfused
+U00759,O+,Packed RBCs,2025-02-02,2025-03-16,Transfused
+U00760,A+,Packed RBCs,2025-10-17,2025-11-28,Transfused
+U00761,O+,Plasma,2025-01-22,2026-01-22,Transfused
+U00762,A+,Packed RBCs,2025-11-01,2025-12-13,Transfused
+U00763,O+,Packed RBCs,2025-09-25,2025-11-06,Transfused
+U00764,O+,Packed RBCs,2025-12-27,2026-02-07,Transfused
+U00765,O+,Plasma,2025-11-03,2026-11-03,Transfused
+U00766,B+,Plasma,2025-12-28,2026-12-28,Transfused
+U00767,O+,Plasma,2025-09-01,2026-09-01,Transfused
+U00768,A+,Packed RBCs,2025-07-03,2025-08-14,Transfused
+U00769,B+,Plasma,2025-04-01,2026-04-01,Transfused
+U00770,A+,Plasma,2025-05-18,2026-05-18,In stock
+U00771,AB+,Plasma,2025-01-15,2026-01-15,Transfused
+U00772,O-,Packed RBCs,2025-09-25,2025-11-06,Transfused
+U00773,O+,Packed RBCs,2025-07-01,2025-08-12,Transfused
+U00774,B+,Packed RBCs,2025-12-20,2026-01-31,Transfused
+U00775,O+,Plasma,2025-12-20,2026-12-20,Transfused
+U00776,O+,Packed RBCs,2025-08-18,2025-09-29,Transfused
+U00777,A+,Plasma,2025-12-05,2026-12-05,Transfused
+U00778,A+,Packed RBCs,2025-01-10,2025-02-21,Transfused
+U00779,O-,Plasma,2025-06-12,2026-06-12,Transfused
+U00780,O+,Plasma,2025-01-15,2026-01-15,Transfused
+U00781,B+,Plasma,2025-02-22,2026-02-22,Transfused
+U00782,A+,Packed RBCs,2025-06-19,2025-07-31,Transfused
+U00783,O+,Plasma,2025-10-17,2026-10-17,Transfused
+U00784,A-,Packed RBCs,2025-10-15,2025-11-26,Transfused
+U00785,B+,Plasma,2025-09-19,2026-09-19,Transfused
+U00786,O+,Packed RBCs,2025-11-20,2026-01-01,In stock
+U00787,AB+,Packed RBCs,2025-12-26,2026-02-06,Transfused
+U00788,O+,Plasma,2025-05-17,2026-05-17,In stock
+U00789,O+,Packed RBCs,2025-02-20,2025-04-03,Transfused
+U00790,O+,Plasma,2025-07-08,2026-07-08,Transfused
+U00791,O-,Packed RBCs,2025-12-10,2026-01-21,Transfused
+U00792,O+,Plasma,2025-07-07,2026-07-07,Transfused
+U00793,O-,Plasma,2025-12-22,2026-12-22,In stock
+U00794,A+,Plasma,2025-02-04,2026-02-04,Transfused
+U00795,O+,Plasma,2025-06-22,2026-06-22,Transfused
+U00796,A+,Packed RBCs,2025-01-01,2025-02-12,Transfused
+U00797,A+,Plasma,2025-09-12,2026-09-12,Transfused
+U00798,A+,Plasma,2025-07-11,2026-07-11,Transfused
+U00799,B+,Packed RBCs,2025-04-05,2025-05-17,Transfused
+U00800,B+,Packed RBCs,2025-07-04,2025-08-15,Transfused
+U00801,AB-,Plasma,2025-08-22,2026-08-22,In stock
+U00802,O+,Plasma,2025-11-12,2026-11-12,In stock
+U00803,B+,Packed RBCs,2025-12-29,2026-02-09,Transfused
+U00804,A+,Packed RBCs,2025-03-08,2025-04-19,Transfused
+U00805,B+,Plasma,2025-01-19,2026-01-19,Transfused
+U00806,AB+,Plasma,2025-11-08,2026-11-08,Transfused
+U00807,B-,Plasma,2025-07-26,2026-07-26,Transfused
+U00808,O+,Packed RBCs,2025-04-10,2025-05-22,Transfused
+U00809,A+,Packed RBCs,2025-08-25,2025-10-06,Transfused
+U00810,O-,Packed RBCs,2025-07-16,2025-08-27,Transfused
+U00811,O-,Plasma,2025-09-08,2026-09-08,Transfused
+U00812,A+,Plasma,2025-09-16,2026-09-16,Transfused
+U00813,O-,Packed RBCs,2025-11-16,2025-12-28,Transfused
+U00814,A+,Plasma,2025-02-23,2026-02-23,Discarded
+U00815,A+,Packed RBCs,2025-11-10,2025-12-22,Transfused
+U00816,B+,Packed RBCs,2025-12-12,2026-01-23,Transfused
+U00817,A+,Plasma,2025-06-13,2026-06-13,Transfused
+U00818,A+,Packed RBCs,2025-12-16,2026-01-27,Transfused
+U00819,A+,Packed RBCs,2025-08-17,2025-09-28,Transfused
+U00820,A+,Packed RBCs,2025-12-21,2026-02-01,Transfused
+U00821,O+,Plasma,2025-07-15,2026-07-15,Transfused
+U00822,O+,Plasma,2025-01-01,2026-01-01,Transfused
+U00823,B+,Packed RBCs,2025-03-03,2025-04-14,Transfused
+U00824,A+,Plasma,2025-08-23,2026-08-23,In stock
+U00825,B+,Plasma,2025-12-10,2026-12-10,Transfused
+U00826,B+,Packed RBCs,2025-09-02,2025-10-14,Transfused
+U00827,O+,Plasma,2025-09-04,2026-09-04,Transfused
+U00828,O+,Packed RBCs,2025-11-18,2025-12-30,Transfused
+U00829,O+,Packed RBCs,2025-04-20,2025-06-01,Transfused
+U00830,O+,Packed RBCs,2025-03-15,2025-04-26,Transfused
+U00831,B+,Packed RBCs,2025-11-19,2025-12-31,Transfused
+U00832,A+,Plasma,2025-02-15,2026-02-15,Transfused
+U00833,O+,Packed RBCs,2025-04-25,2025-06-06,Transfused
+U00834,A+,Packed RBCs,2025-10-23,2025-12-04,Transfused
+U00835,O+,Plasma,2025-04-03,2026-04-03,Transfused
+U00836,O+,Packed RBCs,2025-04-06,2025-05-18,Transfused
+U00837,B+,Plasma,2025-11-21,2026-11-21,Transfused
+U00838,B+,Plasma,2025-01-25,2026-01-25,Transfused
+U00839,O+,Packed RBCs,2025-09-09,2025-10-21,Transfused
+U00840,A+,Plasma,2025-02-03,2026-02-03,Transfused
+U00841,O+,Plasma,2025-02-13,2026-02-13,In stock
+U00842,A+,Plasma,2025-08-24,2026-08-24,Transfused
+U00843,A+,Plasma,2025-07-20,2026-07-20,In stock
+U00844,O+,Packed RBCs,2025-07-15,2025-08-26,Transfused
+U00845,O+,Plasma,2025-04-05,2026-04-05,Transfused
+U00846,A+,Packed RBCs,2025-09-30,2025-11-11,Transfused
+U00847,A+,Plasma,2025-02-24,2026-02-24,Transfused
+U00848,O+,Plasma,2025-10-22,2026-10-22,Transfused
+U00849,B+,Plasma,2025-07-26,2026-07-26,In stock
+U00850,O+,Plasma,2025-01-01,2026-01-01,In stock
+U00851,A-,Packed RBCs,2025-06-30,2025-08-11,Discarded
+U00852,O+,Plasma,2025-12-07,2026-12-07,Transfused
+U00853,O+,Packed RBCs,2025-06-29,2025-08-10,Transfused
+U00854,O+,Packed RBCs,2025-11-18,2025-12-30,Transfused
+U00855,B-,Plasma,2025-01-13,2026-01-13,Discarded
+U00856,O+,Packed RBCs,2025-12-07,2026-01-18,Transfused
+U00857,A+,Plasma,2025-04-02,2026-04-02,In stock
+U00858,B-,Plasma,2025-10-08,2026-10-08,In stock
+U00859,A-,Plasma,2025-01-22,2026-01-22,Transfused
+U00860,O+,Plasma,2025-05-21,2026-05-21,Transfused
+U00861,A+,Plasma,2025-09-19,2026-09-19,Transfused
+U00862,A+,Plasma,2025-04-01,2026-04-01,Transfused
+U00863,B+,Plasma,2025-12-15,2026-12-15,In stock
+U00864,O+,Plasma,2025-11-30,2026-11-30,Transfused
+U00865,O+,Plasma,2025-05-09,2026-05-09,Transfused
+U00866,O+,Plasma,2025-06-03,2026-06-03,In stock
+U00867,O+,Packed RBCs,2025-12-29,2026-02-09,In stock
+U00868,A+,Plasma,2025-06-28,2026-06-28,Transfused
+U00869,O+,Plasma,2025-12-03,2026-12-03,Transfused
+U00870,O+,Plasma,2025-09-12,2026-09-12,Transfused
+U00871,O+,Packed RBCs,2025-06-24,2025-08-05,Transfused
+U00872,O+,Packed RBCs,2025-09-09,2025-10-21,Transfused
+U00873,O+,Plasma,2025-07-16,2026-07-16,Transfused
+U00874,O-,Packed RBCs,2025-09-11,2025-10-23,Transfused
+U00875,A+,Packed RBCs,2025-05-18,2025-06-29,Transfused
+U00876,O+,Packed RBCs,2025-08-16,2025-09-27,Transfused
+U00877,B+,Plasma,2025-08-12,2026-08-12,Transfused
+U00878,O+,Plasma,2025-07-05,2026-07-05,Transfused
+U00879,O+,Packed RBCs,2025-07-14,2025-08-25,Transfused
+U00880,A-,Plasma,2025-10-07,2026-10-07,Transfused
+U00881,AB+,Packed RBCs,2025-03-17,2025-04-28,Expired
+U00882,A+,Plasma,2025-05-25,2026-05-25,In stock
+U00883,O+,Plasma,2025-08-14,2026-08-14,In stock
+U00884,O+,Plasma,2025-04-06,2026-04-06,Transfused
+U00885,O+,Packed RBCs,2025-10-17,2025-11-28,Transfused
+U00886,O+,Packed RBCs,2025-11-28,2026-01-09,In stock
+U00887,O+,Packed RBCs,2025-07-04,2025-08-15,Transfused
+U00888,O+,Packed RBCs,2025-11-05,2025-12-17,Expired
+U00889,A+,Plasma,2025-01-17,2026-01-17,In stock
+U00890,O+,Packed RBCs,2025-09-20,2025-11-01,Transfused
+U00891,O+,Plasma,2025-06-13,2026-06-13,Transfused
+U00892,AB+,Plasma,2025-03-03,2026-03-03,In stock
+U00893,O+,Packed RBCs,2025-11-11,2025-12-23,Transfused
+U00894,O+,Plasma,2025-01-17,2026-01-17,In stock
+U00895,O+,Packed RBCs,2025-12-31,2026-02-11,Transfused
+U00896,B+,Plasma,2025-12-03,2026-12-03,In stock
+U00897,B+,Packed RBCs,2025-10-02,2025-11-13,Transfused
+U00898,A+,Packed RBCs,2025-12-11,2026-01-22,Transfused
+U00899,A+,Packed RBCs,2025-09-16,2025-10-28,Transfused
+U00900,O+,Packed RBCs,2025-04-10,2025-05-22,Transfused
+U00901,O+,Plasma,2025-11-12,2026-11-12,Transfused
+U00902,A+,Plasma,2025-08-18,2026-08-18,Transfused
+U00903,A-,Packed RBCs,2025-08-22,2025-10-03,Transfused
+U00904,B+,Plasma,2025-01-07,2026-01-07,Transfused
+U00905,B+,Plasma,2025-05-23,2026-05-23,Transfused
+U00906,A+,Plasma,2025-05-24,2026-05-24,Transfused
+U00907,O+,Plasma,2025-04-24,2026-04-24,Transfused
+U00908,AB+,Packed RBCs,2025-09-14,2025-10-26,Transfused
+U00909,O+,Packed RBCs,2025-12-28,2026-02-08,Transfused
+U00910,O+,Packed RBCs,2025-05-12,2025-06-23,Expired
+U00911,B+,Plasma,2025-04-11,2026-04-11,In stock
+U00912,B+,Plasma,2025-10-22,2026-10-22,Transfused
+U00913,B+,Plasma,2025-05-18,2026-05-18,Transfused
+U00914,A+,Plasma,2025-11-30,2026-11-30,Transfused
+U00915,O+,Plasma,2025-10-08,2026-10-08,Transfused
+U00916,O+,Packed RBCs,2025-02-20,2025-04-03,Transfused
+U00917,AB+,Plasma,2025-05-10,2026-05-10,Transfused
+U00918,B-,Packed RBCs,2025-09-09,2025-10-21,Transfused
+U00919,O+,Plasma,2025-01-07,2026-01-07,Transfused
+U00920,AB+,Packed RBCs,2025-05-18,2025-06-29,Transfused
+U00921,A+,Packed RBCs,2025-02-19,2025-04-02,Transfused
+U00922,O+,Packed RBCs,2025-03-05,2025-04-16,Transfused
+U00923,A+,Plasma,2025-11-07,2026-11-07,Transfused
+U00924,O+,Packed RBCs,2025-05-08,2025-06-19,Transfused
+U00925,A+,Plasma,2025-10-18,2026-10-18,In stock
+U00926,O+,Plasma,2025-06-25,2026-06-25,In stock
+U00927,B+,Packed RBCs,2025-11-13,2025-12-25,Transfused
+U00928,A+,Plasma,2025-11-24,2026-11-24,In stock
+U00929,AB+,Packed RBCs,2025-09-28,2025-11-09,Transfused
+U00930,AB+,Packed RBCs,2025-10-07,2025-11-18,Transfused
+U00931,O+,Packed RBCs,2025-02-18,2025-04-01,Transfused
+U00932,O+,Packed RBCs,2025-01-02,2025-02-13,Expired
+U00933,O-,Packed RBCs,2025-11-16,2025-12-28,Transfused
+U00934,A+,Packed RBCs,2025-01-21,2025-03-04,Transfused
+U00935,O+,Packed RBCs,2025-01-14,2025-02-25,Transfused
+U00936,O+,Plasma,2025-12-29,2026-12-29,In stock
+U00937,B-,Plasma,2025-02-28,2026-02-28,In stock
+U00938,A+,Packed RBCs,2025-07-23,2025-09-03,Transfused
+U00939,O+,Packed RBCs,2025-01-14,2025-02-25,Transfused
+U00940,A+,Packed RBCs,2025-08-11,2025-09-22,Transfused
+U00941,A+,Packed RBCs,2025-04-05,2025-05-17,Transfused
+U00942,A+,Plasma,2025-05-09,2026-05-09,Transfused
+U00943,A-,Plasma,2025-01-13,2026-01-13,Transfused
+U00944,O-,Plasma,2025-10-31,2026-10-31,Transfused
+U00945,O+,Plasma,2025-12-26,2026-12-26,Transfused
+U00946,O+,Packed RBCs,2025-07-23,2025-09-03,Transfused
+U00947,A+,Plasma,2025-03-16,2026-03-16,Transfused
+U00948,B+,Plasma,2025-08-05,2026-08-05,Transfused
+U00949,A+,Packed RBCs,2025-03-06,2025-04-17,Transfused
+U00950,B+,Packed RBCs,2025-04-02,2025-05-14,Transfused
+U00951,A+,Plasma,2025-10-08,2026-10-08,Transfused
+U00952,O+,Packed RBCs,2025-10-11,2025-11-22,Transfused
+U00953,B+,Plasma,2025-02-22,2026-02-22,Transfused
+U00954,O+,Plasma,2025-03-20,2026-03-20,Transfused
+U00955,B+,Packed RBCs,2025-12-01,2026-01-12,Transfused
+U00956,O+,Plasma,2025-02-20,2026-02-20,Transfused
+U00957,A+,Plasma,2025-06-07,2026-06-07,Transfused
+U00958,B-,Packed RBCs,2025-08-07,2025-09-18,Transfused
+U00959,A+,Plasma,2025-01-13,2026-01-13,In stock
+U00960,O+,Plasma,2025-10-31,2026-10-31,Transfused
+U00961,A+,Plasma,2025-09-19,2026-09-19,Transfused
+U00962,B+,Plasma,2025-04-17,2026-04-17,In stock
+U00963,O+,Packed RBCs,2025-12-31,2026-02-11,Transfused
+U00964,O+,Packed RBCs,2025-04-21,2025-06-02,Transfused
+U00965,O+,Packed RBCs,2025-10-09,2025-11-20,Transfused
+U00966,A+,Plasma,2025-02-24,2026-02-24,Transfused
+U00967,A+,Plasma,2025-10-06,2026-10-06,Transfused
+U00968,A+,Plasma,2025-08-09,2026-08-09,In stock
+U00969,O+,Packed RBCs,2025-10-24,2025-12-05,Transfused
+U00970,B+,Packed RBCs,2025-10-09,2025-11-20,Transfused
+U00971,O+,Plasma,2025-08-24,2026-08-24,Transfused
+U00972,AB+,Packed RBCs,2025-02-15,2025-03-29,Discarded
+U00973,A-,Plasma,2025-06-17,2026-06-17,In stock
+U00974,A+,Plasma,2025-07-15,2026-07-15,In stock
+U00975,A+,Packed RBCs,2025-12-09,2026-01-20,Transfused
+U00976,AB+,Plasma,2025-07-16,2026-07-16,Transfused
+U00977,O+,Packed RBCs,2025-11-30,2026-01-11,Transfused
+U00978,B+,Plasma,2025-02-08,2026-02-08,Transfused
+U00979,O+,Packed RBCs,2025-05-04,2025-06-15,Transfused
+U00980,B+,Plasma,2025-07-13,2026-07-13,Transfused
+U00981,O+,Plasma,2025-11-01,2026-11-01,Transfused
+U00982,A+,Packed RBCs,2025-04-10,2025-05-22,Transfused
+U00983,O-,Packed RBCs,2025-06-11,2025-07-23,Expired
+U00984,O+,Packed RBCs,2025-03-14,2025-04-25,Transfused
+U00985,B+,Plasma,2025-11-12,2026-11-12,Transfused
+U00986,A+,Packed RBCs,2025-12-26,2026-02-06,In stock
+U00987,A+,Packed RBCs,2025-11-05,2025-12-17,Transfused
+U00988,O+,Plasma,2025-02-02,2026-02-02,Transfused
+U00989,O+,Packed RBCs,2025-09-12,2025-10-24,Transfused
+U00990,O+,Packed RBCs,2025-05-06,2025-06-17,Expired
+U00991,A+,Packed RBCs,2025-07-16,2025-08-27,Transfused
+U00992,O+,Plasma,2025-08-14,2026-08-14,Discarded
+U00993,B+,Plasma,2025-08-06,2026-08-06,Transfused
+U00994,A-,Plasma,2025-05-28,2026-05-28,Transfused
+U00995,B-,Plasma,2025-07-21,2026-07-21,Transfused
+U00996,AB+,Packed RBCs,2025-01-07,2025-02-18,Transfused
+U00997,B+,Plasma,2025-08-03,2026-08-03,Transfused
+U00998,O+,Packed RBCs,2025-11-13,2025-12-25,Transfused
+U00999,A-,Packed RBCs,2025-11-24,2026-01-05,Transfused
+U01000,O+,Packed RBCs,2025-03-29,2025-05-10,Expired
+U01001,AB+,Plasma,2025-02-09,2026-02-09,In stock
+U01002,AB+,Plasma,2025-05-31,2026-05-31,Discarded
+U01003,A+,Packed RBCs,2025-04-26,2025-06-07,Transfused
+U01004,A+,Plasma,2025-11-28,2026-11-28,In stock
+U01005,O+,Packed RBCs,2025-09-17,2025-10-29,Transfused
+U01006,A+,Plasma,2025-12-20,2026-12-20,In stock
+U01007,O+,Packed RBCs,2025-07-04,2025-08-15,Transfused
+U01008,O+,Packed RBCs,2025-11-30,2026-01-11,Transfused
+U01009,O+,Plasma,2025-09-15,2026-09-15,Transfused
+U01010,B+,Plasma,2025-05-31,2026-05-31,Transfused
+U01011,O-,Packed RBCs,2025-01-11,2025-02-22,Transfused
+U01012,O+,Packed RBCs,2025-09-29,2025-11-10,Transfused
+U01013,O+,Packed RBCs,2025-01-31,2025-03-14,Transfused
+U01014,O+,Plasma,2025-11-06,2026-11-06,Transfused
+U01015,O+,Packed RBCs,2025-04-16,2025-05-28,Transfused
+U01016,O+,Packed RBCs,2025-03-13,2025-04-24,Transfused
+U01017,A+,Packed RBCs,2025-08-19,2025-09-30,Transfused
+U01018,A+,Plasma,2025-12-20,2026-12-20,Transfused
+U01019,A+,Packed RBCs,2025-09-14,2025-10-26,Transfused
+U01020,O+,Packed RBCs,2025-02-07,2025-03-21,Transfused
+U01021,B+,Plasma,2025-04-21,2026-04-21,Transfused
+U01022,O+,Plasma,2025-08-29,2026-08-29,In stock
+U01023,A+,Plasma,2025-03-09,2026-03-09,Transfused
+U01024,A+,Plasma,2025-03-29,2026-03-29,In stock
+U01025,AB+,Packed RBCs,2025-06-30,2025-08-11,Transfused
+U01026,O+,Plasma,2025-03-20,2026-03-20,In stock
+U01027,B+,Plasma,2025-07-14,2026-07-14,In stock
+U01028,O+,Plasma,2025-02-20,2026-02-20,Transfused
+U01029,AB+,Packed RBCs,2025-04-18,2025-05-30,Transfused
+U01030,A+,Packed RBCs,2025-12-10,2026-01-21,Transfused
+U01031,A+,Packed RBCs,2025-10-05,2025-11-16,Transfused
+U01032,AB+,Plasma,2025-02-16,2026-02-16,Transfused
+U01033,B+,Plasma,2025-04-25,2026-04-25,Transfused
+U01034,O+,Plasma,2025-11-30,2026-11-30,In stock
+U01035,O+,Packed RBCs,2025-12-23,2026-02-03,In stock
+U01036,B-,Plasma,2025-03-02,2026-03-02,Transfused
+U01037,O+,Plasma,2025-12-02,2026-12-02,Transfused
+U01038,O+,Packed RBCs,2025-05-01,2025-06-12,Transfused
+U01039,A-,Plasma,2025-02-20,2026-02-20,Transfused
+U01040,O+,Packed RBCs,2025-03-19,2025-04-30,Transfused
+U01041,O+,Packed RBCs,2025-07-12,2025-08-23,Transfused
+U01042,O+,Plasma,2025-12-27,2026-12-27,In stock
+U01043,O+,Packed RBCs,2025-12-17,2026-01-28,Transfused
+U01044,A+,Plasma,2025-02-03,2026-02-03,Transfused
+U01045,A+,Plasma,2025-05-15,2026-05-15,Transfused
+U01046,O+,Plasma,2025-11-11,2026-11-11,Transfused
+U01047,O+,Plasma,2025-12-13,2026-12-13,Transfused
+U01048,B+,Packed RBCs,2025-04-20,2025-06-01,Transfused
+U01049,B+,Plasma,2025-03-31,2026-03-31,Transfused
+U01050,A+,Plasma,2025-12-14,2026-12-14,In stock
+U01051,O+,Plasma,2025-05-20,2026-05-20,Transfused
+U01052,A+,Plasma,2025-10-01,2026-10-01,In stock
+U01053,A+,Packed RBCs,2025-05-06,2025-06-17,Transfused
+U01054,A+,Plasma,2025-04-07,2026-04-07,Transfused
+U01055,AB+,Plasma,2025-11-22,2026-11-22,Transfused
+U01056,A+,Plasma,2025-07-06,2026-07-06,In stock
+U01057,A+,Packed RBCs,2025-07-11,2025-08-22,Transfused
+U01058,O+,Plasma,2025-02-28,2026-02-28,Transfused
+U01059,A+,Plasma,2025-04-04,2026-04-04,Transfused
+U01060,B+,Packed RBCs,2025-05-29,2025-07-10,Transfused
+U01061,B+,Plasma,2025-07-03,2026-07-03,Transfused
+U01062,O+,Packed RBCs,2025-01-10,2025-02-21,Expired
+U01063,B-,Plasma,2025-04-22,2026-04-22,In stock
+U01064,B+,Packed RBCs,2025-09-06,2025-10-18,Transfused
+U01065,A+,Packed RBCs,2025-07-30,2025-09-10,Discarded
+U01066,A+,Plasma,2025-08-05,2026-08-05,Transfused
+U01067,B+,Packed RBCs,2025-11-19,2025-12-31,Transfused
+U01068,O+,Plasma,2025-04-10,2026-04-10,In stock
+U01069,A+,Plasma,2025-01-19,2026-01-19,Transfused
+U01070,B+,Plasma,2025-01-05,2026-01-05,Transfused
+U01071,A+,Packed RBCs,2025-11-24,2026-01-05,In stock
+U01072,AB+,Plasma,2025-12-09,2026-12-09,In stock
+U01073,A+,Packed RBCs,2025-07-13,2025-08-24,Expired
+U01074,A+,Plasma,2025-02-15,2026-02-15,In stock
+U01075,O+,Plasma,2025-01-26,2026-01-26,Transfused
+U01076,O-,Packed RBCs,2025-04-30,2025-06-11,Transfused
+U01077,O+,Plasma,2025-02-09,2026-02-09,Transfused
+U01078,B+,Packed RBCs,2025-01-10,2025-02-21,Transfused
+U01079,A+,Plasma,2025-04-10,2026-04-10,In stock
+U01080,O-,Plasma,2025-05-20,2026-05-20,Transfused
+U01081,O-,Packed RBCs,2025-10-30,2025-12-11,Transfused
+U01082,O+,Plasma,2025-05-27,2026-05-27,Transfused
+U01083,AB-,Plasma,2025-09-19,2026-09-19,In stock
+U01084,A+,Packed RBCs,2025-07-14,2025-08-25,Transfused
+U01085,O+,Packed RBCs,2025-11-01,2025-12-13,Transfused
+U01086,A+,Plasma,2025-04-29,2026-04-29,Transfused
+U01087,O+,Packed RBCs,2025-12-22,2026-02-02,Transfused
+U01088,A+,Packed RBCs,2025-04-02,2025-05-14,Transfused
+U01089,O+,Packed RBCs,2025-02-12,2025-03-26,Transfused
+U01090,A+,Plasma,2025-10-14,2026-10-14,In stock
+U01091,O+,Plasma,2025-07-20,2026-07-20,In stock
+U01092,A+,Plasma,2025-04-12,2026-04-12,In stock
+U01093,B+,Plasma,2025-03-02,2026-03-02,Transfused
+U01094,O-,Packed RBCs,2025-05-02,2025-06-13,Transfused
+U01095,O+,Plasma,2025-08-21,2026-08-21,Transfused
+U01096,A+,Plasma,2025-06-29,2026-06-29,Transfused
+U01097,O+,Plasma,2025-02-11,2026-02-11,In stock
+U01098,A+,Packed RBCs,2025-04-10,2025-05-22,Transfused
+U01099,A-,Packed RBCs,2025-07-07,2025-08-18,Transfused
+U01100,O+,Plasma,2025-09-23,2026-09-23,Transfused
+U01101,AB+,Packed RBCs,2025-07-30,2025-09-10,Expired
+U01102,B+,Plasma,2025-01-31,2026-01-31,In stock
+U01103,O+,Plasma,2025-02-19,2026-02-19,Transfused
+U01104,B+,Packed RBCs,2025-04-28,2025-06-09,Transfused
+U01105,O+,Packed RBCs,2025-09-14,2025-10-26,Transfused
+U01106,AB+,Plasma,2025-06-03,2026-06-03,Transfused
+U01107,O+,Packed RBCs,2025-02-13,2025-03-27,Transfused
+U01108,O+,Plasma,2025-04-05,2026-04-05,Transfused
+U01109,B+,Packed RBCs,2025-08-03,2025-09-14,Transfused
+U01110,A+,Packed RBCs,2025-11-03,2025-12-15,Transfused
+U01111,O+,Packed RBCs,2025-03-27,2025-05-08,Transfused
+U01112,A+,Plasma,2025-05-10,2026-05-10,In stock
+U01113,O+,Packed RBCs,2025-03-26,2025-05-07,Transfused
+U01114,A+,Packed RBCs,2025-06-03,2025-07-15,Transfused
+U01115,B+,Plasma,2025-06-17,2026-06-17,Transfused
+U01116,AB+,Packed RBCs,2025-06-21,2025-08-02,Transfused
+U01117,O+,Packed RBCs,2025-02-26,2025-04-09,Transfused
+U01118,A+,Packed RBCs,2025-10-31,2025-12-12,Transfused
+U01119,B-,Packed RBCs,2025-07-25,2025-09-05,Transfused
+U01120,A+,Packed RBCs,2025-03-21,2025-05-02,Transfused
+U01121,B+,Packed RBCs,2025-06-01,2025-07-13,Transfused
+U01122,O+,Plasma,2025-10-30,2026-10-30,Transfused
+U01123,AB+,Plasma,2025-09-24,2026-09-24,Transfused
+U01124,A+,Packed RBCs,2025-12-13,2026-01-24,Transfused
+U01125,AB+,Plasma,2025-07-25,2026-07-25,In stock
+U01126,B+,Packed RBCs,2025-04-08,2025-05-20,Transfused
+U01127,AB+,Plasma,2025-02-22,2026-02-22,Transfused
+U01128,O+,Packed RBCs,2025-03-03,2025-04-14,Transfused
+U01129,B+,Packed RBCs,2025-07-15,2025-08-26,Transfused
+U01130,O+,Plasma,2025-10-15,2026-10-15,Transfused
+U01131,O+,Packed RBCs,2025-09-03,2025-10-15,Transfused
+U01132,O+,Plasma,2025-04-25,2026-04-25,In stock
+U01133,A+,Plasma,2025-04-14,2026-04-14,Transfused
+U01134,A+,Plasma,2025-03-25,2026-03-25,Transfused
+U01135,O-,Plasma,2025-04-13,2026-04-13,In stock
+U01136,O+,Plasma,2025-01-29,2026-01-29,Discarded
+U01137,O+,Plasma,2025-03-03,2026-03-03,Transfused
+U01138,A+,Packed RBCs,2025-08-13,2025-09-24,Transfused
+U01139,B+,Packed RBCs,2025-03-26,2025-05-07,Expired
+U01140,A+,Plasma,2025-12-08,2026-12-08,Transfused
+U01141,A+,Plasma,2025-02-18,2026-02-18,In stock
+U01142,B+,Packed RBCs,2025-11-18,2025-12-30,Transfused
+U01143,B+,Plasma,2025-11-04,2026-11-04,In stock
+U01144,O+,Plasma,2025-08-03,2026-08-03,Transfused
+U01145,O+,Plasma,2025-04-12,2026-04-12,Transfused
+U01146,A+,Plasma,2025-06-10,2026-06-10,In stock
+U01147,AB+,Plasma,2025-08-18,2026-08-18,In stock
+U01148,A+,Packed RBCs,2025-12-23,2026-02-03,Transfused
+U01149,O+,Packed RBCs,2025-04-14,2025-05-26,Transfused
+U01150,A+,Plasma,2025-08-30,2026-08-30,Transfused
+U01151,A+,Plasma,2025-11-01,2026-11-01,Transfused
+U01152,A+,Plasma,2025-12-16,2026-12-16,Transfused
+U01153,A+,Plasma,2025-05-09,2026-05-09,Transfused
+U01154,A-,Packed RBCs,2025-09-09,2025-10-21,Transfused
+U01155,O+,Plasma,2025-07-09,2026-07-09,Transfused
+U01156,A+,Packed RBCs,2025-09-12,2025-10-24,Transfused
+U01157,A+,Plasma,2025-05-05,2026-05-05,Transfused
+U01158,AB+,Plasma,2025-09-13,2026-09-13,Transfused
+U01159,B+,Plasma,2025-11-20,2026-11-20,In stock
+U01160,A+,Plasma,2025-02-15,2026-02-15,In stock
+U01161,B+,Plasma,2025-11-19,2026-11-19,Transfused
+U01162,A+,Plasma,2025-04-03,2026-04-03,Transfused
+U01163,A-,Packed RBCs,2025-01-12,2025-02-23,Transfused
+U01164,O+,Packed RBCs,2025-01-25,2025-03-08,Transfused
+U01165,O+,Plasma,2025-07-06,2026-07-06,Transfused
+U01166,B+,Plasma,2025-12-07,2026-12-07,In stock
+U01167,O+,Plasma,2025-03-03,2026-03-03,Transfused
+U01168,AB+,Packed RBCs,2025-12-29,2026-02-09,Transfused
+U01169,A+,Plasma,2025-01-29,2026-01-29,Transfused
+U01170,A+,Plasma,2025-08-09,2026-08-09,Transfused
+U01171,O+,Packed RBCs,2025-08-08,2025-09-19,Transfused
+U01172,B+,Plasma,2025-02-26,2026-02-26,Transfused
+U01173,O+,Packed RBCs,2025-11-11,2025-12-23,Transfused
+U01174,A-,Plasma,2025-02-15,2026-02-15,Transfused
+U01175,AB+,Packed RBCs,2025-02-25,2025-04-08,Transfused
+U01176,O+,Plasma,2025-06-12,2026-06-12,Transfused
+U01177,O+,Plasma,2025-05-12,2026-05-12,In stock
+U01178,AB+,Packed RBCs,2025-05-23,2025-07-04,Transfused
+U01179,A+,Packed RBCs,2025-05-15,2025-06-26,Transfused
+U01180,O+,Plasma,2025-03-13,2026-03-13,In stock
+U01181,A+,Plasma,2025-08-09,2026-08-09,Transfused
+U01182,O+,Packed RBCs,2025-02-02,2025-03-16,Expired
+U01183,A+,Plasma,2025-07-30,2026-07-30,Transfused
+U01184,B+,Packed RBCs,2025-08-25,2025-10-06,Transfused
+U01185,O-,Packed RBCs,2025-06-02,2025-07-14,Transfused
+U01186,B+,Packed RBCs,2025-10-17,2025-11-28,Transfused
+U01187,O+,Plasma,2025-08-19,2026-08-19,Transfused
+U01188,A+,Packed RBCs,2025-01-24,2025-03-07,Transfused
+U01189,A+,Plasma,2025-05-26,2026-05-26,In stock
+U01190,B-,Plasma,2025-04-23,2026-04-23,Transfused
+U01191,O+,Packed RBCs,2025-04-25,2025-06-06,Expired
+U01192,A+,Plasma,2025-04-20,2026-04-20,Transfused
+U01193,O-,Packed RBCs,2025-10-14,2025-11-25,Transfused
+U01194,A+,Packed RBCs,2025-07-17,2025-08-28,Transfused
+U01195,O+,Packed RBCs,2025-03-22,2025-05-03,Transfused
+U01196,A+,Plasma,2025-08-09,2026-08-09,In stock
+U01197,O+,Packed RBCs,2025-05-28,2025-07-09,Transfused
+U01198,O-,Plasma,2025-05-30,2026-05-30,Transfused
+U01199,O+,Plasma,2025-02-12,2026-02-12,Transfused
+U01200,O+,Plasma,2025-11-13,2026-11-13,Transfused
+U01201,O+,Packed RBCs,2025-11-18,2025-12-30,Transfused
+U01202,B+,Plasma,2025-05-23,2026-05-23,Transfused
+U01203,O+,Packed RBCs,2025-04-23,2025-06-04,Transfused
+U01204,AB+,Plasma,2025-04-21,2026-04-21,Transfused
+U01205,AB+,Plasma,2025-06-28,2026-06-28,In stock
+U01206,O-,Packed RBCs,2025-10-07,2025-11-18,Transfused
+U01207,O+,Plasma,2025-11-17,2026-11-17,Transfused
+U01208,O+,Plasma,2025-11-04,2026-11-04,Transfused
+U01209,A+,Packed RBCs,2025-08-24,2025-10-05,Transfused
+U01210,A-,Packed RBCs,2025-11-17,2025-12-29,Transfused
+U01211,B+,Packed RBCs,2025-01-24,2025-03-07,Expired
+U01212,O+,Packed RBCs,2025-03-03,2025-04-14,Transfused
+U01213,B+,Packed RBCs,2025-04-26,2025-06-07,Transfused
+U01214,O-,Plasma,2025-03-13,2026-03-13,Transfused
+U01215,A-,Plasma,2025-09-21,2026-09-21,Transfused
+U01216,B+,Packed RBCs,2025-06-18,2025-07-30,Discarded
+U01217,AB+,Plasma,2025-03-20,2026-03-20,Transfused
+U01218,AB+,Packed RBCs,2025-12-20,2026-01-31,Transfused
+U01219,O+,Packed RBCs,2025-04-06,2025-05-18,Transfused
+U01220,O+,Plasma,2025-08-15,2026-08-15,Transfused
+U01221,B+,Plasma,2025-08-05,2026-08-05,In stock
+U01222,O+,Packed RBCs,2025-08-16,2025-09-27,Transfused
+U01223,A+,Plasma,2025-11-07,2026-11-07,In stock
+U01224,AB-,Packed RBCs,2025-04-30,2025-06-11,Transfused
+U01225,A+,Packed RBCs,2025-06-12,2025-07-24,Transfused
+U01226,A+,Packed RBCs,2025-12-28,2026-02-08,Transfused
+U01227,O-,Plasma,2025-07-06,2026-07-06,Transfused
+U01228,O+,Packed RBCs,2025-03-08,2025-04-19,Transfused
+U01229,AB-,Packed RBCs,2025-01-21,2025-03-04,Transfused
+U01230,O-,Plasma,2025-07-24,2026-07-24,In stock
+U01231,A+,Plasma,2025-02-27,2026-02-27,Transfused
+U01232,O+,Packed RBCs,2025-09-04,2025-10-16,Transfused
+U01233,O+,Packed RBCs,2025-07-01,2025-08-12,Transfused
+U01234,O-,Packed RBCs,2025-10-23,2025-12-04,Transfused
+U01235,O+,Packed RBCs,2025-01-24,2025-03-07,Transfused
+U01236,O+,Plasma,2025-10-24,2026-10-24,Transfused
+U01237,AB+,Plasma,2025-11-06,2026-11-06,Transfused
+U01238,A+,Packed RBCs,2025-05-22,2025-07-03,Transfused
+U01239,B+,Packed RBCs,2025-08-06,2025-09-17,Transfused
+U01240,B+,Packed RBCs,2025-04-09,2025-05-21,Transfused
+U01241,O+,Plasma,2025-07-25,2026-07-25,Transfused
+U01242,O+,Plasma,2025-12-24,2026-12-24,In stock
+U01243,A+,Packed RBCs,2025-01-16,2025-02-27,Transfused
+U01244,O+,Packed RBCs,2025-07-21,2025-09-01,Transfused
+U01245,A+,Packed RBCs,2025-08-19,2025-09-30,Transfused
+U01246,B+,Packed RBCs,2025-04-13,2025-05-25,Transfused
+U01247,B+,Plasma,2025-03-03,2026-03-03,In stock
+U01248,A+,Packed RBCs,2025-02-20,2025-04-03,Transfused
+U01249,O+,Plasma,2025-02-09,2026-02-09,Transfused
+U01250,O+,Packed RBCs,2025-10-21,2025-12-02,Transfused
+U01251,AB+,Packed RBCs,2025-07-17,2025-08-28,Transfused
+U01252,O+,Packed RBCs,2025-11-06,2025-12-18,Transfused
+U01253,A+,Packed RBCs,2025-06-11,2025-07-23,Transfused
+U01254,O+,Packed RBCs,2025-07-27,2025-09-07,Transfused
+U01255,O-,Packed RBCs,2025-12-11,2026-01-22,In stock
+U01256,O+,Packed RBCs,2025-05-21,2025-07-02,Expired
+U01257,A+,Packed RBCs,2025-07-04,2025-08-15,Expired
+U01258,A+,Packed RBCs,2025-08-29,2025-10-10,Transfused
+U01259,B+,Plasma,2025-08-23,2026-08-23,Transfused
+U01260,O-,Plasma,2025-12-24,2026-12-24,Transfused
+U01261,B+,Packed RBCs,2025-10-28,2025-12-09,Discarded
+U01262,O+,Packed RBCs,2025-07-31,2025-09-11,Transfused
+U01263,O+,Plasma,2025-07-24,2026-07-24,Transfused
+U01264,B+,Packed RBCs,2025-10-15,2025-11-26,Transfused
+U01265,A-,Packed RBCs,2025-10-03,2025-11-14,Discarded
+U01266,O+,Packed RBCs,2025-11-18,2025-12-30,Transfused
+U01267,B+,Plasma,2025-12-30,2026-12-30,Transfused
+U01268,O+,Packed RBCs,2025-10-04,2025-11-15,Transfused
+U01269,A+,Packed RBCs,2025-02-27,2025-04-10,Transfused
+U01270,A+,Packed RBCs,2025-06-27,2025-08-08,Transfused
+U01271,A+,Packed RBCs,2025-01-20,2025-03-03,Transfused
+U01272,B-,Plasma,2025-03-07,2026-03-07,Transfused
+U01273,B+,Plasma,2025-03-12,2026-03-12,Transfused
+U01274,A+,Plasma,2025-09-12,2026-09-12,Transfused
+U01275,B+,Packed RBCs,2025-05-16,2025-06-27,Transfused
+U01276,A+,Plasma,2025-10-31,2026-10-31,Transfused
+U01277,A+,Plasma,2025-08-17,2026-08-17,Transfused
+U01278,A+,Packed RBCs,2025-12-18,2026-01-29,Transfused
+U01279,A+,Plasma,2025-01-10,2026-01-10,Transfused
+U01280,O+,Plasma,2025-02-25,2026-02-25,In stock
+U01281,O+,Plasma,2025-10-25,2026-10-25,Transfused
+U01282,O+,Plasma,2025-02-11,2026-02-11,In stock
+U01283,A+,Plasma,2025-04-14,2026-04-14,In stock
+U01284,O+,Plasma,2025-08-21,2026-08-21,Transfused
+U01285,B+,Packed RBCs,2025-06-05,2025-07-17,Discarded
+U01286,AB+,Plasma,2025-10-29,2026-10-29,Transfused
+U01287,O+,Packed RBCs,2025-02-13,2025-03-27,Transfused
+U01288,A+,Packed RBCs,2025-01-28,2025-03-11,Transfused
+U01289,AB+,Packed RBCs,2025-11-19,2025-12-31,Transfused
+U01290,O+,Plasma,2025-08-13,2026-08-13,In stock
+U01291,A+,Plasma,2025-02-23,2026-02-23,Transfused
+U01292,A+,Plasma,2025-04-08,2026-04-08,Transfused
+U01293,B+,Packed RBCs,2025-03-08,2025-04-19,Transfused
+U01294,A-,Plasma,2025-12-31,2026-12-31,In stock
+U01295,O+,Packed RBCs,2025-04-24,2025-06-05,Transfused
+U01296,A-,Plasma,2025-05-12,2026-05-12,Transfused
+U01297,B+,Plasma,2025-12-31,2026-12-31,Transfused
+U01298,B+,Packed RBCs,2025-01-30,2025-03-13,Transfused
+U01299,A+,Plasma,2025-11-07,2026-11-07,In stock
+U01300,AB+,Plasma,2025-10-13,2026-10-13,Transfused
+U01301,O+,Packed RBCs,2025-02-07,2025-03-21,Discarded
+U01302,B+,Packed RBCs,2025-04-20,2025-06-01,Transfused
+U01303,O+,Packed RBCs,2025-11-24,2026-01-05,Transfused
+U01304,A+,Packed RBCs,2025-06-02,2025-07-14,Transfused
+U01305,B+,Packed RBCs,2025-09-27,2025-11-08,Transfused
+U01306,O+,Plasma,2025-02-17,2026-02-17,Transfused
+U01307,O+,Packed RBCs,2025-10-11,2025-11-22,Transfused
+U01308,B+,Plasma,2025-05-01,2026-05-01,In stock
+U01309,B+,Packed RBCs,2025-04-01,2025-05-13,Transfused
+U01310,B+,Packed RBCs,2025-02-18,2025-04-01,Transfused
+U01311,O+,Packed RBCs,2025-10-15,2025-11-26,Transfused
+U01312,B+,Plasma,2025-04-04,2026-04-04,Transfused
+U01313,O+,Packed RBCs,2025-08-06,2025-09-17,Transfused
+U01314,B+,Packed RBCs,2025-07-31,2025-09-11,Expired
+U01315,A+,Plasma,2025-05-19,2026-05-19,Transfused
+U01316,A+,Packed RBCs,2025-04-20,2025-06-01,Transfused
+U01317,A+,Plasma,2025-01-06,2026-01-06,Transfused
+U01318,O+,Packed RBCs,2025-09-01,2025-10-13,Discarded
+U01319,B+,Packed RBCs,2025-06-30,2025-08-11,Transfused
+U01320,A+,Plasma,2025-11-25,2026-11-25,In stock
+U01321,B+,Packed RBCs,2025-03-15,2025-04-26,Expired
+U01322,A+,Packed RBCs,2025-07-30,2025-09-10,Expired
+U01323,O+,Plasma,2025-01-17,2026-01-17,Transfused
+U01324,A+,Plasma,2025-01-11,2026-01-11,In stock
+U01325,A+,Packed RBCs,2025-06-17,2025-07-29,Transfused
+U01326,O-,Packed RBCs,2025-12-17,2026-01-28,In stock
+U01327,AB+,Plasma,2025-09-01,2026-09-01,Transfused
+U01328,O+,Packed RBCs,2025-03-14,2025-04-25,Transfused
+U01329,B+,Plasma,2025-11-18,2026-11-18,In stock
+U01330,O+,Packed RBCs,2025-05-07,2025-06-18,Transfused
+U01331,B+,Packed RBCs,2025-05-16,2025-06-27,Transfused
+U01332,A+,Packed RBCs,2025-07-12,2025-08-23,Expired
+U01333,O+,Packed RBCs,2025-11-23,2026-01-04,Transfused
+U01334,A+,Plasma,2025-08-14,2026-08-14,In stock
+U01335,A+,Plasma,2025-05-13,2026-05-13,Transfused
+U01336,B+,Plasma,2025-05-05,2026-05-05,In stock
+U01337,A+,Packed RBCs,2025-02-26,2025-04-09,Transfused
+U01338,B+,Plasma,2025-06-10,2026-06-10,Transfused
+U01339,A+,Plasma,2025-12-23,2026-12-23,Transfused
+U01340,B+,Packed RBCs,2025-08-17,2025-09-28,Transfused
+U01341,O+,Plasma,2025-05-25,2026-05-25,Transfused
+U01342,A+,Plasma,2025-06-16,2026-06-16,In stock
+U01343,A+,Packed RBCs,2025-03-11,2025-04-22,Transfused
+U01344,A+,Packed RBCs,2025-04-14,2025-05-26,Transfused
+U01345,O+,Plasma,2025-08-01,2026-08-01,Transfused
+U01346,A+,Packed RBCs,2025-05-30,2025-07-11,Transfused
+U01347,O+,Plasma,2025-01-09,2026-01-09,Transfused
+U01348,A+,Plasma,2025-05-21,2026-05-21,Transfused
+U01349,O+,Packed RBCs,2025-07-14,2025-08-25,Transfused
+U01350,B+,Packed RBCs,2025-04-17,2025-05-29,Transfused
+U01351,AB+,Packed RBCs,2025-07-04,2025-08-15,Transfused
+U01352,O+,Packed RBCs,2025-08-08,2025-09-19,Transfused
+U01353,O+,Packed RBCs,2025-04-16,2025-05-28,Transfused
+U01354,A+,Plasma,2025-07-06,2026-07-06,In stock
+U01355,O+,Plasma,2025-04-28,2026-04-28,In stock
+U01356,AB+,Packed RBCs,2025-05-31,2025-07-12,Transfused
+U01357,O+,Plasma,2025-07-06,2026-07-06,Transfused
+U01358,A+,Plasma,2025-09-16,2026-09-16,In stock
+U01359,A+,Packed RBCs,2025-01-27,2025-03-10,Transfused
+U01360,O+,Packed RBCs,2025-10-24,2025-12-05,Transfused
+U01361,O+,Plasma,2025-10-03,2026-10-03,Transfused
+U01362,O+,Packed RBCs,2025-08-25,2025-10-06,Transfused
+U01363,B+,Plasma,2025-03-11,2026-03-11,In stock
+U01364,B-,Packed RBCs,2025-05-05,2025-06-16,Transfused
+U01365,A+,Packed RBCs,2025-09-28,2025-11-09,Transfused
+U01366,B+,Packed RBCs,2025-12-08,2026-01-19,In stock
+U01367,O+,Plasma,2025-12-23,2026-12-23,Transfused
+U01368,A+,Packed RBCs,2025-02-08,2025-03-22,Transfused
+U01369,A+,Plasma,2025-09-07,2026-09-07,Transfused
+U01370,O+,Packed RBCs,2025-10-22,2025-12-03,Transfused
+U01371,B+,Packed RBCs,2025-09-30,2025-11-11,Transfused
+U01372,B+,Packed RBCs,2025-06-03,2025-07-15,Transfused
+U01373,O+,Plasma,2025-09-18,2026-09-18,In stock
+U01374,O+,Packed RBCs,2025-05-25,2025-07-06,Transfused
+U01375,B+,Packed RBCs,2025-02-20,2025-04-03,Transfused
+U01376,B-,Packed RBCs,2025-11-04,2025-12-16,Transfused
+U01377,A+,Plasma,2025-02-22,2026-02-22,In stock
+U01378,AB+,Plasma,2025-08-28,2026-08-28,Transfused
+U01379,B-,Packed RBCs,2025-05-19,2025-06-30,Transfused
+U01380,B+,Plasma,2025-12-22,2026-12-22,Transfused
+U01381,B+,Plasma,2025-05-12,2026-05-12,Transfused
+U01382,O+,Plasma,2025-11-17,2026-11-17,Transfused
+U01383,A+,Plasma,2025-04-19,2026-04-19,Transfused
+U01384,A+,Packed RBCs,2025-02-12,2025-03-26,Transfused
+U01385,O-,Packed RBCs,2025-05-23,2025-07-04,Transfused
+U01386,O+,Plasma,2025-07-03,2026-07-03,Transfused
+U01387,A+,Plasma,2025-12-31,2026-12-31,Transfused
+U01388,O+,Plasma,2025-10-08,2026-10-08,Transfused
+U01389,B+,Packed RBCs,2025-06-02,2025-07-14,Transfused
+U01390,A+,Plasma,2025-01-31,2026-01-31,In stock
+U01391,B+,Plasma,2025-05-18,2026-05-18,Discarded
+U01392,O+,Packed RBCs,2025-07-18,2025-08-29,Transfused
+U01393,B+,Packed RBCs,2025-06-20,2025-08-01,Transfused
+U01394,B+,Packed RBCs,2025-12-29,2026-02-09,In stock
+U01395,A+,Plasma,2025-04-17,2026-04-17,Transfused
+U01396,O+,Packed RBCs,2025-03-29,2025-05-10,Expired
+U01397,A+,Plasma,2025-04-16,2026-04-16,In stock
+U01398,B+,Packed RBCs,2025-02-12,2025-03-26,Transfused
+U01399,O+,Plasma,2025-02-15,2026-02-15,Transfused
+U01400,O+,Plasma,2025-04-16,2026-04-16,In stock
+U01401,A+,Packed RBCs,2025-03-21,2025-05-02,Transfused
+U01402,O+,Packed RBCs,2025-05-06,2025-06-17,Transfused
+U01403,B+,Packed RBCs,2025-10-02,2025-11-13,Transfused
+U01404,B+,Plasma,2025-04-15,2026-04-15,In stock
+U01405,O-,Packed RBCs,2025-10-21,2025-12-02,Transfused
+U01406,B+,Plasma,2025-06-07,2026-06-07,Transfused
+U01407,B+,Packed RBCs,2025-02-23,2025-04-06,Transfused
+U01408,O+,Plasma,2025-11-01,2026-11-01,Transfused
+U01409,B+,Plasma,2025-03-28,2026-03-28,Transfused
+U01410,B+,Packed RBCs,2025-07-08,2025-08-19,Transfused
+U01411,B+,Packed RBCs,2025-01-02,2025-02-13,Transfused
+U01412,B+,Packed RBCs,2025-08-04,2025-09-15,Transfused
+U01413,B+,Plasma,2025-09-19,2026-09-19,In stock
+U01414,O+,Plasma,2025-02-09,2026-02-09,Transfused
+U01415,B+,Plasma,2025-06-11,2026-06-11,Transfused
+U01416,A+,Packed RBCs,2025-01-24,2025-03-07,Transfused
+U01417,O+,Packed RBCs,2025-08-24,2025-10-05,Transfused
+U01418,O+,Packed RBCs,2025-12-14,2026-01-25,Transfused
+U01419,O+,Packed RBCs,2025-09-06,2025-10-18,Transfused
+U01420,A+,Plasma,2025-05-07,2026-05-07,Transfused
+U01421,A+,Plasma,2025-09-10,2026-09-10,Transfused
+U01422,A+,Plasma,2025-12-12,2026-12-12,Transfused
+U01423,AB+,Plasma,2025-07-17,2026-07-17,In stock
+U01424,B+,Plasma,2025-05-03,2026-05-03,Transfused
+U01425,B+,Plasma,2025-02-26,2026-02-26,In stock
+U01426,B-,Plasma,2025-08-22,2026-08-22,Transfused
+U01427,O+,Plasma,2025-12-15,2026-12-15,Transfused
+U01428,A+,Plasma,2025-08-30,2026-08-30,Transfused
+U01429,O+,Packed RBCs,2025-12-01,2026-01-12,In stock
+U01430,A+,Packed RBCs,2025-02-02,2025-03-16,Transfused
+U01431,A-,Plasma,2025-02-13,2026-02-13,Discarded
+U01432,O+,Packed RBCs,2025-01-26,2025-03-09,Transfused
+U01433,B+,Packed RBCs,2025-11-27,2026-01-08,Transfused
+U01434,AB+,Plasma,2025-06-11,2026-06-11,Transfused
+U01435,A+,Plasma,2025-08-21,2026-08-21,In stock
+U01436,B+,Packed RBCs,2025-02-16,2025-03-30,Transfused
+U01437,A+,Plasma,2025-01-12,2026-01-12,In stock
+U01438,O+,Plasma,2025-04-18,2026-04-18,Discarded
+U01439,A+,Packed RBCs,2025-10-24,2025-12-05,Transfused
+U01440,O+,Packed RBCs,2025-03-13,2025-04-24,Transfused
+U01441,O+,Plasma,2025-10-30,2026-10-30,Transfused
+U01442,O+,Packed RBCs,2025-04-25,2025-06-06,Transfused
+U01443,B-,Packed RBCs,2025-09-24,2025-11-05,Transfused
+U01444,O+,Plasma,2025-06-16,2026-06-16,In stock
+U01445,O+,Packed RBCs,2025-04-27,2025-06-08,Transfused
+U01446,O-,Packed RBCs,2025-04-24,2025-06-05,Transfused
+U01447,O+,Plasma,2025-04-18,2026-04-18,In stock
+U01448,A-,Plasma,2025-05-03,2026-05-03,Transfused
+U01449,AB+,Plasma,2025-07-04,2026-07-04,Transfused
+U01450,B+,Packed RBCs,2025-06-27,2025-08-08,Transfused
+U01451,A+,Plasma,2025-09-01,2026-09-01,Transfused
+U01452,O+,Plasma,2025-09-07,2026-09-07,Discarded
+U01453,O+,Plasma,2025-05-21,2026-05-21,Transfused
+U01454,O+,Packed RBCs,2025-01-16,2025-02-27,Transfused
+U01455,O+,Packed RBCs,2025-07-15,2025-08-26,Transfused
+U01456,A+,Plasma,2025-12-31,2026-12-31,In stock
+U01457,O-,Plasma,2025-11-30,2026-11-30,Transfused
+U01458,A+,Plasma,2025-06-07,2026-06-07,Transfused
+U01459,B-,Packed RBCs,2025-12-05,2026-01-16,In stock
+U01460,B+,Packed RBCs,2025-12-03,2026-01-14,In stock
+U01461,O+,Plasma,2025-05-14,2026-05-14,In stock
+U01462,A+,Packed RBCs,2025-01-03,2025-02-14,Transfused
+U01463,O+,Packed RBCs,2025-07-24,2025-09-04,Transfused
+U01464,O+,Packed RBCs,2025-01-21,2025-03-04,Transfused
+U01465,O-,Packed RBCs,2025-10-05,2025-11-16,Transfused
+U01466,O+,Packed RBCs,2025-02-06,2025-03-20,Transfused
+U01467,O+,Plasma,2025-03-03,2026-03-03,Transfused
+U01468,O+,Plasma,2025-11-30,2026-11-30,Transfused
+U01469,B+,Packed RBCs,2025-07-27,2025-09-07,Transfused
+U01470,A+,Plasma,2025-05-31,2026-05-31,Transfused
+U01471,O+,Plasma,2025-02-17,2026-02-17,In stock
+U01472,B+,Plasma,2025-11-05,2026-11-05,Transfused
+U01473,O+,Packed RBCs,2025-07-02,2025-08-13,Expired
+U01474,B+,Plasma,2025-09-11,2026-09-11,Transfused
+U01475,A+,Plasma,2025-01-18,2026-01-18,In stock
+U01476,A+,Plasma,2025-02-02,2026-02-02,Transfused
+U01477,A+,Plasma,2025-09-10,2026-09-10,Transfused
+U01478,B+,Packed RBCs,2025-05-13,2025-06-24,Transfused
+U01479,B-,Plasma,2025-10-09,2026-10-09,Transfused
+U01480,B+,Packed RBCs,2025-05-01,2025-06-12,Transfused
+U01481,O+,Plasma,2025-04-11,2026-04-11,Transfused
+U01482,A+,Plasma,2025-06-15,2026-06-15,In stock
+U01483,O+,Plasma,2025-02-10,2026-02-10,In stock
+U01484,O+,Plasma,2025-10-03,2026-10-03,Transfused
+U01485,O+,Packed RBCs,2025-08-16,2025-09-27,Transfused
+U01486,O+,Packed RBCs,2025-01-31,2025-03-14,Transfused
+U01487,A-,Plasma,2025-12-07,2026-12-07,Transfused
+U01488,B+,Plasma,2025-12-05,2026-12-05,In stock
+U01489,AB+,Plasma,2025-09-12,2026-09-12,In stock
+U01490,B+,Plasma,2025-06-23,2026-06-23,Transfused
+U01491,O+,Packed RBCs,2025-06-17,2025-07-29,Transfused
+U01492,A+,Packed RBCs,2025-05-14,2025-06-25,Transfused
+U01493,A+,Packed RBCs,2025-08-08,2025-09-19,Transfused
+U01494,O+,Packed RBCs,2025-09-12,2025-10-24,Discarded
+U01495,A+,Plasma,2025-11-12,2026-11-12,In stock
+U01496,B+,Plasma,2025-04-11,2026-04-11,Transfused
+U01497,O+,Packed RBCs,2025-10-19,2025-11-30,Transfused
+U01498,O+,Plasma,2025-09-18,2026-09-18,In stock
+U01499,A+,Plasma,2025-08-27,2026-08-27,In stock
+U01500,B+,Plasma,2025-06-01,2026-06-01,Transfused
+U01501,B+,Plasma,2025-12-13,2026-12-13,Transfused
+U01502,B+,Packed RBCs,2025-06-24,2025-08-05,Transfused
+U01503,O+,Plasma,2025-05-26,2026-05-26,Transfused
+U01504,O+,Packed RBCs,2025-03-11,2025-04-22,Transfused
+U01505,O+,Plasma,2025-06-02,2026-06-02,In stock
+U01506,O+,Packed RBCs,2025-03-16,2025-04-27,Transfused
+U01507,B+,Packed RBCs,2025-04-16,2025-05-28,Transfused
+U01508,AB-,Packed RBCs,2025-11-11,2025-12-23,Expired
+U01509,B+,Packed RBCs,2025-09-30,2025-11-11,Transfused
+U01510,O+,Plasma,2025-07-30,2026-07-30,Transfused
+U01511,O+,Packed RBCs,2025-12-14,2026-01-25,Transfused
+U01512,B+,Packed RBCs,2025-06-04,2025-07-16,Transfused
+U01513,O-,Packed RBCs,2025-05-24,2025-07-05,Transfused
+U01514,A+,Plasma,2025-10-10,2026-10-10,Transfused
+U01515,O+,Packed RBCs,2025-03-21,2025-05-02,Transfused
+U01516,O+,Packed RBCs,2025-11-29,2026-01-10,Transfused
+U01517,A+,Plasma,2025-01-14,2026-01-14,In stock
+U01518,AB+,Plasma,2025-02-27,2026-02-27,In stock
+U01519,O+,Plasma,2025-07-26,2026-07-26,Transfused
+U01520,O+,Packed RBCs,2025-12-31,2026-02-11,In stock
+U01521,O+,Plasma,2025-09-05,2026-09-05,In stock
+U01522,O+,Plasma,2025-01-06,2026-01-06,Transfused
+U01523,AB+,Plasma,2025-11-11,2026-11-11,Transfused
+U01524,A+,Plasma,2025-08-13,2026-08-13,Transfused
+U01525,B-,Packed RBCs,2025-05-19,2025-06-30,Discarded
+U01526,O+,Plasma,2025-04-07,2026-04-07,Transfused
+U01527,A+,Plasma,2025-03-15,2026-03-15,Transfused
+U01528,B+,Packed RBCs,2025-04-03,2025-05-15,Transfused
+U01529,B+,Plasma,2025-01-01,2026-01-01,In stock
+U01530,O+,Packed RBCs,2025-06-30,2025-08-11,Transfused
+U01531,A+,Plasma,2025-05-15,2026-05-15,In stock
+U01532,A+,Packed RBCs,2025-08-09,2025-09-20,Transfused
+U01533,B+,Packed RBCs,2025-09-30,2025-11-11,Discarded
+U01534,A+,Plasma,2025-06-09,2026-06-09,Transfused
+U01535,O+,Plasma,2025-06-17,2026-06-17,Transfused
+U01536,A-,Plasma,2025-09-18,2026-09-18,Transfused
+U01537,A+,Packed RBCs,2025-09-19,2025-10-31,Expired
+U01538,B+,Plasma,2025-12-13,2026-12-13,Transfused
+U01539,A+,Plasma,2025-07-09,2026-07-09,Transfused
+U01540,O+,Plasma,2025-03-03,2026-03-03,Transfused
+U01541,O+,Packed RBCs,2025-07-12,2025-08-23,Transfused
+U01542,O+,Packed RBCs,2025-03-28,2025-05-09,Transfused
+U01543,O+,Packed RBCs,2025-06-29,2025-08-10,Transfused
+U01544,O+,Plasma,2025-08-11,2026-08-11,Transfused
+U01545,A+,Packed RBCs,2025-03-15,2025-04-26,Transfused
+U01546,O+,Plasma,2025-05-30,2026-05-30,Transfused
+U01547,A+,Plasma,2025-01-07,2026-01-07,In stock
+U01548,B+,Plasma,2025-04-26,2026-04-26,Transfused
+U01549,O+,Packed RBCs,2025-12-15,2026-01-26,Transfused
+U01550,O+,Plasma,2025-07-04,2026-07-04,Transfused
+U01551,B+,Packed RBCs,2025-07-13,2025-08-24,Transfused
+U01552,A+,Packed RBCs,2025-09-12,2025-10-24,Transfused
+U01553,A+,Plasma,2025-11-21,2026-11-21,Transfused
+U01554,O+,Plasma,2025-11-28,2026-11-28,Transfused
+U01555,A+,Packed RBCs,2025-01-04,2025-02-15,Transfused
+U01556,O+,Plasma,2025-12-10,2026-12-10,Transfused
+U01557,AB+,Packed RBCs,2025-04-08,2025-05-20,Transfused
+U01558,B+,Plasma,2025-10-27,2026-10-27,Transfused
+U01559,O+,Plasma,2025-02-05,2026-02-05,Transfused
+U01560,O+,Packed RBCs,2025-05-07,2025-06-18,Transfused
+U01561,AB+,Packed RBCs,2025-04-28,2025-06-09,Transfused
+U01562,O+,Plasma,2025-11-19,2026-11-19,Transfused
+U01563,B+,Packed RBCs,2025-05-12,2025-06-23,Expired
+U01564,AB+,Plasma,2025-09-17,2026-09-17,In stock
+U01565,B+,Plasma,2025-05-24,2026-05-24,In stock
+U01566,AB+,Plasma,2025-03-05,2026-03-05,Transfused
+U01567,A+,Plasma,2025-09-30,2026-09-30,Transfused
+U01568,AB+,Packed RBCs,2025-12-14,2026-01-25,In stock
+U01569,A+,Packed RBCs,2025-11-05,2025-12-17,Transfused
+U01570,O+,Plasma,2025-04-01,2026-04-01,In stock
+U01571,A+,Plasma,2025-10-30,2026-10-30,Transfused
+U01572,O+,Packed RBCs,2025-09-06,2025-10-18,Transfused
+U01573,B+,Packed RBCs,2025-06-30,2025-08-11,Transfused
+U01574,B+,Packed RBCs,2025-09-11,2025-10-23,Transfused
+U01575,O+,Packed RBCs,2025-08-03,2025-09-14,Transfused
+U01576,O+,Plasma,2025-11-28,2026-11-28,In stock
+U01577,A+,Packed RBCs,2025-04-09,2025-05-21,Transfused
+U01578,A+,Plasma,2025-09-01,2026-09-01,Transfused
+U01579,A-,Plasma,2025-02-27,2026-02-27,In stock
+U01580,O-,Packed RBCs,2025-12-25,2026-02-05,Transfused
+U01581,A-,Packed RBCs,2025-04-27,2025-06-08,Transfused
+U01582,B+,Plasma,2025-01-22,2026-01-22,Transfused
+U01583,B+,Packed RBCs,2025-10-13,2025-11-24,Transfused
+U01584,O+,Plasma,2025-01-14,2026-01-14,In stock
+U01585,A+,Plasma,2025-03-01,2026-03-01,In stock
+U01586,O+,Packed RBCs,2025-03-13,2025-04-24,Transfused
+U01587,B+,Packed RBCs,2025-05-10,2025-06-21,Transfused
+U01588,O+,Packed RBCs,2025-07-29,2025-09-09,Transfused
+U01589,O+,Packed RBCs,2025-07-31,2025-09-11,Transfused
+U01590,O+,Plasma,2025-06-04,2026-06-04,In stock
+U01591,O+,Packed RBCs,2025-11-18,2025-12-30,Transfused
+U01592,B+,Plasma,2025-01-31,2026-01-31,In stock
+U01593,O+,Plasma,2025-03-06,2026-03-06,In stock
+U01594,O+,Packed RBCs,2025-03-15,2025-04-26,Transfused
+U01595,AB+,Packed RBCs,2025-02-28,2025-04-11,Transfused
+U01596,AB+,Plasma,2025-07-31,2026-07-31,Transfused
+U01597,A+,Plasma,2025-09-29,2026-09-29,Transfused
+U01598,A+,Plasma,2025-05-27,2026-05-27,Transfused
+U01599,O+,Packed RBCs,2025-07-02,2025-08-13,Transfused
+U01600,AB+,Packed RBCs,2025-10-06,2025-11-17,Transfused
+U01601,B+,Plasma,2025-10-14,2026-10-14,In stock
+U01602,A+,Packed RBCs,2025-06-20,2025-08-01,Transfused
+U01603,O+,Plasma,2025-09-25,2026-09-25,Transfused
+U01604,O+,Packed RBCs,2025-11-17,2025-12-29,Transfused
+U01605,A+,Packed RBCs,2025-06-18,2025-07-30,Transfused
+U01606,O+,Plasma,2025-10-04,2026-10-04,Transfused
+U01607,O+,Packed RBCs,2025-09-05,2025-10-17,Transfused
+U01608,A+,Plasma,2025-06-30,2026-06-30,Transfused
+U01609,A+,Packed RBCs,2025-06-30,2025-08-11,Transfused
+U01610,O+,Packed RBCs,2025-05-11,2025-06-22,Transfused
+U01611,A+,Plasma,2025-11-12,2026-11-12,Transfused
+U01612,O+,Plasma,2025-03-20,2026-03-20,Transfused
+U01613,A+,Plasma,2025-04-15,2026-04-15,Transfused
+U01614,A+,Plasma,2025-04-17,2026-04-17,Transfused
+U01615,A+,Plasma,2025-03-10,2026-03-10,Transfused
+U01616,O+,Packed RBCs,2025-05-10,2025-06-21,Transfused
+U01617,B+,Packed RBCs,2025-09-14,2025-10-26,Transfused
+U01618,A+,Packed RBCs,2025-05-12,2025-06-23,Transfused
+U01619,A+,Packed RBCs,2025-02-24,2025-04-07,Transfused
+U01620,B+,Packed RBCs,2025-03-07,2025-04-18,Transfused
+U01621,B+,Packed RBCs,2025-06-15,2025-07-27,Transfused
+U01622,AB+,Packed RBCs,2025-06-22,2025-08-03,Expired
+U01623,B+,Packed RBCs,2025-05-19,2025-06-30,Transfused
+U01624,B+,Packed RBCs,2025-02-10,2025-03-24,Transfused
+U01625,B+,Packed RBCs,2025-06-27,2025-08-08,Transfused
+U01626,O+,Packed RBCs,2025-11-14,2025-12-26,Transfused
+U01627,B+,Packed RBCs,2025-06-12,2025-07-24,Transfused
+U01628,O+,Plasma,2025-07-20,2026-07-20,Transfused
+U01629,O+,Packed RBCs,2025-09-14,2025-10-26,Transfused
+U01630,O+,Plasma,2025-02-04,2026-02-04,Discarded
+U01631,A+,Plasma,2025-07-28,2026-07-28,Transfused
+U01632,O+,Packed RBCs,2025-04-30,2025-06-11,Transfused
+U01633,B+,Packed RBCs,2025-06-06,2025-07-18,Transfused
+U01634,B+,Plasma,2025-04-04,2026-04-04,Transfused
+U01635,B+,Plasma,2025-02-14,2026-02-14,Transfused
+U01636,O+,Plasma,2025-02-26,2026-02-26,Transfused
+U01637,B+,Plasma,2025-08-16,2026-08-16,In stock
+U01638,B+,Plasma,2025-06-25,2026-06-25,In stock
+U01639,O+,Packed RBCs,2025-02-03,2025-03-17,Transfused
+U01640,O+,Plasma,2025-03-08,2026-03-08,Transfused
+U01641,O+,Plasma,2025-09-24,2026-09-24,Transfused
+U01642,A+,Plasma,2025-02-25,2026-02-25,Transfused
+U01643,O+,Packed RBCs,2025-11-08,2025-12-20,Transfused
+U01644,A+,Plasma,2025-09-14,2026-09-14,In stock
+U01645,O+,Packed RBCs,2025-09-01,2025-10-13,Transfused
+U01646,B+,Plasma,2025-06-06,2026-06-06,Transfused
+U01647,A+,Packed RBCs,2025-03-04,2025-04-15,Transfused
+U01648,B+,Plasma,2025-09-03,2026-09-03,In stock
+U01649,O+,Packed RBCs,2025-06-15,2025-07-27,Transfused
+U01650,B+,Plasma,2025-06-21,2026-06-21,In stock
+U01651,B+,Plasma,2025-09-13,2026-09-13,Transfused
+U01652,B+,Packed RBCs,2025-07-03,2025-08-14,Transfused
+U01653,O+,Packed RBCs,2025-01-20,2025-03-03,Expired
+U01654,O-,Packed RBCs,2025-04-24,2025-06-05,Transfused
+U01655,A+,Plasma,2025-08-18,2026-08-18,In stock
+U01656,O+,Packed RBCs,2025-06-05,2025-07-17,Transfused
+U01657,A+,Packed RBCs,2025-03-10,2025-04-21,Transfused
+U01658,A+,Plasma,2025-06-25,2026-06-25,In stock
+U01659,A+,Plasma,2025-05-09,2026-05-09,In stock
+U01660,O+,Plasma,2025-05-05,2026-05-05,In stock
+U01661,O+,Plasma,2025-03-29,2026-03-29,Transfused
+U01662,A+,Packed RBCs,2025-10-29,2025-12-10,Transfused
+U01663,B+,Packed RBCs,2025-07-31,2025-09-11,Transfused
+U01664,A+,Packed RBCs,2025-03-31,2025-05-12,Transfused
+U01665,O+,Plasma,2025-10-02,2026-10-02,Transfused
+U01666,A+,Packed RBCs,2025-03-22,2025-05-03,Transfused
+U01667,O+,Packed RBCs,2025-04-08,2025-05-20,Transfused
+U01668,O+,Plasma,2025-05-06,2026-05-06,Transfused
+U01669,B-,Plasma,2025-12-15,2026-12-15,Transfused
+U01670,O+,Plasma,2025-10-14,2026-10-14,Transfused
+U01671,A+,Plasma,2025-08-21,2026-08-21,Transfused
+U01672,O+,Plasma,2025-11-06,2026-11-06,Transfused
+U01673,O+,Packed RBCs,2025-11-09,2025-12-21,Expired
+U01674,AB+,Plasma,2025-07-26,2026-07-26,Transfused
+U01675,O-,Plasma,2025-11-16,2026-11-16,In stock
+U01676,O+,Plasma,2025-05-12,2026-05-12,In stock
+U01677,A+,Plasma,2025-05-21,2026-05-21,Transfused
+U01678,A+,Plasma,2025-08-25,2026-08-25,In stock
+U01679,O+,Plasma,2025-12-20,2026-12-20,Transfused
+U01680,B+,Plasma,2025-10-29,2026-10-29,Transfused
+U01681,B+,Packed RBCs,2025-12-18,2026-01-29,Transfused
+U01682,B+,Plasma,2025-03-30,2026-03-30,Transfused
+U01683,B+,Packed RBCs,2025-06-10,2025-07-22,Transfused
+U01684,O+,Packed RBCs,2025-09-01,2025-10-13,Transfused
+U01685,O+,Plasma,2025-12-07,2026-12-07,Transfused
+U01686,A+,Plasma,2025-09-17,2026-09-17,Transfused
+U01687,B+,Plasma,2025-11-30,2026-11-30,Transfused
+U01688,A+,Plasma,2025-05-23,2026-05-23,Transfused
+U01689,A+,Plasma,2025-08-16,2026-08-16,In stock
+U01690,AB+,Plasma,2025-02-22,2026-02-22,Transfused
+U01691,O+,Plasma,2025-04-03,2026-04-03,Transfused
+U01692,O+,Plasma,2025-08-10,2026-08-10,In stock
+U01693,O+,Plasma,2025-03-30,2026-03-30,Transfused
+U01694,B-,Plasma,2025-03-18,2026-03-18,In stock
+U01695,O+,Packed RBCs,2025-02-09,2025-03-23,Transfused
+U01696,O+,Plasma,2025-05-15,2026-05-15,Transfused
+U01697,A+,Packed RBCs,2025-04-12,2025-05-24,Expired
+U01698,B+,Packed RBCs,2025-07-18,2025-08-29,Transfused
+U01699,O+,Packed RBCs,2025-07-31,2025-09-11,Transfused
+U01700,B+,Packed RBCs,2025-12-18,2026-01-29,Transfused
+U01701,O+,Plasma,2025-08-12,2026-08-12,Transfused
+U01702,B+,Packed RBCs,2025-02-23,2025-04-06,Transfused
+U01703,O+,Plasma,2025-06-01,2026-06-01,Transfused
+U01704,AB+,Packed RBCs,2025-01-27,2025-03-10,Transfused
+U01705,O+,Packed RBCs,2025-07-18,2025-08-29,Transfused
+U01706,B+,Packed RBCs,2025-07-16,2025-08-27,Expired
+U01707,B+,Plasma,2025-11-08,2026-11-08,Transfused
+U01708,O+,Plasma,2025-12-11,2026-12-11,Transfused
+U01709,O+,Plasma,2025-12-08,2026-12-08,Transfused
+U01710,A+,Plasma,2025-01-17,2026-01-17,Transfused
+U01711,A+,Packed RBCs,2025-01-16,2025-02-27,Transfused
+U01712,A+,Packed RBCs,2025-08-23,2025-10-04,Transfused
+U01713,B+,Plasma,2025-12-15,2026-12-15,Discarded
+U01714,A+,Plasma,2025-01-10,2026-01-10,In stock
+U01715,A+,Plasma,2025-10-20,2026-10-20,Transfused
+U01716,A+,Plasma,2025-07-21,2026-07-21,Discarded
+U01717,A+,Plasma,2025-07-25,2026-07-25,Transfused
+U01718,A+,Plasma,2025-02-13,2026-02-13,Transfused
+U01719,O+,Plasma,2025-06-26,2026-06-26,Transfused
+U01720,O+,Packed RBCs,2025-08-29,2025-10-10,Transfused
+U01721,O+,Packed RBCs,2025-09-15,2025-10-27,Discarded
+U01722,O+,Plasma,2025-05-12,2026-05-12,Transfused
+U01723,B+,Plasma,2025-09-09,2026-09-09,In stock
+U01724,O+,Packed RBCs,2025-08-27,2025-10-08,Transfused
+U01725,O+,Packed RBCs,2025-09-21,2025-11-02,Transfused
+U01726,A+,Packed RBCs,2025-04-05,2025-05-17,Transfused
+U01727,O+,Packed RBCs,2025-12-07,2026-01-18,Transfused
+U01728,O+,Packed RBCs,2025-01-28,2025-03-11,Transfused
+U01729,A+,Plasma,2025-01-12,2026-01-12,Transfused
+U01730,A+,Packed RBCs,2025-03-08,2025-04-19,Transfused
+U01731,B+,Plasma,2025-01-25,2026-01-25,In stock
+U01732,A-,Packed RBCs,2025-04-10,2025-05-22,Transfused
+U01733,AB+,Plasma,2025-07-10,2026-07-10,Discarded
+U01734,A+,Packed RBCs,2025-03-02,2025-04-13,Transfused
+U01735,A+,Plasma,2025-04-21,2026-04-21,Transfused
+U01736,A+,Packed RBCs,2025-03-14,2025-04-25,Transfused
+U01737,O+,Plasma,2025-11-13,2026-11-13,In stock
+U01738,A-,Plasma,2025-07-18,2026-07-18,In stock
+U01739,O+,Packed RBCs,2025-08-12,2025-09-23,Transfused
+U01740,O+,Plasma,2025-06-09,2026-06-09,Transfused
+U01741,B+,Packed RBCs,2025-07-23,2025-09-03,Transfused
+U01742,A+,Plasma,2025-10-29,2026-10-29,In stock
+U01743,O+,Plasma,2025-12-27,2026-12-27,In stock
+U01744,O-,Plasma,2025-07-01,2026-07-01,Transfused
+U01745,A+,Plasma,2025-06-20,2026-06-20,Transfused
+U01746,A+,Plasma,2025-07-16,2026-07-16,In stock
+U01747,O+,Packed RBCs,2025-07-09,2025-08-20,Transfused
+U01748,AB+,Packed RBCs,2025-09-17,2025-10-29,Transfused
+U01749,O+,Plasma,2025-03-21,2026-03-21,Transfused
+U01750,A+,Plasma,2025-11-08,2026-11-08,Transfused
+U01751,AB+,Plasma,2025-01-23,2026-01-23,Transfused
+U01752,O-,Packed RBCs,2025-08-02,2025-09-13,Transfused
+U01753,AB+,Packed RBCs,2025-12-21,2026-02-01,In stock
+U01754,B+,Packed RBCs,2025-01-14,2025-02-25,Transfused
+U01755,O+,Plasma,2025-11-21,2026-11-21,In stock
+U01756,O+,Packed RBCs,2025-06-17,2025-07-29,Transfused
+U01757,A+,Plasma,2025-11-05,2026-11-05,Transfused
+U01758,O+,Packed RBCs,2025-01-12,2025-02-23,Transfused
+U01759,A-,Packed RBCs,2025-11-15,2025-12-27,Transfused
+U01760,O+,Plasma,2025-08-09,2026-08-09,Transfused
+U01761,O+,Plasma,2025-09-08,2026-09-08,Transfused
+U01762,O+,Packed RBCs,2025-01-24,2025-03-07,Transfused
+U01763,O+,Plasma,2025-05-25,2026-05-25,In stock
+U01764,A+,Plasma,2025-07-16,2026-07-16,Transfused
+U01765,O+,Packed RBCs,2025-03-21,2025-05-02,Transfused
+U01766,AB+,Packed RBCs,2025-02-24,2025-04-07,Expired
+U01767,B+,Plasma,2025-08-30,2026-08-30,Transfused
+U01768,A+,Packed RBCs,2025-11-09,2025-12-21,Expired
+U01769,AB+,Plasma,2025-03-11,2026-03-11,Transfused
+U01770,B+,Packed RBCs,2025-02-04,2025-03-18,Transfused
+U01771,O+,Packed RBCs,2025-04-06,2025-05-18,Transfused
+U01772,AB+,Plasma,2025-08-29,2026-08-29,In stock
+U01773,O-,Packed RBCs,2025-06-30,2025-08-11,Transfused
+U01774,A+,Plasma,2025-09-14,2026-09-14,In stock
+U01775,O+,Packed RBCs,2025-12-09,2026-01-20,Transfused
+U01776,AB+,Packed RBCs,2025-04-11,2025-05-23,Expired
+U01777,O-,Packed RBCs,2025-09-01,2025-10-13,Transfused
+U01778,O+,Plasma,2025-08-05,2026-08-05,In stock
+U01779,O+,Packed RBCs,2025-11-09,2025-12-21,Transfused
+U01780,AB+,Plasma,2025-05-01,2026-05-01,Transfused
+U01781,B+,Packed RBCs,2025-02-10,2025-03-24,Expired
+U01782,O+,Packed RBCs,2025-04-05,2025-05-17,Transfused
+U01783,A+,Plasma,2025-01-04,2026-01-04,Transfused
+U01784,O+,Packed RBCs,2025-04-05,2025-05-17,Transfused
+U01785,O-,Plasma,2025-11-07,2026-11-07,In stock
+U01786,O+,Packed RBCs,2025-01-06,2025-02-17,Transfused
+U01787,O+,Plasma,2025-03-07,2026-03-07,Transfused
+U01788,O+,Plasma,2025-09-03,2026-09-03,In stock
+U01789,O+,Plasma,2025-03-29,2026-03-29,In stock
+U01790,B-,Plasma,2025-01-27,2026-01-27,Transfused
+U01791,O+,Plasma,2025-07-11,2026-07-11,In stock
+U01792,A+,Packed RBCs,2025-03-13,2025-04-24,Discarded
+U01793,A-,Packed RBCs,2025-09-04,2025-10-16,Transfused
+U01794,O+,Packed RBCs,2025-02-01,2025-03-15,Transfused
+U01795,O+,Plasma,2025-01-15,2026-01-15,In stock
+U01796,B+,Packed RBCs,2025-10-21,2025-12-02,Transfused
+U01797,O+,Packed RBCs,2025-08-13,2025-09-24,Expired
+U01798,O-,Plasma,2025-07-13,2026-07-13,In stock
+U01799,B+,Plasma,2025-08-04,2026-08-04,Transfused
+U01800,O+,Packed RBCs,2025-06-20,2025-08-01,Transfused
+U01801,A+,Plasma,2025-07-26,2026-07-26,In stock
+U01802,A+,Plasma,2025-08-01,2026-08-01,Transfused
+U01803,B+,Packed RBCs,2025-02-10,2025-03-24,Discarded
+U01804,O+,Plasma,2025-10-23,2026-10-23,In stock
+U01805,A+,Packed RBCs,2025-08-30,2025-10-11,Transfused
+U01806,O+,Plasma,2025-08-16,2026-08-16,Transfused
+U01807,O+,Plasma,2025-12-28,2026-12-28,In stock
+U01808,O+,Plasma,2025-07-07,2026-07-07,Transfused
+U01809,AB+,Plasma,2025-11-25,2026-11-25,In stock
+U01810,AB+,Packed RBCs,2025-04-25,2025-06-06,Transfused
+U01811,A+,Plasma,2025-01-29,2026-01-29,Transfused
+U01812,B+,Packed RBCs,2025-07-08,2025-08-19,Transfused
+U01813,A+,Plasma,2025-11-07,2026-11-07,Transfused
+U01814,O+,Packed RBCs,2025-12-27,2026-02-07,Transfused
+U01815,O+,Packed RBCs,2025-08-28,2025-10-09,Transfused
+U01816,A-,Plasma,2025-07-28,2026-07-28,In stock
+U01817,O+,Packed RBCs,2025-11-16,2025-12-28,Transfused
+U01818,A+,Packed RBCs,2025-06-24,2025-08-05,Transfused
+U01819,O-,Plasma,2025-11-06,2026-11-06,Transfused
+U01820,O+,Packed RBCs,2025-11-21,2026-01-02,Transfused
+U01821,B+,Packed RBCs,2025-10-27,2025-12-08,Transfused
+U01822,O+,Plasma,2025-01-20,2026-01-20,In stock
+U01823,B+,Plasma,2025-04-02,2026-04-02,Transfused
+U01824,B+,Plasma,2025-01-24,2026-01-24,Transfused
+U01825,B+,Packed RBCs,2025-06-18,2025-07-30,Expired
+U01826,B-,Packed RBCs,2025-10-16,2025-11-27,Transfused
+U01827,B+,Packed RBCs,2025-12-02,2026-01-13,Transfused
+U01828,B-,Plasma,2025-12-10,2026-12-10,Transfused
+U01829,O+,Packed RBCs,2025-01-23,2025-03-06,Transfused
+U01830,A+,Packed RBCs,2025-01-19,2025-03-02,Expired
+U01831,O+,Plasma,2025-07-15,2026-07-15,In stock
+U01832,O+,Packed RBCs,2025-01-09,2025-02-20,Transfused
+U01833,A+,Packed RBCs,2025-10-21,2025-12-02,Transfused
+U01834,B+,Plasma,2025-01-04,2026-01-04,In stock
+U01835,B+,Plasma,2025-07-08,2026-07-08,Transfused
+U01836,O+,Plasma,2025-07-30,2026-07-30,Transfused
+U01837,O-,Plasma,2025-06-05,2026-06-05,Transfused
+U01838,O+,Packed RBCs,2025-02-20,2025-04-03,Transfused
+U01839,O+,Plasma,2025-10-21,2026-10-21,In stock
+U01840,B+,Plasma,2025-07-24,2026-07-24,Transfused
+U01841,AB+,Packed RBCs,2025-10-01,2025-11-12,Transfused
+U01842,B+,Packed RBCs,2025-08-31,2025-10-12,Transfused
+U01843,O+,Packed RBCs,2025-07-11,2025-08-22,Expired
+U01844,A+,Plasma,2025-01-06,2026-01-06,Transfused
+U01845,B+,Plasma,2025-06-13,2026-06-13,Transfused
+U01846,O+,Packed RBCs,2025-11-14,2025-12-26,Transfused
+U01847,B+,Packed RBCs,2025-03-20,2025-05-01,Transfused
+U01848,B+,Packed RBCs,2025-04-03,2025-05-15,Transfused
+U01849,A+,Plasma,2025-11-24,2026-11-24,Transfused
+U01850,AB+,Packed RBCs,2025-07-22,2025-09-02,Expired
+U01851,A+,Plasma,2025-08-13,2026-08-13,In stock
+U01852,B+,Plasma,2025-05-10,2026-05-10,In stock
+U01853,A+,Plasma,2025-04-09,2026-04-09,Transfused
+U01854,O+,Plasma,2025-05-06,2026-05-06,Transfused
+U01855,A+,Packed RBCs,2025-12-19,2026-01-30,Transfused
+U01856,A+,Plasma,2025-05-28,2026-05-28,Transfused
+U01857,A+,Plasma,2025-07-25,2026-07-25,Transfused
+U01858,O+,Packed RBCs,2025-01-02,2025-02-13,Transfused
+U01859,B-,Plasma,2025-11-10,2026-11-10,Transfused
+U01860,A-,Plasma,2025-06-06,2026-06-06,Transfused
+U01861,O+,Plasma,2025-10-02,2026-10-02,Transfused
+U01862,O-,Plasma,2025-04-07,2026-04-07,Transfused
+U01863,A+,Plasma,2025-08-21,2026-08-21,Transfused
+U01864,O+,Plasma,2025-05-11,2026-05-11,Transfused
+U01865,B+,Plasma,2025-04-26,2026-04-26,Transfused
+U01866,A+,Packed RBCs,2025-03-01,2025-04-12,Transfused
+U01867,B+,Plasma,2025-09-14,2026-09-14,Transfused
+U01868,B+,Packed RBCs,2025-05-03,2025-06-14,Transfused
+U01869,A+,Plasma,2025-02-13,2026-02-13,Transfused
+U01870,O+,Packed RBCs,2025-09-13,2025-10-25,Transfused
+U01871,B+,Plasma,2025-09-11,2026-09-11,Transfused
+U01872,B+,Packed RBCs,2025-12-26,2026-02-06,Transfused
+U01873,O-,Packed RBCs,2025-11-19,2025-12-31,Transfused
+U01874,O+,Plasma,2025-03-13,2026-03-13,In stock
+U01875,B+,Plasma,2025-01-19,2026-01-19,Transfused
+U01876,AB+,Packed RBCs,2025-11-13,2025-12-25,Expired
+U01877,O+,Packed RBCs,2025-12-20,2026-01-31,In stock
+U01878,A+,Packed RBCs,2025-08-13,2025-09-24,Expired
+U01879,O+,Packed RBCs,2025-08-12,2025-09-23,Transfused
+U01880,O+,Packed RBCs,2025-02-06,2025-03-20,Transfused
+U01881,O+,Packed RBCs,2025-07-20,2025-08-31,Transfused
+U01882,O+,Plasma,2025-01-06,2026-01-06,In stock
+U01883,O+,Packed RBCs,2025-10-09,2025-11-20,Transfused
+U01884,B+,Packed RBCs,2025-11-19,2025-12-31,Transfused
+U01885,A+,Plasma,2025-01-09,2026-01-09,Transfused
+U01886,A+,Plasma,2025-03-27,2026-03-27,In stock
+U01887,O+,Packed RBCs,2025-12-26,2026-02-06,Transfused
+U01888,A+,Plasma,2025-02-08,2026-02-08,Transfused
+U01889,B+,Packed RBCs,2025-10-17,2025-11-28,Expired
+U01890,A+,Packed RBCs,2025-08-28,2025-10-09,Transfused
+U01891,A+,Packed RBCs,2025-08-25,2025-10-06,Transfused
+U01892,A+,Plasma,2025-09-15,2026-09-15,Transfused
+U01893,A+,Plasma,2025-04-13,2026-04-13,Transfused
+U01894,AB+,Packed RBCs,2025-11-23,2026-01-04,Discarded
+U01895,O+,Packed RBCs,2025-06-26,2025-08-07,Transfused
+U01896,A+,Plasma,2025-07-02,2026-07-02,Transfused
+U01897,B+,Packed RBCs,2025-09-30,2025-11-11,Transfused
+U01898,O+,Plasma,2025-04-24,2026-04-24,In stock
+U01899,A-,Plasma,2025-01-20,2026-01-20,Transfused
+U01900,A+,Packed RBCs,2025-04-27,2025-06-08,Expired
+U01901,O+,Packed RBCs,2025-08-21,2025-10-02,Transfused
+U01902,B+,Packed RBCs,2025-03-16,2025-04-27,Transfused
+U01903,B+,Plasma,2025-10-10,2026-10-10,In stock
+U01904,A+,Plasma,2025-08-20,2026-08-20,In stock
+U01905,O-,Plasma,2025-09-03,2026-09-03,In stock
+U01906,O+,Plasma,2025-12-10,2026-12-10,Transfused
+U01907,A+,Packed RBCs,2025-03-28,2025-05-09,Transfused
+U01908,B+,Plasma,2025-01-31,2026-01-31,Transfused
+U01909,O-,Packed RBCs,2025-05-06,2025-06-17,Transfused
+U01910,B+,Plasma,2025-05-22,2026-05-22,Transfused
+U01911,A+,Packed RBCs,2025-01-05,2025-02-16,Transfused
+U01912,A+,Plasma,2025-05-09,2026-05-09,In stock
+U01913,A+,Packed RBCs,2025-12-29,2026-02-09,In stock
+U01914,A+,Packed RBCs,2025-01-30,2025-03-13,Transfused
+U01915,AB+,Plasma,2025-12-06,2026-12-06,Transfused
+U01916,B+,Plasma,2025-08-06,2026-08-06,Transfused
+U01917,B+,Plasma,2025-12-08,2026-12-08,Transfused
+U01918,O-,Packed RBCs,2025-12-25,2026-02-05,Transfused
+U01919,O+,Packed RBCs,2025-08-02,2025-09-13,Transfused
+U01920,B+,Plasma,2025-04-11,2026-04-11,Transfused
+U01921,A+,Packed RBCs,2025-10-16,2025-11-27,Transfused
+U01922,B+,Plasma,2025-09-23,2026-09-23,Transfused
+U01923,O+,Packed RBCs,2025-07-25,2025-09-05,Transfused
+U01924,A+,Packed RBCs,2025-11-25,2026-01-06,Transfused
+U01925,B+,Plasma,2025-11-27,2026-11-27,Transfused
+U01926,O+,Plasma,2025-04-09,2026-04-09,In stock
+U01927,O+,Plasma,2025-02-21,2026-02-21,In stock
+U01928,A+,Plasma,2025-12-02,2026-12-02,In stock
+U01929,AB+,Packed RBCs,2025-01-10,2025-02-21,Transfused
+U01930,O+,Packed RBCs,2025-10-01,2025-11-12,Transfused
+U01931,B+,Packed RBCs,2025-09-24,2025-11-05,Transfused
+U01932,O+,Plasma,2025-08-24,2026-08-24,In stock
+U01933,O+,Packed RBCs,2025-06-26,2025-08-07,Transfused
+U01934,A+,Packed RBCs,2025-03-12,2025-04-23,Transfused
+U01935,B+,Packed RBCs,2025-07-21,2025-09-01,Transfused
+U01936,AB+,Plasma,2025-04-12,2026-04-12,Transfused
+U01937,AB+,Plasma,2025-11-11,2026-11-11,In stock
+U01938,O+,Packed RBCs,2025-02-07,2025-03-21,Transfused
+U01939,B+,Plasma,2025-05-16,2026-05-16,Transfused
+U01940,A+,Plasma,2025-11-23,2026-11-23,In stock
+U01941,A+,Packed RBCs,2025-08-20,2025-10-01,Transfused
+U01942,B+,Packed RBCs,2025-10-23,2025-12-04,Transfused
+U01943,AB+,Plasma,2025-02-21,2026-02-21,Transfused
+U01944,A+,Packed RBCs,2025-02-01,2025-03-15,Transfused
+U01945,O-,Plasma,2025-07-01,2026-07-01,Transfused
+U01946,O+,Plasma,2025-07-13,2026-07-13,Transfused
+U01947,O+,Plasma,2025-10-28,2026-10-28,Transfused
+U01948,B+,Packed RBCs,2025-03-19,2025-04-30,Transfused
+U01949,O+,Packed RBCs,2025-07-26,2025-09-06,Transfused
+U01950,A+,Plasma,2025-10-07,2026-10-07,In stock
+U01951,A+,Packed RBCs,2025-06-18,2025-07-30,Transfused
+U01952,O+,Packed RBCs,2025-07-29,2025-09-09,Transfused
+U01953,B+,Packed RBCs,2025-12-11,2026-01-22,Transfused
+U01954,B+,Packed RBCs,2025-12-12,2026-01-23,In stock
+U01955,O+,Packed RBCs,2025-12-11,2026-01-22,In stock
+U01956,O+,Plasma,2025-09-23,2026-09-23,Transfused
+U01957,B+,Packed RBCs,2025-08-07,2025-09-18,Transfused
+U01958,O-,Packed RBCs,2025-02-06,2025-03-20,Transfused
+U01959,AB+,Packed RBCs,2025-05-07,2025-06-18,Transfused
+U01960,A+,Plasma,2025-05-17,2026-05-17,Transfused
+U01961,A+,Packed RBCs,2025-10-11,2025-11-22,Transfused
+U01962,A+,Plasma,2025-07-30,2026-07-30,Transfused
+U01963,O+,Packed RBCs,2025-03-27,2025-05-08,Transfused
+U01964,A+,Plasma,2025-11-29,2026-11-29,Transfused
+U01965,O+,Packed RBCs,2025-01-29,2025-03-12,Transfused
+U01966,O+,Plasma,2025-05-16,2026-05-16,In stock
+U01967,A+,Packed RBCs,2025-08-03,2025-09-14,Transfused
+U01968,O+,Packed RBCs,2025-03-10,2025-04-21,Transfused
+U01969,A+,Packed RBCs,2025-02-13,2025-03-27,Transfused
+U01970,B+,Plasma,2025-04-14,2026-04-14,Discarded
+U01971,B+,Plasma,2025-03-24,2026-03-24,Transfused
+U01972,B-,Packed RBCs,2025-04-01,2025-05-13,Transfused
+U01973,AB+,Packed RBCs,2025-04-26,2025-06-07,Expired
+U01974,A+,Packed RBCs,2025-02-26,2025-04-09,Transfused
+U01975,AB+,Plasma,2025-07-01,2026-07-01,In stock
+U01976,A+,Packed RBCs,2025-05-06,2025-06-17,Transfused
+U01977,B+,Plasma,2025-06-05,2026-06-05,In stock
+U01978,O+,Packed RBCs,2025-04-01,2025-05-13,Transfused
+U01979,A+,Packed RBCs,2025-09-19,2025-10-31,Transfused
+U01980,B-,Packed RBCs,2025-07-06,2025-08-17,Transfused
+U01981,A+,Plasma,2025-07-23,2026-07-23,In stock
+U01982,A+,Plasma,2025-11-23,2026-11-23,In stock
+U01983,B+,Packed RBCs,2025-09-28,2025-11-09,Transfused
+U01984,O+,Packed RBCs,2025-12-15,2026-01-26,Transfused
+U01985,B+,Plasma,2025-01-19,2026-01-19,Transfused
+U01986,O+,Plasma,2025-02-28,2026-02-28,In stock
+U01987,O+,Plasma,2025-10-26,2026-10-26,In stock
+U01988,O+,Packed RBCs,2025-07-27,2025-09-07,Transfused
+U01989,O+,Packed RBCs,2025-12-27,2026-02-07,In stock
+U01990,O-,Plasma,2025-09-03,2026-09-03,In stock
+U01991,O+,Plasma,2025-11-01,2026-11-01,In stock
+U01992,O+,Plasma,2025-02-25,2026-02-25,Transfused
+U01993,A+,Packed RBCs,2025-01-28,2025-03-11,Transfused
+U01994,B+,Packed RBCs,2025-07-14,2025-08-25,Transfused
+U01995,B+,Packed RBCs,2025-07-15,2025-08-26,Transfused
+U01996,A+,Plasma,2025-03-15,2026-03-15,In stock
+U01997,O+,Plasma,2025-11-17,2026-11-17,Transfused
+U01998,AB+,Plasma,2025-05-13,2026-05-13,Transfused
+U01999,O+,Packed RBCs,2025-06-06,2025-07-18,Transfused
+U02000,O+,Plasma,2025-04-29,2026-04-29,In stock
+U02001,O+,Packed RBCs,2025-07-04,2025-08-15,Transfused
+U02002,A+,Plasma,2025-10-25,2026-10-25,Transfused
+U02003,O-,Plasma,2025-06-14,2026-06-14,Transfused
+U02004,B+,Plasma,2025-03-27,2026-03-27,In stock
+U02005,A+,Plasma,2025-09-01,2026-09-01,In stock
+U02006,A+,Plasma,2025-07-17,2026-07-17,Transfused
+U02007,B+,Plasma,2025-03-11,2026-03-11,Transfused
+U02008,A+,Plasma,2025-08-02,2026-08-02,In stock
+U02009,O+,Plasma,2025-03-26,2026-03-26,Transfused
+U02010,O+,Packed RBCs,2025-05-01,2025-06-12,Transfused
+U02011,O+,Plasma,2025-02-20,2026-02-20,Transfused
+U02012,B+,Packed RBCs,2025-12-06,2026-01-17,Transfused
+U02013,A+,Plasma,2025-09-18,2026-09-18,In stock
+U02014,B+,Packed RBCs,2025-05-02,2025-06-13,Transfused
+U02015,O+,Packed RBCs,2025-08-02,2025-09-13,Transfused
+U02016,AB+,Plasma,2025-04-30,2026-04-30,Transfused
+U02017,A+,Plasma,2025-12-14,2026-12-14,Transfused
+U02018,O-,Plasma,2025-09-10,2026-09-10,Transfused
+U02019,A+,Packed RBCs,2025-01-16,2025-02-27,Transfused
+U02020,A+,Plasma,2025-06-28,2026-06-28,Transfused
+U02021,B+,Packed RBCs,2025-05-27,2025-07-08,Transfused
+U02022,A+,Packed RBCs,2025-09-22,2025-11-03,Transfused
+U02023,B+,Plasma,2025-12-22,2026-12-22,Transfused
+U02024,O+,Packed RBCs,2025-02-25,2025-04-08,Transfused
+U02025,A+,Plasma,2025-02-28,2026-02-28,Transfused
+U02026,O+,Plasma,2025-02-24,2026-02-24,In stock
+U02027,O+,Packed RBCs,2025-12-10,2026-01-21,Transfused
+U02028,O+,Plasma,2025-09-26,2026-09-26,Transfused
+U02029,A+,Plasma,2025-06-21,2026-06-21,In stock
+U02030,O+,Packed RBCs,2025-05-22,2025-07-03,Transfused
+U02031,B+,Packed RBCs,2025-08-02,2025-09-13,Transfused
+U02032,O+,Packed RBCs,2025-11-09,2025-12-21,Transfused
+U02033,O+,Packed RBCs,2025-01-22,2025-03-05,Transfused
+U02034,AB-,Packed RBCs,2025-03-27,2025-05-08,Transfused
+U02035,O+,Packed RBCs,2025-08-26,2025-10-07,Transfused
+U02036,A+,Packed RBCs,2025-03-29,2025-05-10,Transfused
+U02037,O+,Packed RBCs,2025-12-20,2026-01-31,Transfused
+U02038,O+,Packed RBCs,2025-11-12,2025-12-24,Transfused
+U02039,A+,Plasma,2025-10-25,2026-10-25,Transfused
+U02040,B+,Packed RBCs,2025-05-13,2025-06-24,Transfused
+U02041,O+,Plasma,2025-01-28,2026-01-28,Transfused
+U02042,B+,Packed RBCs,2025-02-10,2025-03-24,Transfused
+U02043,B-,Plasma,2025-07-21,2026-07-21,Transfused
+U02044,A+,Packed RBCs,2025-03-22,2025-05-03,Transfused
+U02045,A+,Plasma,2025-10-04,2026-10-04,Transfused
+U02046,O+,Packed RBCs,2025-10-08,2025-11-19,Transfused
+U02047,O+,Plasma,2025-03-26,2026-03-26,Transfused
+U02048,O+,Packed RBCs,2025-04-07,2025-05-19,Transfused
+U02049,AB+,Plasma,2025-12-07,2026-12-07,Transfused
+U02050,O+,Packed RBCs,2025-07-22,2025-09-02,Transfused
+U02051,B+,Packed RBCs,2025-01-27,2025-03-10,Transfused
+U02052,B+,Plasma,2025-11-01,2026-11-01,Transfused
+U02053,O+,Plasma,2025-10-27,2026-10-27,Transfused
+U02054,O+,Plasma,2025-08-11,2026-08-11,Transfused
+U02055,B+,Plasma,2025-03-23,2026-03-23,Transfused
+U02056,B+,Plasma,2025-10-02,2026-10-02,Discarded
+U02057,O+,Plasma,2025-05-28,2026-05-28,Transfused
+U02058,AB+,Packed RBCs,2025-12-23,2026-02-03,Transfused
+U02059,O+,Plasma,2025-11-10,2026-11-10,In stock
+U02060,A+,Packed RBCs,2025-04-20,2025-06-01,Expired
+U02061,O+,Plasma,2025-11-21,2026-11-21,Transfused
+U02062,B+,Packed RBCs,2025-11-16,2025-12-28,Transfused
+U02063,O+,Packed RBCs,2025-03-31,2025-05-12,Transfused
+U02064,O+,Packed RBCs,2025-07-21,2025-09-01,Transfused
+U02065,B+,Packed RBCs,2025-09-21,2025-11-02,Transfused
+U02066,A+,Plasma,2025-03-15,2026-03-15,In stock
+U02067,B+,Packed RBCs,2025-11-08,2025-12-20,Expired
+U02068,B+,Plasma,2025-02-18,2026-02-18,Transfused
+U02069,A+,Plasma,2025-09-21,2026-09-21,Transfused
+U02070,O+,Plasma,2025-04-30,2026-04-30,Transfused
+U02071,B+,Plasma,2025-12-14,2026-12-14,Transfused
+U02072,O+,Plasma,2025-02-20,2026-02-20,Transfused
+U02073,O+,Plasma,2025-05-06,2026-05-06,In stock
+U02074,A+,Plasma,2025-10-09,2026-10-09,Transfused
+U02075,O+,Packed RBCs,2025-05-20,2025-07-01,Transfused
+U02076,O+,Plasma,2025-07-23,2026-07-23,In stock
+U02077,B+,Plasma,2025-04-11,2026-04-11,Transfused
+U02078,B+,Packed RBCs,2025-01-17,2025-02-28,Transfused
+U02079,A+,Packed RBCs,2025-01-07,2025-02-18,Transfused
+U02080,A+,Plasma,2025-11-17,2026-11-17,Transfused
+U02081,O+,Plasma,2025-10-21,2026-10-21,Transfused
+U02082,A+,Plasma,2025-08-06,2026-08-06,Transfused
+U02083,A+,Packed RBCs,2025-09-05,2025-10-17,Transfused
+U02084,O-,Packed RBCs,2025-06-11,2025-07-23,Transfused
+U02085,O+,Plasma,2025-07-13,2026-07-13,Transfused
+U02086,AB+,Packed RBCs,2025-02-21,2025-04-04,Transfused
+U02087,B-,Plasma,2025-02-05,2026-02-05,In stock
+U02088,O+,Packed RBCs,2025-06-21,2025-08-02,Transfused
+U02089,B+,Plasma,2025-12-28,2026-12-28,Transfused
+U02090,B+,Plasma,2025-12-01,2026-12-01,In stock
+U02091,B+,Packed RBCs,2025-07-15,2025-08-26,Expired
+U02092,O+,Plasma,2025-08-02,2026-08-02,Discarded
+U02093,A+,Plasma,2025-10-29,2026-10-29,Transfused
+U02094,AB+,Plasma,2025-06-17,2026-06-17,Transfused
+U02095,O+,Plasma,2025-05-19,2026-05-19,In stock
+U02096,A+,Packed RBCs,2025-08-10,2025-09-21,Transfused
+U02097,O+,Plasma,2025-07-07,2026-07-07,Transfused
+U02098,AB+,Packed RBCs,2025-07-20,2025-08-31,Expired
+U02099,B+,Plasma,2025-01-13,2026-01-13,Transfused
+U02100,O+,Packed RBCs,2025-08-16,2025-09-27,Transfused
+U02101,B+,Plasma,2025-05-24,2026-05-24,In stock
+U02102,B+,Packed RBCs,2025-03-14,2025-04-25,Transfused
+U02103,O+,Plasma,2025-10-14,2026-10-14,Transfused
+U02104,A+,Packed RBCs,2025-02-24,2025-04-07,Transfused
+U02105,B+,Plasma,2025-03-08,2026-03-08,Transfused
+U02106,O+,Plasma,2025-01-05,2026-01-05,Transfused
+U02107,A+,Plasma,2025-09-23,2026-09-23,Transfused
+U02108,B-,Packed RBCs,2025-10-31,2025-12-12,Transfused
+U02109,A+,Packed RBCs,2025-05-23,2025-07-04,Transfused
+U02110,A+,Plasma,2025-01-02,2026-01-02,Transfused
+U02111,O+,Packed RBCs,2025-06-16,2025-07-28,Transfused
+U02112,O+,Packed RBCs,2025-04-04,2025-05-16,Transfused
+U02113,AB+,Packed RBCs,2025-03-26,2025-05-07,Transfused
+U02114,B+,Plasma,2025-08-02,2026-08-02,Transfused
+U02115,B+,Plasma,2025-09-18,2026-09-18,Transfused
+U02116,A+,Plasma,2025-07-02,2026-07-02,In stock
+U02117,A+,Plasma,2025-05-02,2026-05-02,In stock
+U02118,A+,Packed RBCs,2025-11-26,2026-01-07,In stock
+U02119,B+,Plasma,2025-07-17,2026-07-17,Transfused
+U02120,O+,Plasma,2025-03-19,2026-03-19,Transfused
+U02121,A+,Plasma,2025-10-24,2026-10-24,Transfused
+U02122,A+,Packed RBCs,2025-02-11,2025-03-25,Transfused
+U02123,B+,Packed RBCs,2025-11-14,2025-12-26,Transfused
+U02124,O+,Packed RBCs,2025-02-28,2025-04-11,Transfused
+U02125,O+,Plasma,2025-07-27,2026-07-27,Transfused
+U02126,O+,Packed RBCs,2025-07-01,2025-08-12,Transfused
+U02127,O+,Plasma,2025-12-18,2026-12-18,Transfused
+U02128,AB+,Packed RBCs,2025-04-17,2025-05-29,Transfused
+U02129,B+,Plasma,2025-02-08,2026-02-08,Transfused
+U02130,B+,Packed RBCs,2025-06-16,2025-07-28,Transfused
+U02131,A+,Packed RBCs,2025-04-25,2025-06-06,Transfused
+U02132,O+,Packed RBCs,2025-09-09,2025-10-21,Transfused
+U02133,A+,Packed RBCs,2025-01-23,2025-03-06,Transfused
+U02134,AB+,Packed RBCs,2025-04-28,2025-06-09,Transfused
+U02135,A+,Packed RBCs,2025-11-22,2026-01-03,Transfused
+U02136,A+,Plasma,2025-08-31,2026-08-31,Transfused
+U02137,A+,Packed RBCs,2025-02-14,2025-03-28,Transfused
+U02138,O+,Packed RBCs,2025-01-08,2025-02-19,Transfused
+U02139,A+,Packed RBCs,2025-07-12,2025-08-23,Transfused
+U02140,A+,Packed RBCs,2025-07-19,2025-08-30,Transfused
+U02141,O+,Plasma,2025-03-11,2026-03-11,Transfused
+U02142,O+,Packed RBCs,2025-11-28,2026-01-09,Transfused
+U02143,B+,Plasma,2025-01-10,2026-01-10,In stock
+U02144,O+,Packed RBCs,2025-12-07,2026-01-18,Transfused
+U02145,A+,Plasma,2025-01-03,2026-01-03,In stock
+U02146,O+,Packed RBCs,2025-07-28,2025-09-08,Transfused
+U02147,B+,Plasma,2025-12-23,2026-12-23,In stock
+U02148,A+,Packed RBCs,2025-12-25,2026-02-05,In stock
+U02149,A+,Plasma,2025-12-16,2026-12-16,Transfused
+U02150,O-,Plasma,2025-03-27,2026-03-27,In stock
+U02151,B+,Packed RBCs,2025-09-18,2025-10-30,Transfused
+U02152,B+,Plasma,2025-04-19,2026-04-19,Transfused
+U02153,O+,Plasma,2025-04-24,2026-04-24,Transfused
+U02154,AB+,Packed RBCs,2025-06-13,2025-07-25,Transfused
+U02155,A+,Plasma,2025-06-06,2026-06-06,Transfused
+U02156,B-,Plasma,2025-07-05,2026-07-05,In stock
+U02157,AB+,Plasma,2025-02-08,2026-02-08,In stock
+U02158,B+,Plasma,2025-10-27,2026-10-27,In stock
+U02159,B+,Packed RBCs,2025-05-08,2025-06-19,Transfused
+U02160,A+,Packed RBCs,2025-06-13,2025-07-25,Transfused
+U02161,B+,Packed RBCs,2025-10-10,2025-11-21,Transfused
+U02162,O+,Packed RBCs,2025-01-18,2025-03-01,Transfused
+U02163,B-,Packed RBCs,2025-08-11,2025-09-22,Transfused
+U02164,B+,Plasma,2025-09-13,2026-09-13,Transfused
+U02165,O+,Plasma,2025-11-05,2026-11-05,Transfused
+U02166,O+,Packed RBCs,2025-03-23,2025-05-04,Transfused
+U02167,A+,Plasma,2025-02-24,2026-02-24,In stock
+U02168,B+,Plasma,2025-11-19,2026-11-19,Transfused
+U02169,O+,Packed RBCs,2025-07-07,2025-08-18,Transfused
+U02170,A-,Packed RBCs,2025-03-19,2025-04-30,Transfused
+U02171,O+,Plasma,2025-11-02,2026-11-02,Transfused
+U02172,AB-,Plasma,2025-04-18,2026-04-18,In stock
+U02173,B+,Packed RBCs,2025-04-10,2025-05-22,Discarded
+U02174,A+,Packed RBCs,2025-02-20,2025-04-03,Transfused
+U02175,A+,Packed RBCs,2025-09-04,2025-10-16,Transfused
+U02176,O+,Packed RBCs,2025-04-21,2025-06-02,Transfused
+U02177,O+,Plasma,2025-09-16,2026-09-16,In stock
+U02178,A+,Plasma,2025-08-08,2026-08-08,Transfused
+U02179,B+,Packed RBCs,2025-08-18,2025-09-29,Transfused
+U02180,AB+,Packed RBCs,2025-04-08,2025-05-20,Transfused
+U02181,A+,Packed RBCs,2025-05-25,2025-07-06,Transfused
+U02182,O-,Plasma,2025-01-18,2026-01-18,In stock
+U02183,O+,Plasma,2025-05-06,2026-05-06,Transfused
+U02184,O-,Plasma,2025-08-03,2026-08-03,Transfused
+U02185,O-,Plasma,2025-12-20,2026-12-20,Transfused
+U02186,O+,Plasma,2025-09-26,2026-09-26,Transfused
+U02187,AB+,Plasma,2025-02-21,2026-02-21,Transfused
+U02188,B+,Packed RBCs,2025-02-09,2025-03-23,Transfused
+U02189,B+,Plasma,2025-12-19,2026-12-19,Transfused
+U02190,AB+,Packed RBCs,2025-06-04,2025-07-16,Transfused
+U02191,A+,Plasma,2025-05-17,2026-05-17,In stock
+U02192,A+,Packed RBCs,2025-01-25,2025-03-08,Transfused
+U02193,A+,Plasma,2025-01-24,2026-01-24,Transfused
+U02194,AB+,Packed RBCs,2025-01-07,2025-02-18,Transfused
+U02195,AB+,Packed RBCs,2025-05-27,2025-07-08,Transfused
+U02196,O+,Plasma,2025-05-17,2026-05-17,Transfused
+U02197,B+,Plasma,2025-06-29,2026-06-29,Discarded
+U02198,O+,Plasma,2025-04-15,2026-04-15,In stock
+U02199,O+,Plasma,2025-06-21,2026-06-21,Transfused
+U02200,O+,Packed RBCs,2025-11-16,2025-12-28,Transfused
+U02201,A+,Plasma,2025-10-23,2026-10-23,In stock
+U02202,O+,Packed RBCs,2025-01-05,2025-02-16,Transfused
+U02203,O+,Packed RBCs,2025-01-18,2025-03-01,Discarded
+U02204,O+,Plasma,2025-08-24,2026-08-24,Transfused
+U02205,O+,Packed RBCs,2025-05-30,2025-07-11,Transfused
+U02206,B+,Plasma,2025-09-25,2026-09-25,Transfused
+U02207,O+,Plasma,2025-01-20,2026-01-20,Transfused
+U02208,A+,Packed RBCs,2025-06-02,2025-07-14,Transfused
+U02209,A+,Packed RBCs,2025-11-15,2025-12-27,Transfused
+U02210,O+,Plasma,2025-07-02,2026-07-02,In stock
+U02211,O+,Packed RBCs,2025-10-15,2025-11-26,Transfused
+U02212,AB+,Packed RBCs,2025-04-01,2025-05-13,Transfused
+U02213,AB-,Plasma,2025-01-31,2026-01-31,Transfused
+U02214,AB+,Packed RBCs,2025-04-03,2025-05-15,Expired
+U02215,O+,Plasma,2025-09-13,2026-09-13,Transfused
+U02216,B+,Packed RBCs,2025-01-20,2025-03-03,Transfused
+U02217,A+,Plasma,2025-03-20,2026-03-20,Transfused
+U02218,O+,Plasma,2025-11-27,2026-11-27,In stock
+U02219,A+,Packed RBCs,2025-07-07,2025-08-18,Transfused
+U02220,O-,Packed RBCs,2025-01-11,2025-02-22,Transfused
+U02221,AB+,Packed RBCs,2025-08-02,2025-09-13,Transfused
+U02222,A+,Plasma,2025-02-20,2026-02-20,Transfused
+U02223,O+,Packed RBCs,2025-11-18,2025-12-30,Transfused
+U02224,AB+,Packed RBCs,2025-09-22,2025-11-03,Transfused
+U02225,B-,Packed RBCs,2025-11-13,2025-12-25,Transfused
+U02226,A+,Packed RBCs,2025-06-17,2025-07-29,Transfused
+U02227,O+,Packed RBCs,2025-01-25,2025-03-08,Discarded
+U02228,A+,Plasma,2025-07-06,2026-07-06,Transfused
+U02229,B+,Packed RBCs,2025-07-14,2025-08-25,Transfused
+U02230,A+,Plasma,2025-04-18,2026-04-18,Transfused
+U02231,O+,Plasma,2025-03-29,2026-03-29,In stock
+U02232,O+,Plasma,2025-02-28,2026-02-28,Transfused
+U02233,O+,Packed RBCs,2025-12-20,2026-01-31,Transfused
+U02234,O+,Packed RBCs,2025-10-19,2025-11-30,Transfused
+U02235,O+,Packed RBCs,2025-03-03,2025-04-14,Transfused
+U02236,A-,Packed RBCs,2025-02-15,2025-03-29,Transfused
+U02237,O+,Plasma,2025-11-16,2026-11-16,Transfused
+U02238,B+,Packed RBCs,2025-04-18,2025-05-30,Transfused
+U02239,B+,Plasma,2025-04-22,2026-04-22,Transfused
+U02240,A+,Packed RBCs,2025-10-02,2025-11-13,Transfused
+U02241,A+,Packed RBCs,2025-02-20,2025-04-03,Transfused
+U02242,O+,Plasma,2025-04-19,2026-04-19,Transfused
+U02243,B+,Packed RBCs,2025-03-31,2025-05-12,Transfused
+U02244,B+,Packed RBCs,2025-12-14,2026-01-25,Transfused
+U02245,B+,Plasma,2025-10-16,2026-10-16,Transfused
+U02246,A+,Packed RBCs,2025-03-05,2025-04-16,Transfused
+U02247,A-,Plasma,2025-06-18,2026-06-18,Transfused
+U02248,AB+,Plasma,2025-07-12,2026-07-12,In stock
+U02249,A+,Packed RBCs,2025-03-09,2025-04-20,Transfused
+U02250,B+,Plasma,2025-07-16,2026-07-16,Transfused
+U02251,O+,Packed RBCs,2025-12-20,2026-01-31,Transfused
+U02252,O-,Packed RBCs,2025-07-02,2025-08-13,Transfused
+U02253,B+,Packed RBCs,2025-02-05,2025-03-19,Transfused
+U02254,AB+,Packed RBCs,2025-10-10,2025-11-21,Transfused
+U02255,O+,Packed RBCs,2025-07-01,2025-08-12,Transfused
+U02256,B-,Plasma,2025-01-17,2026-01-17,In stock
+U02257,O+,Packed RBCs,2025-04-16,2025-05-28,Transfused
+U02258,A+,Packed RBCs,2025-07-19,2025-08-30,Transfused
+U02259,O+,Packed RBCs,2025-05-31,2025-07-12,Transfused
+U02260,O+,Plasma,2025-10-16,2026-10-16,Transfused
+U02261,B+,Plasma,2025-08-31,2026-08-31,Transfused
+U02262,O+,Packed RBCs,2025-01-19,2025-03-02,Transfused
+U02263,A+,Plasma,2025-10-11,2026-10-11,In stock
+U02264,O+,Packed RBCs,2025-07-19,2025-08-30,Expired
+U02265,AB+,Packed RBCs,2025-07-29,2025-09-09,Transfused
+U02266,O+,Plasma,2025-06-10,2026-06-10,In stock
+U02267,O+,Plasma,2025-05-20,2026-05-20,Transfused
+U02268,AB+,Plasma,2025-05-28,2026-05-28,In stock
+U02269,B+,Packed RBCs,2025-06-03,2025-07-15,Transfused
+U02270,B+,Packed RBCs,2025-07-16,2025-08-27,Transfused
+U02271,B-,Plasma,2025-03-15,2026-03-15,Transfused
+U02272,O+,Packed RBCs,2025-08-17,2025-09-28,Transfused
+U02273,B+,Packed RBCs,2025-09-23,2025-11-04,Transfused
+U02274,B+,Packed RBCs,2025-09-14,2025-10-26,Transfused
+U02275,B+,Packed RBCs,2025-09-10,2025-10-22,Transfused
+U02276,B+,Packed RBCs,2025-11-24,2026-01-05,In stock
+U02277,O+,Plasma,2025-05-25,2026-05-25,Transfused
+U02278,O+,Packed RBCs,2025-08-28,2025-10-09,Transfused
+U02279,B+,Packed RBCs,2025-12-05,2026-01-16,Transfused
+U02280,A+,Plasma,2025-12-31,2026-12-31,In stock
+U02281,O+,Plasma,2025-06-28,2026-06-28,Discarded
+U02282,O+,Plasma,2025-08-31,2026-08-31,Transfused
+U02283,A+,Packed RBCs,2025-09-14,2025-10-26,Transfused
+U02284,O+,Packed RBCs,2025-04-09,2025-05-21,Expired
+U02285,B+,Plasma,2025-07-19,2026-07-19,In stock
+U02286,O+,Plasma,2025-02-23,2026-02-23,Transfused
+U02287,B+,Packed RBCs,2025-07-27,2025-09-07,Transfused
+U02288,O+,Packed RBCs,2025-01-26,2025-03-09,Transfused
+U02289,A+,Plasma,2025-04-19,2026-04-19,Transfused
+U02290,O+,Plasma,2025-04-08,2026-04-08,Transfused
+U02291,B+,Packed RBCs,2025-09-21,2025-11-02,Transfused
+U02292,A+,Packed RBCs,2025-02-13,2025-03-27,Transfused
+U02293,O+,Plasma,2025-08-18,2026-08-18,Transfused
+U02294,A-,Packed RBCs,2025-09-07,2025-10-19,Transfused
+U02295,B+,Packed RBCs,2025-04-12,2025-05-24,Transfused
+U02296,O+,Packed RBCs,2025-09-09,2025-10-21,Transfused
+U02297,AB+,Plasma,2025-08-15,2026-08-15,Transfused
+U02298,A+,Packed RBCs,2025-08-12,2025-09-23,Transfused
+U02299,O-,Plasma,2025-02-04,2026-02-04,Transfused
+U02300,O+,Plasma,2025-05-20,2026-05-20,Transfused
+U02301,B-,Packed RBCs,2025-04-30,2025-06-11,Transfused
+U02302,O+,Packed RBCs,2025-06-19,2025-07-31,Transfused
+U02303,B+,Plasma,2025-11-15,2026-11-15,Transfused
+U02304,O+,Packed RBCs,2025-04-05,2025-05-17,Expired
+U02305,A+,Packed RBCs,2025-05-03,2025-06-14,Transfused
+U02306,A+,Packed RBCs,2025-12-02,2026-01-13,Transfused
+U02307,O+,Packed RBCs,2025-06-04,2025-07-16,Transfused
+U02308,O+,Plasma,2025-01-06,2026-01-06,Transfused
+U02309,O+,Packed RBCs,2025-09-22,2025-11-03,Transfused
+U02310,B+,Packed RBCs,2025-04-28,2025-06-09,Transfused
+U02311,O+,Packed RBCs,2025-08-30,2025-10-11,Transfused
+U02312,A+,Packed RBCs,2025-07-29,2025-09-09,Transfused
+U02313,O+,Plasma,2025-06-17,2026-06-17,Transfused
+U02314,O+,Packed RBCs,2025-03-07,2025-04-18,Transfused
+U02315,O-,Packed RBCs,2025-11-25,2026-01-06,Transfused
+U02316,A+,Plasma,2025-11-08,2026-11-08,Transfused
+U02317,B+,Packed RBCs,2025-05-07,2025-06-18,Transfused
+U02318,B+,Packed RBCs,2025-06-25,2025-08-06,Transfused
+U02319,B+,Packed RBCs,2025-08-31,2025-10-12,Transfused
+U02320,O+,Packed RBCs,2025-05-16,2025-06-27,Transfused
+U02321,O+,Plasma,2025-08-08,2026-08-08,Transfused
+U02322,A+,Plasma,2025-01-23,2026-01-23,Transfused
+U02323,O+,Packed RBCs,2025-11-24,2026-01-05,In stock
+U02324,O+,Packed RBCs,2025-04-13,2025-05-25,Transfused
+U02325,O-,Packed RBCs,2025-06-17,2025-07-29,Transfused
+U02326,A+,Plasma,2025-08-04,2026-08-04,Transfused
+U02327,A+,Packed RBCs,2025-03-27,2025-05-08,Transfused
+U02328,O+,Plasma,2025-04-13,2026-04-13,Transfused
+U02329,B+,Packed RBCs,2025-07-01,2025-08-12,Transfused
+U02330,A+,Plasma,2025-01-17,2026-01-17,In stock
+U02331,O+,Packed RBCs,2025-04-29,2025-06-10,Transfused
+U02332,B-,Plasma,2025-07-31,2026-07-31,Transfused
+U02333,A-,Packed RBCs,2025-02-21,2025-04-04,Transfused
+U02334,O-,Plasma,2025-04-21,2026-04-21,Transfused
+U02335,B+,Packed RBCs,2025-12-18,2026-01-29,Transfused
+U02336,A+,Plasma,2025-11-05,2026-11-05,Discarded
+U02337,O+,Packed RBCs,2025-03-11,2025-04-22,Transfused
+U02338,B+,Packed RBCs,2025-09-10,2025-10-22,Transfused
+U02339,O+,Plasma,2025-08-05,2026-08-05,Transfused
+U02340,A+,Plasma,2025-09-21,2026-09-21,In stock
+U02341,O+,Plasma,2025-03-22,2026-03-22,Transfused
+U02342,O+,Plasma,2025-11-21,2026-11-21,Transfused
+U02343,B+,Packed RBCs,2025-07-06,2025-08-17,Transfused
+U02344,O+,Plasma,2025-10-23,2026-10-23,Transfused
+U02345,B+,Packed RBCs,2025-10-05,2025-11-16,Transfused
+U02346,B+,Packed RBCs,2025-05-01,2025-06-12,Transfused
+U02347,B+,Plasma,2025-01-03,2026-01-03,Transfused
+U02348,A+,Packed RBCs,2025-07-27,2025-09-07,Expired
+U02349,AB+,Plasma,2025-05-16,2026-05-16,In stock
+U02350,B+,Packed RBCs,2025-04-05,2025-05-17,Transfused
+U02351,O-,Packed RBCs,2025-02-19,2025-04-02,Transfused
+U02352,AB+,Packed RBCs,2025-03-15,2025-04-26,Expired
+U02353,O+,Plasma,2025-10-10,2026-10-10,Transfused
+U02354,O+,Plasma,2025-03-17,2026-03-17,Transfused
+U02355,A+,Packed RBCs,2025-10-02,2025-11-13,Expired
+U02356,O+,Packed RBCs,2025-02-10,2025-03-24,Transfused
+U02357,O+,Plasma,2025-11-27,2026-11-27,In stock
+U02358,AB+,Plasma,2025-03-29,2026-03-29,In stock
+U02359,O+,Plasma,2025-10-23,2026-10-23,In stock
+U02360,O+,Plasma,2025-03-24,2026-03-24,Transfused
+U02361,B+,Packed RBCs,2025-03-18,2025-04-29,Transfused
+U02362,O+,Plasma,2025-09-03,2026-09-03,Transfused
+U02363,O+,Packed RBCs,2025-02-05,2025-03-19,Transfused
+U02364,A-,Plasma,2025-04-02,2026-04-02,Transfused
+U02365,B+,Plasma,2025-08-13,2026-08-13,Transfused
+U02366,A+,Packed RBCs,2025-01-18,2025-03-01,Transfused
+U02367,O+,Packed RBCs,2025-04-10,2025-05-22,Transfused
+U02368,O+,Plasma,2025-06-03,2026-06-03,Transfused
+U02369,B-,Plasma,2025-08-09,2026-08-09,In stock
+U02370,B+,Packed RBCs,2025-03-15,2025-04-26,Transfused
+U02371,O+,Packed RBCs,2025-07-24,2025-09-04,Transfused
+U02372,B+,Packed RBCs,2025-09-09,2025-10-21,Discarded
+U02373,A+,Plasma,2025-05-13,2026-05-13,In stock
+U02374,B+,Plasma,2025-03-22,2026-03-22,Transfused
+U02375,O+,Plasma,2025-04-03,2026-04-03,In stock
+U02376,O+,Packed RBCs,2025-07-23,2025-09-03,Transfused
+U02377,O+,Packed RBCs,2025-01-02,2025-02-13,Transfused
+U02378,O+,Plasma,2025-03-06,2026-03-06,Discarded
+U02379,AB+,Packed RBCs,2025-02-10,2025-03-24,Transfused
+U02380,AB+,Plasma,2025-06-25,2026-06-25,In stock
+U02381,B+,Plasma,2025-10-26,2026-10-26,In stock
+U02382,B+,Plasma,2025-11-13,2026-11-13,Discarded
+U02383,O+,Packed RBCs,2025-08-30,2025-10-11,Expired
+U02384,O+,Packed RBCs,2025-04-21,2025-06-02,Transfused
+U02385,AB+,Packed RBCs,2025-01-18,2025-03-01,Transfused
+U02386,B-,Packed RBCs,2025-07-12,2025-08-23,Transfused
+U02387,A+,Plasma,2025-03-14,2026-03-14,Transfused
+U02388,B+,Packed RBCs,2025-06-10,2025-07-22,Transfused
+U02389,O-,Packed RBCs,2025-08-07,2025-09-18,Transfused
+U02390,AB-,Packed RBCs,2025-01-26,2025-03-09,Transfused
+U02391,O+,Packed RBCs,2025-02-04,2025-03-18,Transfused
+U02392,B+,Packed RBCs,2025-01-08,2025-02-19,Transfused
+U02393,A+,Packed RBCs,2025-11-30,2026-01-11,Transfused
+U02394,A+,Plasma,2025-11-04,2026-11-04,In stock
+U02395,A+,Packed RBCs,2025-03-11,2025-04-22,Transfused
+U02396,O+,Plasma,2025-05-05,2026-05-05,Transfused
+U02397,O+,Plasma,2025-08-09,2026-08-09,Transfused
+U02398,B+,Plasma,2025-09-08,2026-09-08,In stock
+U02399,B+,Packed RBCs,2025-05-23,2025-07-04,Transfused
+U02400,AB+,Plasma,2025-05-31,2026-05-31,Transfused
+U02401,O+,Plasma,2025-09-17,2026-09-17,Transfused
+U02402,O+,Packed RBCs,2025-11-02,2025-12-14,Transfused
+U02403,A+,Packed RBCs,2025-02-18,2025-04-01,Transfused
+U02404,O-,Plasma,2025-03-13,2026-03-13,In stock
+U02405,A+,Plasma,2025-09-30,2026-09-30,Transfused
+U02406,O+,Plasma,2025-06-26,2026-06-26,Transfused
+U02407,A+,Plasma,2025-03-08,2026-03-08,Discarded
+U02408,A-,Plasma,2025-07-20,2026-07-20,In stock
+U02409,AB+,Plasma,2025-01-20,2026-01-20,Transfused
+U02410,AB+,Plasma,2025-10-17,2026-10-17,In stock
+U02411,A+,Packed RBCs,2025-05-07,2025-06-18,Transfused
+U02412,O+,Plasma,2025-01-11,2026-01-11,Transfused
+U02413,AB+,Packed RBCs,2025-12-07,2026-01-18,Transfused
+U02414,B+,Plasma,2025-05-13,2026-05-13,In stock
+U02415,AB+,Packed RBCs,2025-10-21,2025-12-02,Transfused
+U02416,A+,Packed RBCs,2025-06-23,2025-08-04,Transfused
+U02417,O+,Plasma,2025-01-16,2026-01-16,Transfused
+U02418,O+,Packed RBCs,2025-08-03,2025-09-14,Transfused
+U02419,AB+,Packed RBCs,2025-02-02,2025-03-16,Transfused
+U02420,O-,Packed RBCs,2025-02-21,2025-04-04,Transfused
+U02421,A+,Plasma,2025-12-13,2026-12-13,Transfused
+U02422,AB+,Plasma,2025-07-18,2026-07-18,Transfused
+U02423,A+,Plasma,2025-04-03,2026-04-03,In stock
+U02424,A+,Packed RBCs,2025-09-11,2025-10-23,Expired
+U02425,A+,Plasma,2025-07-30,2026-07-30,In stock
+U02426,O+,Plasma,2025-09-25,2026-09-25,Transfused
+U02427,O+,Packed RBCs,2025-09-01,2025-10-13,Transfused
+U02428,O+,Packed RBCs,2025-03-23,2025-05-04,Transfused
+U02429,O+,Plasma,2025-05-24,2026-05-24,Transfused
+U02430,A+,Plasma,2025-06-10,2026-06-10,Transfused
+U02431,O+,Packed RBCs,2025-03-05,2025-04-16,Transfused
+U02432,B+,Plasma,2025-04-19,2026-04-19,Transfused
+U02433,O+,Plasma,2025-08-18,2026-08-18,Transfused
+U02434,A+,Plasma,2025-05-22,2026-05-22,Transfused
+U02435,B+,Plasma,2025-05-03,2026-05-03,Transfused
+U02436,O+,Packed RBCs,2025-05-13,2025-06-24,Transfused
+U02437,A+,Packed RBCs,2025-03-04,2025-04-15,Transfused
+U02438,A+,Plasma,2025-12-11,2026-12-11,Transfused
+U02439,A+,Packed RBCs,2025-09-05,2025-10-17,Transfused
+U02440,AB+,Packed RBCs,2025-01-05,2025-02-16,Transfused
+U02441,B+,Packed RBCs,2025-10-16,2025-11-27,Transfused
+U02442,O+,Plasma,2025-12-12,2026-12-12,Transfused
+U02443,B+,Plasma,2025-10-27,2026-10-27,Transfused
+U02444,A+,Packed RBCs,2025-01-13,2025-02-24,Transfused
+U02445,B+,Packed RBCs,2025-03-25,2025-05-06,Transfused
+U02446,O+,Packed RBCs,2025-01-29,2025-03-12,Transfused
+U02447,A+,Packed RBCs,2025-01-04,2025-02-15,Discarded
+U02448,B+,Plasma,2025-03-17,2026-03-17,Transfused
+U02449,B+,Plasma,2025-12-09,2026-12-09,In stock
+U02450,B+,Plasma,2025-04-15,2026-04-15,Transfused
+U02451,O+,Packed RBCs,2025-07-27,2025-09-07,Transfused
+U02452,B+,Plasma,2025-11-10,2026-11-10,In stock
+U02453,A+,Packed RBCs,2025-12-14,2026-01-25,In stock
+U02454,B+,Plasma,2025-11-04,2026-11-04,In stock
+U02455,AB+,Packed RBCs,2025-01-20,2025-03-03,Transfused
+U02456,A+,Plasma,2025-12-08,2026-12-08,In stock
+U02457,O-,Plasma,2025-07-18,2026-07-18,Transfused
+U02458,AB+,Plasma,2025-05-23,2026-05-23,Transfused
+U02459,B+,Plasma,2025-09-05,2026-09-05,Transfused
+U02460,A+,Plasma,2025-01-06,2026-01-06,Transfused
+U02461,A+,Packed RBCs,2025-08-05,2025-09-16,Expired
+U02462,O+,Packed RBCs,2025-08-17,2025-09-28,Transfused
+U02463,B+,Plasma,2025-02-16,2026-02-16,Transfused
+U02464,AB+,Packed RBCs,2025-11-25,2026-01-06,Transfused
+U02465,O+,Packed RBCs,2025-02-08,2025-03-22,Transfused
+U02466,B+,Packed RBCs,2025-02-09,2025-03-23,Transfused
+U02467,B+,Plasma,2025-06-05,2026-06-05,Transfused
+U02468,O+,Packed RBCs,2025-10-30,2025-12-11,Transfused
+U02469,O-,Packed RBCs,2025-05-29,2025-07-10,Transfused
+U02470,A+,Packed RBCs,2025-01-01,2025-02-12,Transfused
+U02471,O+,Plasma,2025-07-27,2026-07-27,Transfused
+U02472,O+,Packed RBCs,2025-09-25,2025-11-06,Transfused
+U02473,B+,Plasma,2025-05-29,2026-05-29,Transfused
+U02474,O+,Plasma,2025-06-30,2026-06-30,Transfused
+U02475,A+,Plasma,2025-12-04,2026-12-04,Transfused
+U02476,O+,Plasma,2025-11-28,2026-11-28,Transfused
+U02477,A+,Plasma,2025-07-08,2026-07-08,Transfused
+U02478,A+,Packed RBCs,2025-11-16,2025-12-28,Transfused
+U02479,B+,Packed RBCs,2025-03-09,2025-04-20,Transfused
+U02480,B+,Packed RBCs,2025-01-17,2025-02-28,Discarded
+U02481,B+,Packed RBCs,2025-08-28,2025-10-09,Transfused
+U02482,O+,Plasma,2025-07-01,2026-07-01,Transfused
+U02483,O+,Packed RBCs,2025-03-27,2025-05-08,Transfused
+U02484,AB+,Plasma,2025-03-30,2026-03-30,Transfused
+U02485,O-,Plasma,2025-05-09,2026-05-09,In stock
+U02486,B+,Plasma,2025-06-10,2026-06-10,Transfused
+U02487,O-,Plasma,2025-09-17,2026-09-17,Transfused
+U02488,B+,Packed RBCs,2025-01-25,2025-03-08,Transfused
+U02489,A+,Plasma,2025-03-31,2026-03-31,In stock
+U02490,A+,Plasma,2025-05-12,2026-05-12,Transfused
+U02491,O+,Packed RBCs,2025-10-27,2025-12-08,Transfused
+U02492,A+,Plasma,2025-05-30,2026-05-30,Transfused
+U02493,O+,Packed RBCs,2025-05-11,2025-06-22,Expired
+U02494,A+,Plasma,2025-01-02,2026-01-02,Transfused
+U02495,A+,Plasma,2025-12-10,2026-12-10,Transfused
+U02496,O+,Packed RBCs,2025-06-23,2025-08-04,Transfused
+U02497,A+,Plasma,2025-10-07,2026-10-07,Transfused
+U02498,O+,Plasma,2025-11-23,2026-11-23,Transfused
+U02499,A+,Plasma,2025-02-15,2026-02-15,Transfused
+U02500,B+,Plasma,2025-01-23,2026-01-23,In stock
+U02501,A+,Packed RBCs,2025-01-12,2025-02-23,Transfused
+U02502,B+,Packed RBCs,2025-12-11,2026-01-22,Transfused
+U02503,A+,Packed RBCs,2025-05-17,2025-06-28,Transfused
+U02504,O+,Packed RBCs,2025-06-28,2025-08-09,Transfused
+U02505,A+,Plasma,2025-01-25,2026-01-25,Transfused
+U02506,AB+,Plasma,2025-03-18,2026-03-18,In stock
+U02507,O-,Plasma,2025-03-24,2026-03-24,Transfused
+U02508,O+,Packed RBCs,2025-12-20,2026-01-31,Transfused
+U02509,O+,Packed RBCs,2025-09-28,2025-11-09,Transfused
+U02510,A-,Plasma,2025-06-22,2026-06-22,In stock
+U02511,AB+,Plasma,2025-07-31,2026-07-31,Transfused
+U02512,A+,Packed RBCs,2025-06-09,2025-07-21,Transfused
+U02513,B+,Packed RBCs,2025-01-18,2025-03-01,Transfused
+U02514,A+,Packed RBCs,2025-05-18,2025-06-29,Transfused
+U02515,AB+,Packed RBCs,2025-10-02,2025-11-13,Transfused
+U02516,O+,Packed RBCs,2025-11-18,2025-12-30,Transfused
+U02517,A+,Packed RBCs,2025-10-24,2025-12-05,Transfused
+U02518,B+,Packed RBCs,2025-02-17,2025-03-31,Transfused
+U02519,O+,Packed RBCs,2025-10-29,2025-12-10,Transfused
+U02520,B+,Plasma,2025-03-18,2026-03-18,Transfused
+U02521,O+,Plasma,2025-01-04,2026-01-04,Transfused
+U02522,B+,Packed RBCs,2025-04-14,2025-05-26,Transfused
+U02523,B+,Packed RBCs,2025-05-16,2025-06-27,Transfused
+U02524,A+,Plasma,2025-01-23,2026-01-23,Transfused
+U02525,B-,Packed RBCs,2025-08-14,2025-09-25,Transfused
+U02526,A+,Plasma,2025-11-05,2026-11-05,Transfused
+U02527,B+,Plasma,2025-11-13,2026-11-13,Transfused
+U02528,O+,Packed RBCs,2025-06-28,2025-08-09,Transfused
+U02529,O+,Plasma,2025-04-08,2026-04-08,Transfused
+U02530,B+,Packed RBCs,2025-08-08,2025-09-19,Transfused
+U02531,O-,Packed RBCs,2025-04-03,2025-05-15,Transfused
+U02532,A+,Plasma,2025-11-20,2026-11-20,In stock
+U02533,O-,Plasma,2025-06-07,2026-06-07,In stock
+U02534,O+,Packed RBCs,2025-06-30,2025-08-11,Transfused
+U02535,AB+,Plasma,2025-07-30,2026-07-30,Transfused
+U02536,AB+,Plasma,2025-04-11,2026-04-11,In stock
+U02537,A+,Packed RBCs,2025-12-31,2026-02-11,Transfused
+U02538,A+,Packed RBCs,2025-07-13,2025-08-24,Transfused
+U02539,B+,Plasma,2025-01-02,2026-01-02,Transfused
+U02540,O+,Plasma,2025-07-02,2026-07-02,Transfused
+U02541,B+,Packed RBCs,2025-05-21,2025-07-02,Transfused
+U02542,B+,Packed RBCs,2025-04-20,2025-06-01,Transfused
+U02543,A+,Plasma,2025-02-20,2026-02-20,In stock
+U02544,O+,Packed RBCs,2025-03-26,2025-05-07,Transfused
+U02545,O+,Plasma,2025-08-07,2026-08-07,Transfused
+U02546,O+,Packed RBCs,2025-05-11,2025-06-22,Expired
+U02547,B+,Plasma,2025-07-27,2026-07-27,Transfused
+U02548,O+,Plasma,2025-09-26,2026-09-26,Transfused
+U02549,O+,Packed RBCs,2025-06-09,2025-07-21,Transfused
+U02550,O+,Plasma,2025-03-02,2026-03-02,In stock
+U02551,A+,Plasma,2025-08-28,2026-08-28,In stock
+U02552,A+,Plasma,2025-12-30,2026-12-30,Transfused
+U02553,AB+,Plasma,2025-10-27,2026-10-27,In stock
+U02554,AB+,Packed RBCs,2025-03-27,2025-05-08,Transfused
+U02555,A-,Packed RBCs,2025-10-31,2025-12-12,Transfused
+U02556,AB+,Packed RBCs,2025-04-10,2025-05-22,Expired
+U02557,A+,Packed RBCs,2025-02-10,2025-03-24,Transfused
+U02558,O+,Plasma,2025-02-14,2026-02-14,In stock
+U02559,A-,Packed RBCs,2025-10-12,2025-11-23,Expired
+U02560,O+,Plasma,2025-05-24,2026-05-24,In stock
+U02561,A+,Plasma,2025-12-01,2026-12-01,Transfused
+U02562,O+,Plasma,2025-05-16,2026-05-16,Transfused
+U02563,B+,Packed RBCs,2025-01-23,2025-03-06,Transfused
+U02564,O+,Plasma,2025-09-06,2026-09-06,In stock
+U02565,A+,Plasma,2025-08-03,2026-08-03,Transfused
+U02566,O+,Packed RBCs,2025-11-24,2026-01-05,Discarded
+U02567,AB+,Packed RBCs,2025-12-18,2026-01-29,Transfused
+U02568,A+,Plasma,2025-04-01,2026-04-01,Transfused
+U02569,A+,Plasma,2025-04-01,2026-04-01,Transfused
+U02570,O+,Packed RBCs,2025-10-23,2025-12-04,Transfused
+U02571,O+,Packed RBCs,2025-05-19,2025-06-30,Transfused
+U02572,AB+,Packed RBCs,2025-04-23,2025-06-04,Discarded
+U02573,B+,Packed RBCs,2025-02-25,2025-04-08,Expired
+U02574,B+,Plasma,2025-05-29,2026-05-29,In stock
+U02575,AB-,Plasma,2025-04-30,2026-04-30,In stock
+U02576,A+,Packed RBCs,2025-02-16,2025-03-30,Expired
+U02577,O+,Plasma,2025-03-04,2026-03-04,Transfused
+U02578,A+,Plasma,2025-11-22,2026-11-22,Transfused
+U02579,O+,Packed RBCs,2025-02-13,2025-03-27,Transfused
+U02580,A+,Plasma,2025-05-17,2026-05-17,Transfused
+U02581,A+,Plasma,2025-05-23,2026-05-23,Transfused
+U02582,A+,Packed RBCs,2025-09-13,2025-10-25,Transfused
+U02583,O-,Plasma,2025-06-04,2026-06-04,Transfused
+U02584,B+,Plasma,2025-01-10,2026-01-10,Transfused
+U02585,A+,Packed RBCs,2025-08-08,2025-09-19,Transfused
+U02586,B+,Packed RBCs,2025-09-12,2025-10-24,Transfused
+U02587,AB+,Packed RBCs,2025-07-19,2025-08-30,Transfused
+U02588,B+,Packed RBCs,2025-03-24,2025-05-05,Transfused
+U02589,A+,Packed RBCs,2025-12-14,2026-01-25,Transfused
+U02590,AB+,Packed RBCs,2025-06-14,2025-07-26,Transfused
+U02591,A+,Packed RBCs,2025-08-26,2025-10-07,Transfused
+U02592,O+,Packed RBCs,2025-09-03,2025-10-15,Transfused
+U02593,O+,Plasma,2025-03-07,2026-03-07,Transfused
+U02594,B+,Packed RBCs,2025-03-04,2025-04-15,Transfused
+U02595,A+,Packed RBCs,2025-02-05,2025-03-19,Transfused
+U02596,A+,Packed RBCs,2025-07-12,2025-08-23,Transfused
+U02597,A+,Plasma,2025-05-21,2026-05-21,In stock
+U02598,O+,Packed RBCs,2025-11-02,2025-12-14,Transfused
+U02599,O+,Packed RBCs,2025-10-23,2025-12-04,Transfused
+U02600,O+,Plasma,2025-03-01,2026-03-01,Transfused
+U02601,B+,Plasma,2025-08-26,2026-08-26,Transfused
+U02602,O+,Plasma,2025-06-20,2026-06-20,In stock
+U02603,A+,Plasma,2025-01-24,2026-01-24,Transfused
+U02604,O-,Packed RBCs,2025-03-09,2025-04-20,Expired
+U02605,A+,Plasma,2025-10-25,2026-10-25,Transfused
+U02606,B+,Plasma,2025-02-22,2026-02-22,In stock
+U02607,B+,Packed RBCs,2025-06-08,2025-07-20,Transfused
+U02608,A-,Plasma,2025-06-28,2026-06-28,Transfused
+U02609,O+,Plasma,2025-10-17,2026-10-17,Transfused
+U02610,A+,Plasma,2025-06-16,2026-06-16,Transfused
+U02611,O-,Plasma,2025-07-17,2026-07-17,Transfused
+U02612,A+,Plasma,2025-08-23,2026-08-23,Transfused
+U02613,O-,Packed RBCs,2025-05-12,2025-06-23,Transfused
+U02614,O+,Packed RBCs,2025-11-10,2025-12-22,Transfused
+U02615,O+,Packed RBCs,2025-08-31,2025-10-12,Expired
+U02616,AB+,Plasma,2025-09-15,2026-09-15,Transfused
+U02617,A+,Plasma,2025-12-08,2026-12-08,Transfused
+U02618,A+,Plasma,2025-05-03,2026-05-03,In stock
+U02619,O-,Plasma,2025-09-24,2026-09-24,Transfused
+U02620,O+,Packed RBCs,2025-06-27,2025-08-08,Transfused
+U02621,A-,Packed RBCs,2025-05-16,2025-06-27,Transfused
+U02622,A+,Plasma,2025-09-03,2026-09-03,Transfused
+U02623,O+,Packed RBCs,2025-02-24,2025-04-07,Transfused
+U02624,O+,Plasma,2025-11-03,2026-11-03,In stock
+U02625,A+,Packed RBCs,2025-12-05,2026-01-16,Transfused
+U02626,A+,Plasma,2025-09-07,2026-09-07,Transfused
+U02627,AB+,Packed RBCs,2025-05-21,2025-07-02,Expired
+U02628,O+,Packed RBCs,2025-07-03,2025-08-14,Expired
+U02629,O+,Packed RBCs,2025-04-18,2025-05-30,Transfused
+U02630,O+,Plasma,2025-02-18,2026-02-18,In stock
+U02631,A+,Plasma,2025-11-15,2026-11-15,Transfused
+U02632,B+,Plasma,2025-11-13,2026-11-13,Transfused
+U02633,A+,Packed RBCs,2025-08-14,2025-09-25,Transfused
+U02634,A+,Plasma,2025-04-13,2026-04-13,Transfused
+U02635,B+,Packed RBCs,2025-12-26,2026-02-06,Transfused
+U02636,O+,Packed RBCs,2025-05-28,2025-07-09,Transfused
+U02637,O+,Plasma,2025-07-26,2026-07-26,In stock
+U02638,AB-,Packed RBCs,2025-11-19,2025-12-31,Transfused
+U02639,O+,Plasma,2025-01-16,2026-01-16,Transfused
+U02640,O-,Plasma,2025-03-17,2026-03-17,Transfused
+U02641,A+,Packed RBCs,2025-09-23,2025-11-04,Transfused
+U02642,O+,Packed RBCs,2025-11-30,2026-01-11,In stock
+U02643,O+,Plasma,2025-11-12,2026-11-12,In stock
+U02644,O+,Plasma,2025-03-25,2026-03-25,Transfused
+U02645,O+,Plasma,2025-10-16,2026-10-16,Transfused
+U02646,A+,Packed RBCs,2025-02-01,2025-03-15,Transfused
+U02647,A+,Plasma,2025-08-04,2026-08-04,Transfused
+U02648,A+,Plasma,2025-07-07,2026-07-07,Transfused
+U02649,A+,Packed RBCs,2025-11-10,2025-12-22,Transfused
+U02650,O+,Plasma,2025-10-18,2026-10-18,Transfused
+U02651,O+,Packed RBCs,2025-01-15,2025-02-26,Transfused
+U02652,A-,Plasma,2025-05-27,2026-05-27,Transfused
+U02653,O+,Plasma,2025-01-28,2026-01-28,Transfused
+U02654,B+,Plasma,2025-11-04,2026-11-04,In stock
+U02655,A+,Packed RBCs,2025-01-07,2025-02-18,Transfused
+U02656,B+,Packed RBCs,2025-05-25,2025-07-06,Transfused
+U02657,O+,Plasma,2025-08-31,2026-08-31,In stock
+U02658,A+,Packed RBCs,2025-10-25,2025-12-06,Transfused
+U02659,A+,Packed RBCs,2025-11-27,2026-01-08,In stock
+U02660,AB+,Packed RBCs,2025-02-11,2025-03-25,Expired
+U02661,O+,Plasma,2025-04-05,2026-04-05,In stock
+U02662,O+,Packed RBCs,2025-04-14,2025-05-26,Transfused
+U02663,O+,Plasma,2025-04-10,2026-04-10,Transfused
+U02664,AB+,Packed RBCs,2025-02-14,2025-03-28,Transfused
+U02665,O+,Plasma,2025-09-26,2026-09-26,Transfused
+U02666,O+,Plasma,2025-09-27,2026-09-27,In stock
+U02667,A+,Plasma,2025-06-18,2026-06-18,Transfused
+U02668,AB+,Plasma,2025-06-21,2026-06-21,In stock
+U02669,A+,Plasma,2025-10-12,2026-10-12,Transfused
+U02670,O+,Plasma,2025-08-28,2026-08-28,In stock
+U02671,A+,Packed RBCs,2025-02-28,2025-04-11,Transfused
+U02672,O+,Plasma,2025-03-29,2026-03-29,In stock
+U02673,O+,Packed RBCs,2025-07-05,2025-08-16,Transfused
+U02674,A-,Packed RBCs,2025-09-26,2025-11-07,Transfused
+U02675,A+,Packed RBCs,2025-12-25,2026-02-05,Transfused
+U02676,O+,Packed RBCs,2025-12-29,2026-02-09,Transfused
+U02677,AB+,Packed RBCs,2025-07-06,2025-08-17,Transfused
+U02678,B-,Plasma,2025-01-29,2026-01-29,Transfused
+U02679,B+,Plasma,2025-07-31,2026-07-31,Transfused
+U02680,O+,Packed RBCs,2025-04-27,2025-06-08,Transfused
+U02681,O+,Plasma,2025-03-16,2026-03-16,Transfused
+U02682,A+,Packed RBCs,2025-11-14,2025-12-26,Expired
+U02683,A+,Plasma,2025-11-05,2026-11-05,Transfused
+U02684,AB+,Plasma,2025-11-07,2026-11-07,Transfused
+U02685,A-,Plasma,2025-01-13,2026-01-13,Transfused
+U02686,O-,Plasma,2025-11-15,2026-11-15,Transfused
+U02687,O+,Plasma,2025-11-20,2026-11-20,In stock
+U02688,A+,Packed RBCs,2025-03-24,2025-05-05,Transfused
+U02689,O+,Packed RBCs,2025-07-21,2025-09-01,Expired
+U02690,A+,Packed RBCs,2025-07-25,2025-09-05,Transfused
+U02691,O+,Plasma,2025-06-21,2026-06-21,Transfused
+U02692,O+,Plasma,2025-02-01,2026-02-01,Transfused
+U02693,O+,Packed RBCs,2025-02-11,2025-03-25,Discarded
+U02694,O+,Packed RBCs,2025-06-07,2025-07-19,Transfused
+U02695,O+,Packed RBCs,2025-04-09,2025-05-21,Transfused
+U02696,B+,Packed RBCs,2025-07-30,2025-09-10,Transfused
+U02697,O+,Packed RBCs,2025-08-05,2025-09-16,Transfused
+U02698,O+,Plasma,2025-04-05,2026-04-05,Transfused
+U02699,B+,Packed RBCs,2025-06-02,2025-07-14,Transfused
+U02700,B+,Plasma,2025-06-04,2026-06-04,Transfused
+U02701,B+,Plasma,2025-12-20,2026-12-20,Transfused
+U02702,B+,Plasma,2025-05-14,2026-05-14,Transfused
+U02703,B+,Plasma,2025-07-13,2026-07-13,In stock
+U02704,A+,Packed RBCs,2025-01-31,2025-03-14,Transfused
+U02705,B+,Plasma,2025-05-19,2026-05-19,Transfused
+U02706,O+,Plasma,2025-01-26,2026-01-26,Transfused
+U02707,O+,Plasma,2025-01-29,2026-01-29,Transfused
+U02708,B+,Packed RBCs,2025-10-13,2025-11-24,Transfused
+U02709,O+,Plasma,2025-01-09,2026-01-09,Transfused
+U02710,A+,Packed RBCs,2025-01-02,2025-02-13,Transfused
+U02711,O+,Packed RBCs,2025-11-17,2025-12-29,Transfused
+U02712,A+,Packed RBCs,2025-12-26,2026-02-06,Transfused
+U02713,B+,Packed RBCs,2025-03-05,2025-04-16,Transfused
+U02714,B+,Packed RBCs,2025-11-24,2026-01-05,Transfused
+U02715,A+,Plasma,2025-10-28,2026-10-28,Transfused
+U02716,O+,Packed RBCs,2025-12-27,2026-02-07,Transfused
+U02717,B+,Packed RBCs,2025-05-30,2025-07-11,Transfused
+U02718,B+,Packed RBCs,2025-10-14,2025-11-25,Transfused
+U02719,A+,Plasma,2025-01-29,2026-01-29,In stock
+U02720,AB+,Plasma,2025-01-01,2026-01-01,Transfused
+U02721,B+,Plasma,2025-01-14,2026-01-14,In stock
+U02722,B-,Plasma,2025-02-12,2026-02-12,Transfused
+U02723,B+,Packed RBCs,2025-11-24,2026-01-05,Transfused
+U02724,AB+,Packed RBCs,2025-04-27,2025-06-08,Expired
+U02725,A+,Plasma,2025-05-10,2026-05-10,Transfused
+U02726,B+,Packed RBCs,2025-03-08,2025-04-19,Transfused
+U02727,AB+,Plasma,2025-07-04,2026-07-04,In stock
+U02728,O+,Plasma,2025-01-23,2026-01-23,Transfused
+U02729,A+,Packed RBCs,2025-03-24,2025-05-05,Expired
+U02730,A+,Packed RBCs,2025-12-01,2026-01-12,Transfused
+U02731,O+,Packed RBCs,2025-11-24,2026-01-05,Transfused
+U02732,B+,Packed RBCs,2025-11-29,2026-01-10,In stock
+U02733,B+,Plasma,2025-05-05,2026-05-05,In stock
+U02734,O-,Plasma,2025-10-07,2026-10-07,Transfused
+U02735,A+,Packed RBCs,2025-02-02,2025-03-16,Transfused
+U02736,A+,Plasma,2025-04-03,2026-04-03,Transfused
+U02737,O-,Packed RBCs,2025-04-17,2025-05-29,Transfused
+U02738,A+,Plasma,2025-11-08,2026-11-08,Transfused
+U02739,B+,Plasma,2025-10-30,2026-10-30,In stock
+U02740,A+,Plasma,2025-10-26,2026-10-26,Transfused
+U02741,O+,Packed RBCs,2025-05-12,2025-06-23,Transfused
+U02742,O+,Packed RBCs,2025-04-29,2025-06-10,Transfused
+U02743,O+,Plasma,2025-11-04,2026-11-04,Transfused
+U02744,A+,Packed RBCs,2025-02-16,2025-03-30,Transfused
+U02745,O+,Plasma,2025-06-23,2026-06-23,Transfused
+U02746,B+,Plasma,2025-02-19,2026-02-19,Transfused
+U02747,A-,Packed RBCs,2025-08-04,2025-09-15,Transfused
+U02748,O+,Plasma,2025-05-30,2026-05-30,Transfused
+U02749,O+,Plasma,2025-09-01,2026-09-01,Transfused
+U02750,O+,Plasma,2025-10-31,2026-10-31,Transfused
+U02751,O-,Plasma,2025-03-19,2026-03-19,Transfused
+U02752,O+,Packed RBCs,2025-01-28,2025-03-11,Expired
+U02753,B+,Plasma,2025-02-03,2026-02-03,Transfused
+U02754,O+,Packed RBCs,2025-06-06,2025-07-18,Transfused
+U02755,O+,Packed RBCs,2025-10-11,2025-11-22,Transfused
+U02756,O+,Packed RBCs,2025-05-10,2025-06-21,Transfused
+U02757,B+,Plasma,2025-10-12,2026-10-12,In stock
+U02758,O+,Packed RBCs,2025-11-22,2026-01-03,Transfused
+U02759,AB+,Packed RBCs,2025-12-21,2026-02-01,Transfused
+U02760,A+,Packed RBCs,2025-02-25,2025-04-08,Transfused
+U02761,O+,Plasma,2025-08-13,2026-08-13,Transfused
+U02762,O+,Packed RBCs,2025-08-28,2025-10-09,Transfused
+U02763,B+,Plasma,2025-07-17,2026-07-17,Transfused
+U02764,A+,Packed RBCs,2025-04-28,2025-06-09,Transfused
+U02765,O+,Packed RBCs,2025-05-26,2025-07-07,Transfused
+U02766,O+,Packed RBCs,2025-08-24,2025-10-05,Transfused
+U02767,A+,Plasma,2025-06-29,2026-06-29,In stock
+U02768,O-,Packed RBCs,2025-10-28,2025-12-09,Transfused
+U02769,A+,Plasma,2025-03-11,2026-03-11,In stock
+U02770,AB+,Plasma,2025-10-28,2026-10-28,In stock
+U02771,B+,Packed RBCs,2025-08-14,2025-09-25,Transfused
+U02772,A+,Plasma,2025-11-05,2026-11-05,In stock
+U02773,A+,Plasma,2025-01-07,2026-01-07,Transfused
+U02774,B+,Plasma,2025-04-17,2026-04-17,In stock
+U02775,A+,Plasma,2025-12-10,2026-12-10,Transfused
+U02776,B+,Plasma,2025-04-11,2026-04-11,Transfused
+U02777,O+,Plasma,2025-06-12,2026-06-12,In stock
+U02778,O+,Packed RBCs,2025-02-14,2025-03-28,Transfused
+U02779,AB+,Plasma,2025-11-22,2026-11-22,In stock
+U02780,A+,Packed RBCs,2025-04-04,2025-05-16,Transfused
+U02781,AB+,Plasma,2025-12-07,2026-12-07,In stock
+U02782,O-,Plasma,2025-02-13,2026-02-13,Transfused
+U02783,A+,Packed RBCs,2025-11-02,2025-12-14,Expired
+U02784,O+,Plasma,2025-10-14,2026-10-14,Transfused
+U02785,B+,Packed RBCs,2025-01-08,2025-02-19,Transfused
+U02786,B+,Plasma,2025-01-18,2026-01-18,In stock
+U02787,O+,Plasma,2025-08-11,2026-08-11,Transfused
+U02788,AB+,Plasma,2025-03-11,2026-03-11,Transfused
+U02789,A+,Packed RBCs,2025-12-18,2026-01-29,Transfused
+U02790,O+,Packed RBCs,2025-10-16,2025-11-27,Transfused
+U02791,O+,Plasma,2025-08-06,2026-08-06,In stock
+U02792,O+,Plasma,2025-10-08,2026-10-08,Transfused
+U02793,A+,Plasma,2025-01-04,2026-01-04,In stock
+U02794,B+,Packed RBCs,2025-12-22,2026-02-02,Transfused
+U02795,O+,Packed RBCs,2025-11-23,2026-01-04,Discarded
+U02796,O+,Plasma,2025-05-21,2026-05-21,In stock
+U02797,A+,Packed RBCs,2025-10-09,2025-11-20,Transfused
+U02798,A+,Plasma,2025-01-17,2026-01-17,Transfused
+U02799,A+,Packed RBCs,2025-04-20,2025-06-01,Transfused
+U02800,B+,Plasma,2025-10-22,2026-10-22,Transfused
+U02801,O-,Packed RBCs,2025-02-21,2025-04-04,Transfused
+U02802,A-,Packed RBCs,2025-04-15,2025-05-27,Transfused
+U02803,B+,Plasma,2025-08-30,2026-08-30,Transfused
+U02804,O+,Packed RBCs,2025-10-10,2025-11-21,Transfused
+U02805,O+,Packed RBCs,2025-10-23,2025-12-04,Transfused
+U02806,A+,Packed RBCs,2025-01-08,2025-02-19,Transfused
+U02807,A-,Packed RBCs,2025-06-05,2025-07-17,Transfused
+U02808,O+,Plasma,2025-01-13,2026-01-13,Transfused
+U02809,A+,Packed RBCs,2025-06-04,2025-07-16,Transfused
+U02810,A+,Plasma,2025-08-07,2026-08-07,Discarded
+U02811,A+,Packed RBCs,2025-04-04,2025-05-16,Transfused
+U02812,O+,Plasma,2025-09-07,2026-09-07,Transfused
+U02813,O+,Packed RBCs,2025-04-08,2025-05-20,Transfused
+U02814,O+,Packed RBCs,2025-07-25,2025-09-05,Transfused
+U02815,O+,Packed RBCs,2025-08-12,2025-09-23,Transfused
+U02816,A+,Plasma,2025-07-14,2026-07-14,Transfused
+U02817,A+,Packed RBCs,2025-01-06,2025-02-17,Transfused
+U02818,B+,Packed RBCs,2025-08-06,2025-09-17,Transfused
+U02819,A+,Packed RBCs,2025-05-07,2025-06-18,Expired
+U02820,A-,Plasma,2025-02-17,2026-02-17,Transfused
+U02821,O+,Packed RBCs,2025-08-25,2025-10-06,Expired
+U02822,AB+,Plasma,2025-01-24,2026-01-24,Transfused
+U02823,A+,Packed RBCs,2025-03-10,2025-04-21,Transfused
+U02824,B+,Packed RBCs,2025-05-08,2025-06-19,Transfused
+U02825,B+,Plasma,2025-03-03,2026-03-03,Transfused
+U02826,A+,Plasma,2025-07-19,2026-07-19,Transfused
+U02827,A+,Plasma,2025-09-25,2026-09-25,Transfused
+U02828,A+,Plasma,2025-04-01,2026-04-01,In stock
+U02829,O+,Packed RBCs,2025-12-16,2026-01-27,Transfused
+U02830,A+,Packed RBCs,2025-03-07,2025-04-18,Transfused
+U02831,O+,Packed RBCs,2025-11-15,2025-12-27,Transfused
+U02832,O+,Packed RBCs,2025-06-12,2025-07-24,Transfused
+U02833,A+,Packed RBCs,2025-10-06,2025-11-17,Transfused
+U02834,A-,Packed RBCs,2025-05-30,2025-07-11,Transfused
+U02835,AB-,Plasma,2025-11-17,2026-11-17,Transfused
+U02836,O+,Plasma,2025-04-09,2026-04-09,Transfused
+U02837,O+,Packed RBCs,2025-01-13,2025-02-24,Transfused
+U02838,A+,Packed RBCs,2025-12-05,2026-01-16,Transfused
+U02839,A+,Packed RBCs,2025-08-17,2025-09-28,Transfused
+U02840,A+,Packed RBCs,2025-12-11,2026-01-22,In stock
+U02841,B+,Packed RBCs,2025-04-08,2025-05-20,Transfused
+U02842,B+,Plasma,2025-01-18,2026-01-18,In stock
+U02843,A+,Plasma,2025-06-10,2026-06-10,Transfused
+U02844,A+,Packed RBCs,2025-06-25,2025-08-06,Transfused
+U02845,A+,Packed RBCs,2025-07-09,2025-08-20,Transfused
+U02846,B+,Plasma,2025-03-28,2026-03-28,Transfused
+U02847,O-,Plasma,2025-11-14,2026-11-14,In stock
+U02848,O-,Packed RBCs,2025-05-03,2025-06-14,Transfused
+U02849,B-,Packed RBCs,2025-06-17,2025-07-29,Transfused
+U02850,AB+,Packed RBCs,2025-01-11,2025-02-22,Expired
+U02851,O+,Plasma,2025-06-12,2026-06-12,Transfused
+U02852,A+,Packed RBCs,2025-01-30,2025-03-13,Transfused
+U02853,B+,Packed RBCs,2025-07-14,2025-08-25,Transfused
+U02854,O+,Packed RBCs,2025-01-13,2025-02-24,Discarded
+U02855,A+,Plasma,2025-04-19,2026-04-19,In stock
+U02856,O+,Plasma,2025-02-15,2026-02-15,Transfused
+U02857,O+,Packed RBCs,2025-02-02,2025-03-16,Transfused
+U02858,A+,Plasma,2025-08-25,2026-08-25,Transfused
+U02859,O+,Packed RBCs,2025-12-28,2026-02-08,In stock
+U02860,A+,Packed RBCs,2025-01-29,2025-03-12,Transfused
+U02861,O+,Packed RBCs,2025-06-25,2025-08-06,Transfused
+U02862,AB+,Packed RBCs,2025-11-20,2026-01-01,Transfused
+U02863,O+,Packed RBCs,2025-11-29,2026-01-10,Transfused
+U02864,A+,Plasma,2025-10-20,2026-10-20,In stock
+U02865,B+,Plasma,2025-01-04,2026-01-04,Transfused
+U02866,A+,Plasma,2025-04-09,2026-04-09,Discarded
+U02867,O+,Packed RBCs,2025-01-07,2025-02-18,Expired
+U02868,O+,Plasma,2025-09-10,2026-09-10,Transfused
+U02869,A+,Packed RBCs,2025-05-24,2025-07-05,Transfused
+U02870,O+,Packed RBCs,2025-12-14,2026-01-25,Transfused
+U02871,O+,Plasma,2025-03-25,2026-03-25,In stock
+U02872,A+,Packed RBCs,2025-02-12,2025-03-26,Transfused
+U02873,A+,Plasma,2025-05-25,2026-05-25,Transfused
+U02874,O+,Packed RBCs,2025-07-24,2025-09-04,Transfused
+U02875,A+,Plasma,2025-06-09,2026-06-09,Transfused
+U02876,A+,Packed RBCs,2025-06-19,2025-07-31,Expired
+U02877,O+,Plasma,2025-07-01,2026-07-01,In stock
+U02878,O+,Packed RBCs,2025-04-24,2025-06-05,Transfused
+U02879,O+,Packed RBCs,2025-01-30,2025-03-13,Transfused
+U02880,AB+,Packed RBCs,2025-04-16,2025-05-28,Transfused
+U02881,O+,Plasma,2025-06-27,2026-06-27,In stock
+U02882,O+,Plasma,2025-02-01,2026-02-01,In stock
+U02883,O+,Packed RBCs,2025-05-24,2025-07-05,Transfused
+U02884,B+,Plasma,2025-08-25,2026-08-25,In stock
+U02885,B+,Plasma,2025-02-02,2026-02-02,In stock
+U02886,O+,Plasma,2025-03-14,2026-03-14,Transfused
+U02887,AB+,Plasma,2025-12-14,2026-12-14,Transfused
+U02888,B+,Plasma,2025-06-04,2026-06-04,Transfused
+U02889,O+,Plasma,2025-03-20,2026-03-20,In stock
+U02890,O-,Plasma,2025-12-05,2026-12-05,In stock
+U02891,O+,Plasma,2025-03-06,2026-03-06,Transfused
+U02892,B+,Packed RBCs,2025-05-08,2025-06-19,Transfused
+U02893,O+,Packed RBCs,2025-11-16,2025-12-28,Transfused
+U02894,A+,Packed RBCs,2025-04-26,2025-06-07,Transfused
+U02895,A+,Packed RBCs,2025-02-20,2025-04-03,Transfused
+U02896,AB+,Packed RBCs,2025-12-07,2026-01-18,In stock
+U02897,B+,Plasma,2025-12-27,2026-12-27,In stock
+U02898,A+,Packed RBCs,2025-08-02,2025-09-13,Transfused
+U02899,O+,Packed RBCs,2025-03-21,2025-05-02,Discarded
+U02900,A+,Packed RBCs,2025-07-28,2025-09-08,Transfused
+U02901,A+,Packed RBCs,2025-03-26,2025-05-07,Transfused
+U02902,AB-,Packed RBCs,2025-03-23,2025-05-04,Transfused
+U02903,B+,Plasma,2025-09-30,2026-09-30,In stock
+U02904,A+,Packed RBCs,2025-08-23,2025-10-04,Transfused
+U02905,A+,Packed RBCs,2025-05-15,2025-06-26,Transfused
+U02906,B+,Packed RBCs,2025-05-19,2025-06-30,Transfused
+U02907,O+,Plasma,2025-07-20,2026-07-20,Transfused
+U02908,B+,Plasma,2025-07-18,2026-07-18,Transfused
+U02909,B+,Packed RBCs,2025-01-13,2025-02-24,Expired
+U02910,A+,Plasma,2025-05-26,2026-05-26,Transfused
+U02911,B+,Packed RBCs,2025-07-16,2025-08-27,Transfused
+U02912,A+,Plasma,2025-01-30,2026-01-30,Transfused
+U02913,O+,Plasma,2025-09-12,2026-09-12,Transfused
+U02914,A+,Packed RBCs,2025-11-17,2025-12-29,Transfused
+U02915,O+,Plasma,2025-09-28,2026-09-28,Transfused
+U02916,O+,Packed RBCs,2025-09-10,2025-10-22,Transfused
+U02917,A+,Packed RBCs,2025-11-08,2025-12-20,Transfused
+U02918,B+,Plasma,2025-12-16,2026-12-16,Transfused
+U02919,O+,Packed RBCs,2025-03-26,2025-05-07,Transfused
+U02920,A+,Plasma,2025-04-22,2026-04-22,Transfused
+U02921,B-,Plasma,2025-05-24,2026-05-24,Transfused
+U02922,B+,Plasma,2025-04-13,2026-04-13,Transfused
+U02923,AB+,Plasma,2025-10-16,2026-10-16,Discarded
+U02924,B+,Plasma,2025-02-19,2026-02-19,In stock
+U02925,A+,Plasma,2025-02-22,2026-02-22,Transfused
+U02926,A+,Plasma,2025-04-22,2026-04-22,Transfused
+U02927,A+,Plasma,2025-10-11,2026-10-11,Discarded
+U02928,A+,Plasma,2025-04-29,2026-04-29,In stock
+U02929,A+,Packed RBCs,2025-08-25,2025-10-06,Transfused
+U02930,O+,Packed RBCs,2025-03-09,2025-04-20,Transfused
+U02931,O+,Plasma,2025-06-04,2026-06-04,Transfused
+U02932,A+,Plasma,2025-04-07,2026-04-07,Transfused
+U02933,B+,Plasma,2025-05-02,2026-05-02,Transfused
+U02934,A+,Plasma,2025-04-18,2026-04-18,Transfused
+U02935,O+,Plasma,2025-03-29,2026-03-29,Transfused
+U02936,B+,Packed RBCs,2025-11-10,2025-12-22,Transfused
+U02937,O+,Packed RBCs,2025-08-08,2025-09-19,Transfused
+U02938,O-,Packed RBCs,2025-06-12,2025-07-24,Transfused
+U02939,B+,Packed RBCs,2025-09-16,2025-10-28,Transfused
+U02940,A+,Packed RBCs,2025-10-27,2025-12-08,Transfused
+U02941,A+,Plasma,2025-02-24,2026-02-24,In stock
+U02942,B+,Packed RBCs,2025-01-19,2025-03-02,Transfused
+U02943,O+,Packed RBCs,2025-01-19,2025-03-02,Transfused
+U02944,O+,Packed RBCs,2025-03-10,2025-04-21,Transfused
+U02945,A+,Packed RBCs,2025-05-01,2025-06-12,Transfused
+U02946,O+,Plasma,2025-12-14,2026-12-14,In stock
+U02947,A+,Packed RBCs,2025-01-18,2025-03-01,Transfused
+U02948,A+,Plasma,2025-01-19,2026-01-19,In stock
+U02949,O+,Plasma,2025-04-15,2026-04-15,Transfused
+U02950,B-,Plasma,2025-01-26,2026-01-26,Transfused
+U02951,B+,Packed RBCs,2025-09-14,2025-10-26,Transfused
+U02952,O+,Plasma,2025-07-09,2026-07-09,Transfused
+U02953,B+,Plasma,2025-08-29,2026-08-29,Transfused
+U02954,A+,Packed RBCs,2025-04-16,2025-05-28,Transfused
+U02955,B+,Plasma,2025-12-26,2026-12-26,Transfused
+U02956,B+,Plasma,2025-03-12,2026-03-12,Transfused
+U02957,B-,Plasma,2025-10-21,2026-10-21,Transfused
+U02958,O+,Packed RBCs,2025-08-11,2025-09-22,Transfused
+U02959,AB-,Plasma,2025-11-20,2026-11-20,In stock
+U02960,A+,Packed RBCs,2025-08-11,2025-09-22,Transfused
+U02961,O+,Plasma,2025-08-03,2026-08-03,In stock
+U02962,A+,Packed RBCs,2025-03-10,2025-04-21,Transfused
+U02963,A+,Packed RBCs,2025-03-18,2025-04-29,Transfused
+U02964,AB+,Plasma,2025-07-16,2026-07-16,Transfused
+U02965,A+,Plasma,2025-04-28,2026-04-28,In stock
+U02966,O+,Plasma,2025-06-16,2026-06-16,Transfused
+U02967,B+,Packed RBCs,2025-05-21,2025-07-02,Transfused
+U02968,A+,Plasma,2025-11-05,2026-11-05,Transfused
+U02969,B+,Packed RBCs,2025-12-17,2026-01-28,Transfused
+U02970,O+,Plasma,2025-01-25,2026-01-25,In stock
+U02971,AB+,Packed RBCs,2025-09-11,2025-10-23,Transfused
+U02972,AB+,Packed RBCs,2025-03-27,2025-05-08,Transfused
+U02973,O+,Plasma,2025-04-02,2026-04-02,Transfused
+U02974,A+,Plasma,2025-07-26,2026-07-26,In stock
+U02975,O+,Plasma,2025-05-03,2026-05-03,In stock
+U02976,A+,Plasma,2025-01-13,2026-01-13,In stock
+U02977,O+,Packed RBCs,2025-04-27,2025-06-08,Transfused
+U02978,AB+,Packed RBCs,2025-11-05,2025-12-17,Transfused
+U02979,O+,Plasma,2025-10-15,2026-10-15,In stock
+U02980,B+,Plasma,2025-12-20,2026-12-20,Transfused
+U02981,B+,Plasma,2025-08-22,2026-08-22,Transfused
+U02982,O+,Plasma,2025-04-30,2026-04-30,Transfused
+U02983,O+,Plasma,2025-09-10,2026-09-10,Transfused
+U02984,O-,Plasma,2025-10-10,2026-10-10,In stock
+U02985,O+,Plasma,2025-05-08,2026-05-08,In stock
+U02986,O+,Plasma,2025-04-01,2026-04-01,In stock
+U02987,O+,Packed RBCs,2025-04-04,2025-05-16,Transfused
+U02988,A+,Packed RBCs,2025-12-13,2026-01-24,Transfused
+U02989,A+,Plasma,2025-12-13,2026-12-13,In stock
+U02990,O+,Packed RBCs,2025-03-19,2025-04-30,Transfused
+U02991,A+,Packed RBCs,2025-04-04,2025-05-16,Transfused
+U02992,B+,Packed RBCs,2025-01-03,2025-02-14,Transfused
+U02993,B+,Packed RBCs,2025-10-03,2025-11-14,Transfused
+U02994,A+,Plasma,2025-01-25,2026-01-25,In stock
+U02995,O+,Packed RBCs,2025-02-12,2025-03-26,Transfused
+U02996,O+,Plasma,2025-06-17,2026-06-17,Discarded
+U02997,A+,Packed RBCs,2025-03-27,2025-05-08,Transfused
+U02998,A+,Plasma,2025-01-15,2026-01-15,Transfused
+U02999,A+,Plasma,2025-01-19,2026-01-19,Transfused
+U03000,A-,Packed RBCs,2025-12-24,2026-02-04,In stock
